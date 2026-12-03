@@ -97,7 +97,7 @@ jobs:
         run: |
           mkdir -p "$RUNNER_TEMP/deployer"
           cat > "$RUNNER_TEMP/deployer/package.json" <<'JSON'
-          {"private":true,"dependencies":{"cf":"1.0.0-beta.28"},"overrides":{"undici":"7.30.1","zod":"4.6.6"}}
+          {"private":true,"dependencies":{"cf":"1.0.0-beta.28"},"overrides":{"undici":"7.30.1","zod":"4.6.6","ws":"8.23.0"}}
           JSON
           npm install --prefix "$RUNNER_TEMP/deployer" --ignore-scripts --no-fund --no-audit
       - name: Check the exact build
