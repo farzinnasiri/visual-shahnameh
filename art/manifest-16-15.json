@@ -1,0 +1,262 @@
+[
+  {
+    "file": "00-harir.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine single-hair brushwork, flat stacked perspective with a high horizon and no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: An entirely unoccupied palace alcove at night, a still life with three objects on a low turquoise table: a reed pen, a folded piece of pristine ivory silk, and one standing brass oil lamp. The tiny flame is dead center. Indigo tile and dark cypress shadows extend to the edges. No human figures, portraits, faces, silhouettes, or animals anywhere.\n\nCOMPOSITION: Keep the stated light at x=50%, y=50% of the entire painting, a single concentrated white-gold point clearly brighter than every star, garment, and vessel. Put key action, faces and the lamp within the central 45% width. Small figures at manuscript scale, layered dark landscape or architecture around them, restrained ochre cloud bands, lapis night. Full-bleed landscape 3:2, 1536 by 1024. Strictly no text, pseudo-letters, calligraphy, border, frame, margin or signature. No anachronisms and no depictions of the divine or religious figures. No photograph, 3D render or fantasy poster.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion",
+    "attempts": 1,
+    "notes": "Reviewed before conversion"
+  },
+  {
+    "file": "01-dabir.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine single-hair brushwork, flat stacked perspective with a high horizon and no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: In the same Balkh pavilion where the last section's council was held, Siyavash in pale turquoise dictates to one bowed clerk in muted brown. A reed pen is poised over the very edge of an unmarked ivory silk sheet so no writing is visible. A tall and slender brass lamp at vertical center of the image. No figure, face or likeness in the night sky.\n\nSiyavash, son of Kay Kavus, at small Persian manuscript scale: a long oval face, dark almond eyes and gently curved brows, straight black hair ending at the jaw, and a quiet, level gaze. His youth is expressed by a clean-shaven face. He wears a pale turquoise coat edged with a narrow ivory band, a dark lapis sash and, at court as a young adult, a slender gold fillet with one pearl. As an infant he has only a black tuft and an ivory swaddle with a pale turquoise band. As a child he has rounder cheeks and a plain pale turquoise tunic with no fillet. In travel or arms he retains pale turquoise at the collar and dark lapis at the waist.\n\nCOMPOSITION: Keep the stated light at x=50%, y=50% of the entire painting, a single concentrated white-gold point clearly brighter than every star, garment, and vessel. Put key action, faces and the lamp within the central 45% width. Small figures at manuscript scale, layered dark landscape or architecture around them, restrained ochre cloud bands, lapis night. Full-bleed landscape 3:2, 1536 by 1024. Strictly no text, pseudo-letters, calligraphy, border, frame, margin or signature. No anachronisms and no depictions of the divine or religious figures. No photograph, 3D render or fantasy poster.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion",
+    "attempts": 1,
+    "notes": "Reviewed before conversion"
+  },
+  {
+    "file": "02-bahar.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine single-hair brushwork, flat stacked perspective with a high horizon and no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: The letter looks back to Siyavash arriving at springtime Balkh. Show the young prince on the near side of a garden gate with a single little light cradled by the gate. In the high rear plane at modest scale, under a dim gold roundel, troubled Afrasiyab turns away beneath a tent canopy on the far bank. Flowering branches mark spring in the dark.\n\nSiyavash, son of Kay Kavus, at small Persian manuscript scale: a long oval face, dark almond eyes and gently curved brows, straight black hair ending at the jaw, and a quiet, level gaze. His youth is expressed by a clean-shaven face. He wears a pale turquoise coat edged with a narrow ivory band, a dark lapis sash and, at court as a young adult, a slender gold fillet with one pearl. As an infant he has only a black tuft and an ivory swaddle with a pale turquoise band. As a child he has rounder cheeks and a plain pale turquoise tunic with no fillet. In travel or arms he retains pale turquoise at the collar and dark lapis at the waist.\n\nAfrasiyab, king of Turan, a broad-shouldered mature man at small Persian manuscript scale. A long stern face, dark almond eyes beneath heavy black brows, a straight hooked nose, a short square black beard. A dark indigo coat with a narrow vermilion sash, black mail beneath it, and a low iron helmet with one small dark gold disc. A plain dark horse and a short steel mace when riding. No tall crown, horns, monster features or bright halo. He faces the viewer's right, toward Iran.\n\nCOMPOSITION: Keep the stated light at x=50%, y=50% of the entire painting, a single concentrated white-gold point clearly brighter than every star, garment, and vessel. Put key action, faces and the lamp within the central 45% width. Small figures at manuscript scale, layered dark landscape or architecture around them, restrained ochre cloud bands, lapis night. Full-bleed landscape 3:2, 1536 by 1024. Strictly no text, pseudo-letters, calligraphy, border, frame, margin or signature. No anachronisms and no depictions of the divine or religious figures. No photograph, 3D render or fantasy poster.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion",
+    "attempts": 1,
+    "notes": "Reviewed before conversion"
+  },
+  {
+    "file": "03-marz.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine single-hair brushwork, flat stacked perspective with a high horizon and no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: A memory in the prince's letter, a broad view across the Oxus: Garsivaz presents a closed chest of Turanian gifts on the near bank, two kneeling bearers to either side. A small gold oil flame on the chest is precisely centered. Above, miniature riders head away along a dark riverbank beneath subdued walls. Do not depict multiple separate frames.\n\nGarsivaz, Turanian prince and brother of Afrasiyab, at small Persian manuscript scale: a spare mature man with a narrow warm ivory face, straight nose, alert dark almond eyes under slanted brows and a close pointed black beard. A low russet felt cap with a dull gold band, a dark malachite riding coat with narrow saffron cuffs and a muted rust sash. At an audience he keeps the same felt cap and coat; his hands, gaze and measured posture carry the speech. No crown, no halo.\n\nCOMPOSITION: Keep the stated light at x=50%, y=50% of the entire painting, a single concentrated white-gold point clearly brighter than every star, garment, and vessel. Put key action, faces and the lamp within the central 45% width. Small figures at manuscript scale, layered dark landscape or architecture around them, restrained ochre cloud bands, lapis night. Full-bleed landscape 3:2, 1536 by 1024. Strictly no text, pseudo-letters, calligraphy, border, frame, margin or signature. No anachronisms and no depictions of the divine or religious figures. No photograph, 3D render or fantasy poster.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion",
+    "attempts": 1,
+    "notes": "Reviewed before conversion"
+  },
+  {
+    "file": "04-seal.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine single-hair brushwork, flat stacked perspective with a high horizon and no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: The letter is ready. Siyavash brings the neatly folded ivory silk packet to Rostam on the middle steps of a garden pavilion. The tall lamp's small flame is centered in the gap between their hands but just above the letter. At their backs stand dark cypresses. Put the two on a single rug so details remain visible around the rectangular verse area.\n\nSiyavash, son of Kay Kavus, at small Persian manuscript scale: a long oval face, dark almond eyes and gently curved brows, straight black hair ending at the jaw, and a quiet, level gaze. His youth is expressed by a clean-shaven face. He wears a pale turquoise coat edged with a narrow ivory band, a dark lapis sash and, at court as a young adult, a slender gold fillet with one pearl. As an infant he has only a black tuft and an ivory swaddle with a pale turquoise band. As a child he has rounder cheeks and a plain pale turquoise tunic with no fillet. In travel or arms he retains pale turquoise at the collar and dark lapis at the waist.\n\nAdult Rostam, champion of Iran at small Persian manuscript scale: exceptionally broad shoulders, broad round warm ivory face, dark almond eyes under thick straight black eyebrows, straight nose, black hair and a full square black beard. A low iron helmet and tawny tiger-striped babr-e bayan coat over a vermilion tunic and dark mail, narrow turquoise hem, plain gold belt. No white hair, no crown. Keep the same face and coat on foot or on Rakhsh.\n\nCOMPOSITION: Keep the stated light at x=50%, y=50% of the entire painting, a single concentrated white-gold point clearly brighter than every star, garment, and vessel. Put key action, faces and the lamp within the central 45% width. Small figures at manuscript scale, layered dark landscape or architecture around them, restrained ochre cloud bands, lapis night. Full-bleed landscape 3:2, 1536 by 1024. Strictly no text, pseudo-letters, calligraphy, border, frame, margin or signature. No anachronisms and no depictions of the divine or religious figures. No photograph, 3D render or fantasy poster.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion",
+    "attempts": 1,
+    "notes": "Reviewed before conversion"
+  },
+  {
+    "file": "05-gozaresh.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine single-hair brushwork, flat stacked perspective with a high horizon and no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: Garsivaz has reached Afrasiyab and commends Siyavash. The Turanian king sits in a dark blue flat felt tent, hands on his knees, while the malachite-clad envoy raises a hand with a candid expression. A slender oil lamp between them has its flame at the center, two heaps of empty saddles much dimmer.\n\nGarsivaz, Turanian prince and brother of Afrasiyab, at small Persian manuscript scale: a spare mature man with a narrow warm ivory face, straight nose, alert dark almond eyes under slanted brows and a close pointed black beard. A low russet felt cap with a dull gold band, a dark malachite riding coat with narrow saffron cuffs and a muted rust sash. At an audience he keeps the same felt cap and coat; his hands, gaze and measured posture carry the speech. No crown, no halo.\n\nAfrasiyab, king of Turan, a broad-shouldered mature man at small Persian manuscript scale. A long stern face, dark almond eyes beneath heavy black brows, a straight hooked nose, a short square black beard. A dark indigo coat with a narrow vermilion sash, black mail beneath it, and a low iron helmet with one small dark gold disc. A plain dark horse and a short steel mace when riding. No tall crown, horns, monster features or bright halo. He faces the viewer's right, toward Iran.\n\nCOMPOSITION: Keep the stated light at x=50%, y=50% of the entire painting, a single concentrated white-gold point clearly brighter than every star, garment, and vessel. Put key action, faces and the lamp within the central 45% width. Small figures at manuscript scale, layered dark landscape or architecture around them, restrained ochre cloud bands, lapis night. Full-bleed landscape 3:2, 1536 by 1024. Strictly no text, pseudo-letters, calligraphy, border, frame, margin or signature. No anachronisms and no depictions of the divine or religious figures. No photograph, 3D render or fantasy poster.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion",
+    "attempts": 1,
+    "notes": "Reviewed before conversion"
+  },
+  {
+    "file": "06-khab.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine single-hair brushwork, flat stacked perspective with a high horizon and no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: The Turanian king relaxes slightly as he tells Garsivaz how his dream warned him. Set them small, facing one another just below the centered lamp, between dark tent poles. In the distant high landscape, disordered hills fall away toward a dark valley and a faint isolated gold cloud, unfolding as an echo of the dream. Nothing supernatural with a face or body.\n\nGarsivaz, Turanian prince and brother of Afrasiyab, at small Persian manuscript scale: a spare mature man with a narrow warm ivory face, straight nose, alert dark almond eyes under slanted brows and a close pointed black beard. A low russet felt cap with a dull gold band, a dark malachite riding coat with narrow saffron cuffs and a muted rust sash. At an audience he keeps the same felt cap and coat; his hands, gaze and measured posture carry the speech. No crown, no halo.\n\nAfrasiyab, king of Turan, a broad-shouldered mature man at small Persian manuscript scale. A long stern face, dark almond eyes beneath heavy black brows, a straight hooked nose, a short square black beard. A dark indigo coat with a narrow vermilion sash, black mail beneath it, and a low iron helmet with one small dark gold disc. A plain dark horse and a short steel mace when riding. No tall crown, horns, monster features or bright halo. He faces the viewer's right, toward Iran.\n\nCOMPOSITION: Keep the stated light at x=50%, y=50% of the entire painting, a single concentrated white-gold point clearly brighter than every star, garment, and vessel. Put key action, faces and the lamp within the central 45% width. Small figures at manuscript scale, layered dark landscape or architecture around them, restrained ochre cloud bands, lapis night. Full-bleed landscape 3:2, 1536 by 1024. Strictly no text, pseudo-letters, calligraphy, border, frame, margin or signature. No anachronisms and no depictions of the divine or religious figures. No photograph, 3D render or fantasy poster.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion",
+    "attempts": 1,
+    "notes": "Reviewed before conversion"
+  },
+  {
+    "file": "07-dargah.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine single-hair brushwork, flat stacked perspective with a high horizon and no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: Kavus stands to embrace Rostam in the open palace courtyard. The king's small crown has three petal points and a green stone, beside Rostam's dark helmet. Rakhsh, already dismounted, waits quietly in the back with his irregular rose-red patches. A small flame on a standing lamp precisely at the center divides the dark colonnade.\n\nAdult Rostam, champion of Iran at small Persian manuscript scale: exceptionally broad shoulders, broad round warm ivory face, dark almond eyes under thick straight black eyebrows, straight nose, black hair and a full square black beard. A low iron helmet and tawny tiger-striped babr-e bayan coat over a vermilion tunic and dark mail, narrow turquoise hem, plain gold belt. No white hair, no crown. Keep the same face and coat on foot or on Rakhsh.\n\nRakhsh, Rostam's young stallion at flat Persian manuscript scale: a powerful broad chest, compact back, lean waist, thick neck, black eyes, pointed ears, a long dark tail, and dark steel-coloured hooves. His coat is warm saffron-gold with irregular red-roan patches like rose marks, never a white horse or striped tiger. No wings, horn, writing, decorative brand or human expression. Keep the same marks and dark mane in every scene. When saddled, a restrained ivory saddlecloth with turquoise edging and no letters.\n\nKay Kavus, son of Kay Qobad and king of Iran, a vigorous man of middle years at small Persian manuscript scale. Warm ivory oval face, dark almond eyes, straight nose, trimmed pointed black beard, and black hair just below the ears. A low gold crown with three narrow petal points and a central oval green gemstone, a narrow gold torque and two small gold hoop earrings. Deep lapis robe with tiny gold cypress motifs over ivory, a narrow malachite sash. On campaign he adds a lapis coat of mail beneath the same robe. No European crown, no halo.\n\nCOMPOSITION: Keep the stated light at x=50%, y=50% of the entire painting, a single concentrated white-gold point clearly brighter than every star, garment, and vessel. Put key action, faces and the lamp within the central 45% width. Small figures at manuscript scale, layered dark landscape or architecture around them, restrained ochre cloud bands, lapis night. Full-bleed landscape 3:2, 1536 by 1024. Strictly no text, pseudo-letters, calligraphy, border, frame, margin or signature. No anachronisms and no depictions of the divine or religious figures. No photograph, 3D render or fantasy poster.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion",
+    "attempts": 1,
+    "notes": "Reviewed before conversion"
+  },
+  {
+    "file": "08-namakhan.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine single-hair brushwork, flat stacked perspective with a high horizon and no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: Kavus's old scribe holds a folded letter with an unmarked outward face. Rostam sits forward while Kavus grips his throne's low arm with one hand, his gaze suddenly fixed. All three are small and tightly grouped around a raised single lamp, pure white-gold at center. The court darkens toward ink blue.\n\nKay Kavus, son of Kay Qobad and king of Iran, a vigorous man of middle years at small Persian manuscript scale. Warm ivory oval face, dark almond eyes, straight nose, trimmed pointed black beard, and black hair just below the ears. A low gold crown with three narrow petal points and a central oval green gemstone, a narrow gold torque and two small gold hoop earrings. Deep lapis robe with tiny gold cypress motifs over ivory, a narrow malachite sash. On campaign he adds a lapis coat of mail beneath the same robe. No European crown, no halo.\n\nAdult Rostam, champion of Iran at small Persian manuscript scale: exceptionally broad shoulders, broad round warm ivory face, dark almond eyes under thick straight black eyebrows, straight nose, black hair and a full square black beard. A low iron helmet and tawny tiger-striped babr-e bayan coat over a vermilion tunic and dark mail, narrow turquoise hem, plain gold belt. No white hair, no crown. Keep the same face and coat on foot or on Rakhsh.\n\nKavus's court scribe at small Persian manuscript scale: slender older man, small grey forked beard, grey eyebrows, rounded dark indigo felt cap with a narrow ivory band, muted turquoise robe with plain ochre cuffs. A plain reed pen and a small bronze inkwell, no sword, no crown. Any letter he handles is folded or visually blank.\n\nCOMPOSITION: Keep the stated light at x=50%, y=50% of the entire painting, a single concentrated white-gold point clearly brighter than every star, garment, and vessel. Put key action, faces and the lamp within the central 45% width. Small figures at manuscript scale, layered dark landscape or architecture around them, restrained ochre cloud bands, lapis night. Full-bleed landscape 3:2, 1536 by 1024. Strictly no text, pseudo-letters, calligraphy, border, frame, margin or signature. No anachronisms and no depictions of the divine or religious figures. No photograph, 3D render or fantasy poster.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion",
+    "attempts": 1,
+    "notes": "Reviewed before conversion"
+  },
+  {
+    "file": "09-kineh.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine single-hair brushwork, flat stacked perspective with a high horizon and no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: Quiet confrontation. In a separate chamber of the same palace, Kavus faces Rostam with a palm on a closed dark chest and a dim turquoise wall behind him. Through a narrow unlit upper opening, rows of abandoned shields along a distant pass echo the old wars of which he speaks. The present is anchored by the single small flame between them.\n\nKay Kavus, son of Kay Qobad and king of Iran, a vigorous man of middle years at small Persian manuscript scale. Warm ivory oval face, dark almond eyes, straight nose, trimmed pointed black beard, and black hair just below the ears. A low gold crown with three narrow petal points and a central oval green gemstone, a narrow gold torque and two small gold hoop earrings. Deep lapis robe with tiny gold cypress motifs over ivory, a narrow malachite sash. On campaign he adds a lapis coat of mail beneath the same robe. No European crown, no halo.\n\nAdult Rostam, champion of Iran at small Persian manuscript scale: exceptionally broad shoulders, broad round warm ivory face, dark almond eyes under thick straight black eyebrows, straight nose, black hair and a full square black beard. A low iron helmet and tawny tiger-striped babr-e bayan coat over a vermilion tunic and dark mail, narrow turquoise hem, plain gold belt. No white hair, no crown. Keep the same face and coat on foot or on Rakhsh.\n\nCOMPOSITION: Keep the stated light at x=50%, y=50% of the entire painting, a single concentrated white-gold point clearly brighter than every star, garment, and vessel. Put key action, faces and the lamp within the central 45% width. Small figures at manuscript scale, layered dark landscape or architecture around them, restrained ochre cloud bands, lapis night. Full-bleed landscape 3:2, 1536 by 1024. Strictly no text, pseudo-letters, calligraphy, border, frame, margin or signature. No anachronisms and no depictions of the divine or religious figures. No photograph, 3D render or fantasy poster.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion",
+    "attempts": 1,
+    "notes": "Reviewed before conversion"
+  },
+  {
+    "file": "10-gerogan.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine single-hair brushwork, flat stacked perspective with a high horizon and no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: Kavus points with an open hand to a dull-gold pile of coins offered beside a chest. Rostam looks up at the king without replying. In a high balcony beyond them, small figures in dark coats suggest the absent hostages as a visual echo. The only white-gold point is the bright flame of a brass stand between the two figures.\n\nKay Kavus, son of Kay Qobad and king of Iran, a vigorous man of middle years at small Persian manuscript scale. Warm ivory oval face, dark almond eyes, straight nose, trimmed pointed black beard, and black hair just below the ears. A low gold crown with three narrow petal points and a central oval green gemstone, a narrow gold torque and two small gold hoop earrings. Deep lapis robe with tiny gold cypress motifs over ivory, a narrow malachite sash. On campaign he adds a lapis coat of mail beneath the same robe. No European crown, no halo.\n\nAdult Rostam, champion of Iran at small Persian manuscript scale: exceptionally broad shoulders, broad round warm ivory face, dark almond eyes under thick straight black eyebrows, straight nose, black hair and a full square black beard. A low iron helmet and tawny tiger-striped babr-e bayan coat over a vermilion tunic and dark mail, narrow turquoise hem, plain gold belt. No white hair, no crown. Keep the same face and coat on foot or on Rakhsh.\n\nCOMPOSITION: Keep the stated light at x=50%, y=50% of the entire painting, a single concentrated white-gold point clearly brighter than every star, garment, and vessel. Put key action, faces and the lamp within the central 45% width. Small figures at manuscript scale, layered dark landscape or architecture around them, restrained ochre cloud bands, lapis night. Full-bleed landscape 3:2, 1536 by 1024. Strictly no text, pseudo-letters, calligraphy, border, frame, margin or signature. No anachronisms and no depictions of the divine or religious figures. No photograph, 3D render or fantasy poster.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion",
+    "attempts": 1,
+    "notes": "Reviewed before conversion"
+  },
+  {
+    "file": "11-farman.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine single-hair brushwork, flat stacked perspective with a high horizon and no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: Kavus issues his angry command; it has not been carried out. Show him upright with a severe hand raised at his desk, Rostam silent across the room. One closed treasure chest, an entirely blank folded dispatch, and a single centered little flame on a tall lamp. No victim, prisoner, injury, execution, or fire anywhere except the oil flame.\n\nKay Kavus, son of Kay Qobad and king of Iran, a vigorous man of middle years at small Persian manuscript scale. Warm ivory oval face, dark almond eyes, straight nose, trimmed pointed black beard, and black hair just below the ears. A low gold crown with three narrow petal points and a central oval green gemstone, a narrow gold torque and two small gold hoop earrings. Deep lapis robe with tiny gold cypress motifs over ivory, a narrow malachite sash. On campaign he adds a lapis coat of mail beneath the same robe. No European crown, no halo.\n\nAdult Rostam, champion of Iran at small Persian manuscript scale: exceptionally broad shoulders, broad round warm ivory face, dark almond eyes under thick straight black eyebrows, straight nose, black hair and a full square black beard. A low iron helmet and tawny tiger-striped babr-e bayan coat over a vermilion tunic and dark mail, narrow turquoise hem, plain gold belt. No white hair, no crown. Keep the same face and coat on foot or on Rakhsh.\n\nCOMPOSITION: Keep the stated light at x=50%, y=50% of the entire painting, a single concentrated white-gold point clearly brighter than every star, garment, and vessel. Put key action, faces and the lamp within the central 45% width. Small figures at manuscript scale, layered dark landscape or architecture around them, restrained ochre cloud bands, lapis night. Full-bleed landscape 3:2, 1536 by 1024. Strictly no text, pseudo-letters, calligraphy, border, frame, margin or signature. No anachronisms and no depictions of the divine or religious figures. No photograph, 3D render or fantasy poster.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion",
+    "attempts": 1,
+    "notes": "Reviewed before conversion"
+  },
+  {
+    "file": "12-lashkar.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine single-hair brushwork, flat stacked perspective with a high horizon and no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: The threat of renewed war, evoked as a far-off manuscript column pausing in a midnight mountain defile. Its lead horses are little dark shapes arranged like a diagonal wave; folded, unmarked standards and resting lances only, no battle or fires. One courier lantern over the center of the pass is the single white-gold point.\n\nCOMPOSITION: Keep the stated light at x=50%, y=50% of the entire painting, a single concentrated white-gold point clearly brighter than every star, garment, and vessel. Put key action, faces and the lamp within the central 45% width. Small figures at manuscript scale, layered dark landscape or architecture around them, restrained ochre cloud bands, lapis night. Full-bleed landscape 3:2, 1536 by 1024. Strictly no text, pseudo-letters, calligraphy, border, frame, margin or signature. No anachronisms and no depictions of the divine or religious figures. No photograph, 3D render or fantasy poster.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion",
+    "attempts": 1,
+    "notes": "Reviewed before conversion"
+  },
+  {
+    "file": "13-shenidan.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine single-hair brushwork, flat stacked perspective with a high horizon and no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: Back in the court, Rostam sits square on a small platform, speaks openly and gestures to an unmarked silk letter; Kavus appraises him from a low seat a little higher. The drawn curtains reveal lapis and a still pool rather than soldiers. A hanging lamp's flame midway between the two figures is the exact central light.\n\nKay Kavus, son of Kay Qobad and king of Iran, a vigorous man of middle years at small Persian manuscript scale. Warm ivory oval face, dark almond eyes, straight nose, trimmed pointed black beard, and black hair just below the ears. A low gold crown with three narrow petal points and a central oval green gemstone, a narrow gold torque and two small gold hoop earrings. Deep lapis robe with tiny gold cypress motifs over ivory, a narrow malachite sash. On campaign he adds a lapis coat of mail beneath the same robe. No European crown, no halo.\n\nAdult Rostam, champion of Iran at small Persian manuscript scale: exceptionally broad shoulders, broad round warm ivory face, dark almond eyes under thick straight black eyebrows, straight nose, black hair and a full square black beard. A low iron helmet and tawny tiger-striped babr-e bayan coat over a vermilion tunic and dark mail, narrow turquoise hem, plain gold belt. No white hair, no crown. Keep the same face and coat on foot or on Rakhsh.\n\nCOMPOSITION: Keep the stated light at x=50%, y=50% of the entire painting, a single concentrated white-gold point clearly brighter than every star, garment, and vessel. Put key action, faces and the lamp within the central 45% width. Small figures at manuscript scale, layered dark landscape or architecture around them, restrained ochre cloud bands, lapis night. Full-bleed landscape 3:2, 1536 by 1024. Strictly no text, pseudo-letters, calligraphy, border, frame, margin or signature. No anachronisms and no depictions of the divine or religious figures. No photograph, 3D render or fantasy poster.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion",
+    "attempts": 1,
+    "notes": "Reviewed before conversion"
+  },
+  {
+    "file": "14-peyman-2.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine single-hair brushwork, flat stacked perspective with a high horizon and no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: Rostam sets one open hand beside a sheathed sword and rests the other on his knee while he appeals to Kavus to honor the treaty. The settled sword and a folded letter are on a low stand below the centered light. The figures flank the space, dark cypresses and matte gold tile frame quiet empty outer thirds.\n\nKay Kavus, son of Kay Qobad and king of Iran, a vigorous man of middle years at small Persian manuscript scale. Warm ivory oval face, dark almond eyes, straight nose, trimmed pointed black beard, and black hair just below the ears. A low gold crown with three narrow petal points and a central oval green gemstone, a narrow gold torque and two small gold hoop earrings. Deep lapis robe with tiny gold cypress motifs over ivory, a narrow malachite sash. On campaign he adds a lapis coat of mail beneath the same robe. No European crown, no halo.\n\nAdult Rostam, champion of Iran at small Persian manuscript scale: exceptionally broad shoulders, broad round warm ivory face, dark almond eyes under thick straight black eyebrows, straight nose, black hair and a full square black beard. A low iron helmet and tawny tiger-striped babr-e bayan coat over a vermilion tunic and dark mail, narrow turquoise hem, plain gold belt. No white hair, no crown. Keep the same face and coat on foot or on Rakhsh.\n\nCOMPOSITION: Keep the stated light at x=50%, y=50% of the entire painting, a single concentrated white-gold point clearly brighter than every star, garment, and vessel. Put key action, faces and the lamp within the central 45% width. Small figures at manuscript scale, layered dark landscape or architecture around them, restrained ochre cloud bands, lapis night. Full-bleed landscape 3:2, 1536 by 1024. Strictly no text, pseudo-letters, calligraphy, border, frame, margin or signature. No anachronisms and no depictions of the divine or religious figures. No photograph, 3D render or fantasy poster.\n\nUse a wide palace courtyard with large areas of dark blue-grey paving and cypress shadows. The faraway tiny gathering sits on a single rug: Rostam and Kavus entirely between x=33% and x=67%, old companions talking low across the sheathed sword and folded letter. No soldiers, no large animals, no bright yellow or gold ground. One small flame at the vertical center of the image, above the sword.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion",
+    "attempts": 2,
+    "notes": "Reviewed before conversion"
+  },
+  {
+    "file": "15-farzand.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine single-hair brushwork, flat stacked perspective with a high horizon and no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: A severe, restrained exchange across a threshold: Rostam kneels formally, one hand to his breast, and Kavus sits motionless under a dark indigo canopy. Place them inside a central portal of geometric tiles, their faces at x=38% and x=62%. A single raised oil flame at x=50%, y=50% enters the narrow space between them.\n\nKay Kavus, son of Kay Qobad and king of Iran, a vigorous man of middle years at small Persian manuscript scale. Warm ivory oval face, dark almond eyes, straight nose, trimmed pointed black beard, and black hair just below the ears. A low gold crown with three narrow petal points and a central oval green gemstone, a narrow gold torque and two small gold hoop earrings. Deep lapis robe with tiny gold cypress motifs over ivory, a narrow malachite sash. On campaign he adds a lapis coat of mail beneath the same robe. No European crown, no halo.\n\nAdult Rostam, champion of Iran at small Persian manuscript scale: exceptionally broad shoulders, broad round warm ivory face, dark almond eyes under thick straight black eyebrows, straight nose, black hair and a full square black beard. A low iron helmet and tawny tiger-striped babr-e bayan coat over a vermilion tunic and dark mail, narrow turquoise hem, plain gold belt. No white hair, no crown. Keep the same face and coat on foot or on Rakhsh.\n\nCOMPOSITION: Keep the stated light at x=50%, y=50% of the entire painting, a single concentrated white-gold point clearly brighter than every star, garment, and vessel. Put key action, faces and the lamp within the central 45% width. Small figures at manuscript scale, layered dark landscape or architecture around them, restrained ochre cloud bands, lapis night. Full-bleed landscape 3:2, 1536 by 1024. Strictly no text, pseudo-letters, calligraphy, border, frame, margin or signature. No anachronisms and no depictions of the divine or religious figures. No photograph, 3D render or fantasy poster.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion",
+    "attempts": 1,
+    "notes": "Reviewed before conversion"
+  },
+  {
+    "file": "16-khashm.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine single-hair brushwork, flat stacked perspective with a high horizon and no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: Kavus rises abruptly, his deep lapis cypress-patterned robe falling in angular folds; Rostam sits back and turns his broad face toward the king. A tense square of dark open floor balances the two figures. At its center a tall brass stand bears the single small flame, slightly above their hands. Spare red accents on Rostam's tunic only.\n\nKay Kavus, son of Kay Qobad and king of Iran, a vigorous man of middle years at small Persian manuscript scale. Warm ivory oval face, dark almond eyes, straight nose, trimmed pointed black beard, and black hair just below the ears. A low gold crown with three narrow petal points and a central oval green gemstone, a narrow gold torque and two small gold hoop earrings. Deep lapis robe with tiny gold cypress motifs over ivory, a narrow malachite sash. On campaign he adds a lapis coat of mail beneath the same robe. No European crown, no halo.\n\nAdult Rostam, champion of Iran at small Persian manuscript scale: exceptionally broad shoulders, broad round warm ivory face, dark almond eyes under thick straight black eyebrows, straight nose, black hair and a full square black beard. A low iron helmet and tawny tiger-striped babr-e bayan coat over a vermilion tunic and dark mail, narrow turquoise hem, plain gold belt. No white hair, no crown. Keep the same face and coat on foot or on Rakhsh.\n\nCOMPOSITION: Keep the stated light at x=50%, y=50% of the entire painting, a single concentrated white-gold point clearly brighter than every star, garment, and vessel. Put key action, faces and the lamp within the central 45% width. Small figures at manuscript scale, layered dark landscape or architecture around them, restrained ochre cloud bands, lapis night. Full-bleed landscape 3:2, 1536 by 1024. Strictly no text, pseudo-letters, calligraphy, border, frame, margin or signature. No anachronisms and no depictions of the divine or religious figures. No photograph, 3D render or fantasy poster.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion",
+    "attempts": 1,
+    "notes": "Reviewed before conversion"
+  },
+  {
+    "file": "17-tus.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine single-hair brushwork, flat stacked perspective with a high horizon and no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: The king orders Rostam to stay and gives instructions for Tus and Siyavash. Kavus puts his hand down beside a folded silk dispatch as Rostam turns toward the door. At a dim upper terrace a saddled camel waits in miniature scale. The only luminous point is a hanging metal lantern over the letter at x=50%, y=50%.\n\nKay Kavus, son of Kay Qobad and king of Iran, a vigorous man of middle years at small Persian manuscript scale. Warm ivory oval face, dark almond eyes, straight nose, trimmed pointed black beard, and black hair just below the ears. A low gold crown with three narrow petal points and a central oval green gemstone, a narrow gold torque and two small gold hoop earrings. Deep lapis robe with tiny gold cypress motifs over ivory, a narrow malachite sash. On campaign he adds a lapis coat of mail beneath the same robe. No European crown, no halo.\n\nAdult Rostam, champion of Iran at small Persian manuscript scale: exceptionally broad shoulders, broad round warm ivory face, dark almond eyes under thick straight black eyebrows, straight nose, black hair and a full square black beard. A low iron helmet and tawny tiger-striped babr-e bayan coat over a vermilion tunic and dark mail, narrow turquoise hem, plain gold belt. No white hair, no crown. Keep the same face and coat on foot or on Rakhsh.\n\nCOMPOSITION: Keep the stated light at x=50%, y=50% of the entire painting, a single concentrated white-gold point clearly brighter than every star, garment, and vessel. Put key action, faces and the lamp within the central 45% width. Small figures at manuscript scale, layered dark landscape or architecture around them, restrained ochre cloud bands, lapis night. Full-bleed landscape 3:2, 1536 by 1024. Strictly no text, pseudo-letters, calligraphy, border, frame, margin or signature. No anachronisms and no depictions of the divine or religious figures. No photograph, 3D render or fantasy poster.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion",
+    "attempts": 1,
+    "notes": "Reviewed before conversion"
+  },
+  {
+    "file": "18-boron.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine single-hair brushwork, flat stacked perspective with a high horizon and no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: Rostam walks out of the court at night looking back over one shoulder, his brow tense, tiger coat moving with the step. Kavus remains inside, reduced in scale. Keep both men within the central palace arch. A lamp held high beside the gate provides the exact central white-gold light.\n\nAdult Rostam, champion of Iran at small Persian manuscript scale: exceptionally broad shoulders, broad round warm ivory face, dark almond eyes under thick straight black eyebrows, straight nose, black hair and a full square black beard. A low iron helmet and tawny tiger-striped babr-e bayan coat over a vermilion tunic and dark mail, narrow turquoise hem, plain gold belt. No white hair, no crown. Keep the same face and coat on foot or on Rakhsh.\n\nKay Kavus, son of Kay Qobad and king of Iran, a vigorous man of middle years at small Persian manuscript scale. Warm ivory oval face, dark almond eyes, straight nose, trimmed pointed black beard, and black hair just below the ears. A low gold crown with three narrow petal points and a central oval green gemstone, a narrow gold torque and two small gold hoop earrings. Deep lapis robe with tiny gold cypress motifs over ivory, a narrow malachite sash. On campaign he adds a lapis coat of mail beneath the same robe. No European crown, no halo.\n\nCOMPOSITION: Keep the stated light at x=50%, y=50% of the entire painting, a single concentrated white-gold point clearly brighter than every star, garment, and vessel. Put key action, faces and the lamp within the central 45% width. Small figures at manuscript scale, layered dark landscape or architecture around them, restrained ochre cloud bands, lapis night. Full-bleed landscape 3:2, 1536 by 1024. Strictly no text, pseudo-letters, calligraphy, border, frame, margin or signature. No anachronisms and no depictions of the divine or religious figures. No photograph, 3D render or fantasy poster.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion",
+    "attempts": 1,
+    "notes": "Reviewed before conversion"
+  },
+  {
+    "file": "19-kus.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine single-hair brushwork, flat stacked perspective with a high horizon and no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: Tus in saffron and bronze helmet prepares to set out. A drummer waits by the slender standard and small ranks of horses and baggage stand in stacked depth. A small swift camel already departs farther up the road. One precise journey lantern in the middle lights the commander and drum, while dark walls and cypresses close the frame.\n\nTus, son of Nowzar, a broad, mature Iranian commander at small Persian manuscript scale, with a square olive face, thick black moustache, short squared beard, and a narrow scar in his left eyebrow. Saffron riding coat with an ivory collar and lapis cuffs, a plain bronze helmet with a small black plume outdoors. A round dark bronze shield with an ivory rim in battle. No crown, halo or jewels.\n\nCOMPOSITION: Keep the stated light at x=50%, y=50% of the entire painting, a single concentrated white-gold point clearly brighter than every star, garment, and vessel. Put key action, faces and the lamp within the central 45% width. Small figures at manuscript scale, layered dark landscape or architecture around them, restrained ochre cloud bands, lapis night. Full-bleed landscape 3:2, 1536 by 1024. Strictly no text, pseudo-letters, calligraphy, border, frame, margin or signature. No anachronisms and no depictions of the divine or religious figures. No photograph, 3D render or fantasy poster.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion",
+    "attempts": 1,
+    "notes": "Reviewed before conversion"
+  }
+]

@@ -1,0 +1,340 @@
+[
+  {
+    "file": "00-godargah-e-kang.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: An unoccupied mountain-road threshold after Siyavash and Piran's lakeshore conversation. A pale ribbon of water recedes beyond the gate and a remote dark mountain rises high, its summit fortress almost hidden as a thin patterned silhouette. One small white-gold lamp is suspended beneath the stone arch.\n\nCOMPOSITION: Keep the little lamp at exact centre and the gate opening inside the central 45% of width. Flat stacked rock shelves and dark plane trees, with no figure or moon. Full-bleed landscape 3:2, 1536 by 1024. Strictly no text, pseudo-letters, calligraphy, borders, frame, margin or signature. No anachronisms and no depictions of the divine or religious figures. No photograph, 3D render or fantasy poster.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion",
+    "attempts": 1,
+    "notes": "Visually reviewed before conversion"
+  },
+  {
+    "file": "01-yad.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: A long-empty audience court after its singers and kings have gone: an unoccupied low seat, folded carpet and one abandoned pearwood lute. High dark arches and a remote mountain ridge suggest the missing mountain recluse. The tiny centre lamp on a table is the only luminous point. Empty scene, no human likeness.\n\nCOMPOSITION: Keep the people and the crucial gesture inside the central 45% of width. Fully flat, stacked miniature space with figures small relative to landscape and architecture. Put the one brightest, very compact white-gold light described above at image centre (50%, 50%). Full-bleed landscape 3:2, 1536 by 1024. Strictly no text, pseudo-letters, calligraphy, borders, frame, margin or signature. No anachronisms and no depictions of the divine or religious figures. No photograph, 3D render or fantasy poster.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion",
+    "attempts": 1,
+    "notes": "Visually reviewed before conversion"
+  },
+  {
+    "file": "02-khak.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: A shallow clay bowl of dark earth on a rough low wall beside one small white-gold wick. An empty path climbs toward a distant ridge and disappears across it. Plain dark lapis sky and flat layered rock, with no person or grave markers.\n\nCOMPOSITION: Keep the people and the crucial gesture inside the central 45% of width. Fully flat, stacked miniature space with figures small relative to landscape and architecture. Put the one brightest, very compact white-gold light described above at image centre (50%, 50%). Full-bleed landscape 3:2, 1536 by 1024. Strictly no text, pseudo-letters, calligraphy, borders, frame, margin or signature. No anachronisms and no depictions of the divine or religious figures. No photograph, 3D render or fantasy poster.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion",
+    "attempts": 1,
+    "notes": "Visually reviewed before conversion"
+  },
+  {
+    "file": "03-nameh-2.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: A closed, worn ivory-bound manuscript and a simple low royal circlet rest on a broad rock shelf, the folded layers of an old banner beneath them. No cover marks, words or visible writing. A single oil wick at x=50%, y=49% lets the manuscript gold and dull metal fall into shadow.\n\nCOMPOSITION: Keep the people and the crucial gesture inside the central 45% of width. Fully flat, stacked miniature space with figures small relative to landscape and architecture. Put the one brightest, very compact white-gold light described above at image centre (50%, 50%). Full-bleed landscape 3:2, 1536 by 1024. Strictly no text, pseudo-letters, calligraphy, borders, frame, margin or signature. No anachronisms and no depictions of the divine or religious figures. No photograph, 3D render or fantasy poster.\n\nA strictly inanimate tabletop still life, with zero people, figures, portraits or living creatures in the entire image. Use only a shut unmarked book, a small low metal circlet distinct from the cover, dark draped cloth, and a single white-gold wick at the visual centre. The landscape behind them is entirely empty. No moon or other lights.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion",
+    "attempts": 2,
+    "notes": "The first composition introduced two men around the book. The replacement keeps the narrator’s objects in an empty landscape."
+  },
+  {
+    "file": "04-durdaast.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: Aerial manuscript panorama of the sea of China in dark stacked horizontal bands, one tiny wooden sail near the centre, and, far beyond the shore, the barely visible outline of a fortress mountain. A single white-gold lantern in a sheltered stone landing at the centre, above the waves. No moon.\n\nCOMPOSITION: Keep the people and the crucial gesture inside the central 45% of width. Fully flat, stacked miniature space with figures small relative to landscape and architecture. Put the one brightest, very compact white-gold light described above at image centre (50%, 50%). Full-bleed landscape 3:2, 1536 by 1024. Strictly no text, pseudo-letters, calligraphy, borders, frame, margin or signature. No anachronisms and no depictions of the divine or religious figures. No photograph, 3D render or fantasy poster.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion",
+    "attempts": 1,
+    "notes": "Visually reviewed before conversion"
+  },
+  {
+    "file": "05-kuh.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: Layers of quiet ochre desert give way to a chain of little walled towns and a vast slate-lapis mountain over them. At exact image centre place a white-gold lamp in the arch of a small inland town. The fortress is still far away and barely discernible. No moon or other lights.\n\nCOMPOSITION: Keep the people and the crucial gesture inside the central 45% of width. Fully flat, stacked miniature space with figures small relative to landscape and architecture. Put the one brightest, very compact white-gold light described above at image centre (50%, 50%). Full-bleed landscape 3:2, 1536 by 1024. Strictly no text, pseudo-letters, calligraphy, borders, frame, margin or signature. No anachronisms and no depictions of the divine or religious figures. No photograph, 3D render or fantasy poster.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion",
+    "attempts": 1,
+    "notes": "Visually reviewed before conversion"
+  },
+  {
+    "file": "06-tangna.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: A very narrow S-shaped passage between immense steep folds of rock, with a single fortification gate embedded in the far slope. Five tiny stationary guards stand at its foot to show the scale of the defile. No clash, armies or weapon emphasis. The only white-gold light is the central guardhouse wick in the gateway.\n\nCOMPOSITION: Keep the people and the crucial gesture inside the central 45% of width. Fully flat, stacked miniature space with figures small relative to landscape and architecture. Put the one brightest, very compact white-gold light described above at image centre (50%, 50%). Full-bleed landscape 3:2, 1536 by 1024. Strictly no text, pseudo-letters, calligraphy, borders, frame, margin or signature. No anachronisms and no depictions of the divine or religious figures. No photograph, 3D render or fantasy poster.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion",
+    "attempts": 1,
+    "notes": "Visually reviewed before conversion"
+  },
+  {
+    "file": "07-bagh-o-juy.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: A steep stacked city garden beyond the entrance, woven with baths, blue iwans, narrow rills, a pair of small deer on a rocky shelf and one peacock at the edge. A tiny white-gold oil lamp in the central domed garden pavilion shines above a dark turquoise channel. No moon.\n\nCOMPOSITION: Keep the people and the crucial gesture inside the central 45% of width. Fully flat, stacked miniature space with figures small relative to landscape and architecture. Put the one brightest, very compact white-gold light described above at image centre (50%, 50%). Full-bleed landscape 3:2, 1536 by 1024. Strictly no text, pseudo-letters, calligraphy, borders, frame, margin or signature. No anachronisms and no depictions of the divine or religious figures. No photograph, 3D render or fantasy poster.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion",
+    "attempts": 1,
+    "notes": "Visually reviewed before conversion"
+  },
+  {
+    "file": "08-bahar.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: A flat spring garden behind the walls with plane trees, a cypress walk, hyacinths, great bowls of fruit and very clear little watercourses. A white-gold gardener's lamp at the crossing of the rills catches the narrow arc of a footbridge. Landscape-sized garden with no people or moon.\n\nCOMPOSITION: Keep the people and the crucial gesture inside the central 45% of width. Fully flat, stacked miniature space with figures small relative to landscape and architecture. Put the one brightest, very compact white-gold light described above at image centre (50%, 50%). Full-bleed landscape 3:2, 1536 by 1024. Strictly no text, pseudo-letters, calligraphy, borders, frame, margin or signature. No anachronisms and no depictions of the divine or religious figures. No photograph, 3D render or fantasy poster.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion",
+    "attempts": 1,
+    "notes": "Visually reviewed before conversion"
+  },
+  {
+    "file": "09-didgah.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: Siyavash is a small figure at the open edge of an indigo mountain terrace, turned toward the broad plain beyond the gardens and tall blue iwans. Place his face at x=58%, y=33%, with the one white-gold light on a waist-high railing at x=50%, y=50%. The skyline is dark; no moon.\n\nSiyavash, son of Kay Kavus, at small Persian manuscript scale: a long oval face, dark almond eyes and gently curved brows, straight black hair ending at the jaw, and a quiet, level gaze. His youth is expressed by a clean-shaven face. He wears a pale turquoise coat edged with a narrow ivory band, a dark lapis sash and, at court as a young adult, a slender gold fillet with one pearl. As an infant he has only a black tuft and an ivory swaddle with a pale turquoise band. As a child he has rounder cheeks and a plain pale turquoise tunic with no fillet. In travel or arms he retains pale turquoise at the collar and dark lapis at the waist.\n\nCOMPOSITION: Keep the people and the crucial gesture inside the central 45% of width. Fully flat, stacked miniature space with figures small relative to landscape and architecture. Put the one brightest, very compact white-gold light described above at image centre (50%, 50%). Full-bleed landscape 3:2, 1536 by 1024. Strictly no text, pseudo-letters, calligraphy, borders, frame, margin or signature. No anachronisms and no depictions of the divine or religious figures. No photograph, 3D render or fantasy poster.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion",
+    "attempts": 1,
+    "notes": "Visually reviewed before conversion"
+  },
+  {
+    "file": "10-divar.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: Show the enormous wall of layered cream marble, dark stone and pale lime plaster following an almost vertical ridge above a deep ravine. Two tiny masons stand on a step near a low central lamp. Siyavash watches at small scale from the upper-middle end of the scaffold. Place the one white-gold work lamp in a tiny window at x=50%, y=49%; the skyline stays subdued.\n\nSiyavash, son of Kay Kavus, at small Persian manuscript scale: a long oval face, dark almond eyes and gently curved brows, straight black hair ending at the jaw, and a quiet, level gaze. His youth is expressed by a clean-shaven face. He wears a pale turquoise coat edged with a narrow ivory band, a dark lapis sash and, at court as a young adult, a slender gold fillet with one pearl. As an infant he has only a black tuft and an ivory swaddle with a pale turquoise band. As a child he has rounder cheeks and a plain pale turquoise tunic with no fillet. In travel or arms he retains pale turquoise at the collar and dark lapis at the waist.\n\nCOMPOSITION: Keep the people and the crucial gesture inside the central 45% of width. Fully flat, stacked miniature space with figures small relative to landscape and architecture. Put the one brightest, very compact white-gold light described above at image centre (50%, 50%). Full-bleed landscape 3:2, 1536 by 1024. Strictly no text, pseudo-letters, calligraphy, borders, frame, margin or signature. No anachronisms and no depictions of the divine or religious figures. No photograph, 3D render or fantasy poster.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion",
+    "attempts": 1,
+    "notes": "Visually reviewed before conversion"
+  },
+  {
+    "file": "11-maghak.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: A sheer mountain summit above an immense surrounding ditch, seen from across the cut, the edges drawn as flat mineral-blue rock shelves. A very small white-gold flame within a central, unoccupied stone niche evokes the narrator's praise. Render the remaining scene as pure landscape and architecture. No faces, figures, halos, religious likenesses or inscriptions. No moon.\n\nCOMPOSITION: Keep the people and the crucial gesture inside the central 45% of width. Fully flat, stacked miniature space with figures small relative to landscape and architecture. Put the one brightest, very compact white-gold light described above at image centre (50%, 50%). Full-bleed landscape 3:2, 1536 by 1024. Strictly no text, pseudo-letters, calligraphy, borders, frame, margin or signature. No anachronisms and no depictions of the divine or religious figures. No photograph, 3D render or fantasy poster.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion",
+    "attempts": 1,
+    "notes": "Visually reviewed before conversion"
+  },
+  {
+    "file": "12-sorayya.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: High stacked ramparts, indigo domes and gardens of the completed fortress-city stretch upward toward a muted cluster of six tiny blue-grey pinpricks, the Pleiades. A compact warm-white lantern in a central arched tower window is the only luminous focal point. Full miniature texture and high horizon. No writing or moon.\n\nCOMPOSITION: Keep the people and the crucial gesture inside the central 45% of width. Fully flat, stacked miniature space with figures small relative to landscape and architecture. Put the one brightest, very compact white-gold light described above at image centre (50%, 50%). Full-bleed landscape 3:2, 1536 by 1024. Strictly no text, pseudo-letters, calligraphy, borders, frame, margin or signature. No anachronisms and no depictions of the divine or religious figures. No photograph, 3D render or fantasy poster.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion",
+    "attempts": 1,
+    "notes": "Visually reviewed before conversion"
+  },
+  {
+    "file": "13-saray-e-sepanj.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: A just-finished blue garden iwan with cushions, trays of gifts and an empty low divan. The stillness makes the abundance feel temporary. A single white-gold lamp on a tall thin stand is at centre, in front of the empty place. No person, starburst or moon.\n\nCOMPOSITION: Keep the people and the crucial gesture inside the central 45% of width. Fully flat, stacked miniature space with figures small relative to landscape and architecture. Put the one brightest, very compact white-gold light described above at image centre (50%, 50%). Full-bleed landscape 3:2, 1536 by 1024. Strictly no text, pseudo-letters, calligraphy, borders, frame, margin or signature. No anachronisms and no depictions of the divine or religious figures. No photograph, 3D render or fantasy poster.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion",
+    "attempts": 1,
+    "notes": "Visually reviewed before conversion"
+  },
+  {
+    "file": "14-takht-e-khali.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: An empty throne seen in an imagined nocturnal court. A low iron cap with a dull gold disk and a strip of vermilion cloth beside it evoke Afrasiyab without showing him. Across a tiled step, a pale turquoise sash lies folded in shadow. A tiny white-gold wick on the centre riser lights the now vacant place. No people.\n\nCOMPOSITION: Keep the people and the crucial gesture inside the central 45% of width. Fully flat, stacked miniature space with figures small relative to landscape and architecture. Put the one brightest, very compact white-gold light described above at image centre (50%, 50%). Full-bleed landscape 3:2, 1536 by 1024. Strictly no text, pseudo-letters, calligraphy, borders, frame, margin or signature. No anachronisms and no depictions of the divine or religious figures. No photograph, 3D render or fantasy poster.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion",
+    "attempts": 1,
+    "notes": "Visually reviewed before conversion"
+  },
+  {
+    "file": "15-peyman-2.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: Piran's open palm rests lightly against his chest as he reassures Siyavash under a deep lapis cypress balcony. Use small half-length figures at x=39 and 61%, both eye lines near y=34%. One white-gold wick set into a central balcony post at y=50% is the only light. No moon.\n\nPiran, veteran commander of Turan at small Persian manuscript scale: tall and spare, a long tawny face, gentle dark almond eyes, high cheekbones and a long tapered grey beard. Low ridged iron helmet over a plain muted turquoise wrap, smoke-blue lamellar over a pale ochre riding coat and thin ivory sash. In the field he rides a dun horse with a smoke-blue saddlecloth. No crown or halo.\n\nSiyavash, son of Kay Kavus, at small Persian manuscript scale: a long oval face, dark almond eyes and gently curved brows, straight black hair ending at the jaw, and a quiet, level gaze. His youth is expressed by a clean-shaven face. He wears a pale turquoise coat edged with a narrow ivory band, a dark lapis sash and, at court as a young adult, a slender gold fillet with one pearl. As an infant he has only a black tuft and an ivory swaddle with a pale turquoise band. As a child he has rounder cheeks and a plain pale turquoise tunic with no fillet. In travel or arms he retains pale turquoise at the collar and dark lapis at the waist.\n\nCOMPOSITION: Keep the people and the crucial gesture inside the central 45% of width. Fully flat, stacked miniature space with figures small relative to landscape and architecture. Put the one brightest, very compact white-gold light described above at image centre (50%, 50%). Full-bleed landscape 3:2, 1536 by 1024. Strictly no text, pseudo-letters, calligraphy, borders, frame, margin or signature. No anachronisms and no depictions of the divine or religious figures. No photograph, 3D render or fantasy poster.\n\nPay attention to the whole canvas geometry. Let the heads of both men sit in the upper third, eye lines at y=30–33%, widely spaced at x=36 and 64%, separated from the flame below at x=50%, y=51–53%. Show an open parapet outdoors with the people above a broad rocky foreground, not beneath a roofed pavilion. The two faces and the hand against the chest remain the quiet central action. No additional foreground figures, no moon.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion",
+    "attempts": 2,
+    "notes": "The desktop verse panel covered the speakers’ lower faces during Piran’s pledge."
+  },
+  {
+    "file": "16-raaz.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: The two men sit on a rooftop with the blue fortress below, Siyavash pointing toward restrained dull blue star rosettes as Piran listens. Their heads are in the upper middle above the one white-gold lamp on the parapet at mid-height. No moon and no celestial figures.\n\nPiran, veteran commander of Turan at small Persian manuscript scale: tall and spare, a long tawny face, gentle dark almond eyes, high cheekbones and a long tapered grey beard. Low ridged iron helmet over a plain muted turquoise wrap, smoke-blue lamellar over a pale ochre riding coat and thin ivory sash. In the field he rides a dun horse with a smoke-blue saddlecloth. No crown or halo.\n\nSiyavash, son of Kay Kavus, at small Persian manuscript scale: a long oval face, dark almond eyes and gently curved brows, straight black hair ending at the jaw, and a quiet, level gaze. His youth is expressed by a clean-shaven face. He wears a pale turquoise coat edged with a narrow ivory band, a dark lapis sash and, at court as a young adult, a slender gold fillet with one pearl. As an infant he has only a black tuft and an ivory swaddle with a pale turquoise band. As a child he has rounder cheeks and a plain pale turquoise tunic with no fillet. In travel or arms he retains pale turquoise at the collar and dark lapis at the waist.\n\nCOMPOSITION: Keep the people and the crucial gesture inside the central 45% of width. Fully flat, stacked miniature space with figures small relative to landscape and architecture. Put the one brightest, very compact white-gold light described above at image centre (50%, 50%). Full-bleed landscape 3:2, 1536 by 1024. Strictly no text, pseudo-letters, calligraphy, borders, frame, margin or signature. No anachronisms and no depictions of the divine or religious figures. No photograph, 3D render or fantasy poster.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion",
+    "attempts": 1,
+    "notes": "Visually reviewed before conversion"
+  },
+  {
+    "file": "17-gush.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: On a narrow mountain road Siyavash speaks from his black horse and Piran inclines his head from the dun. Both riders are small, their faces y=31–36% and within x=33–66%, above the single white-gold wick in a stone niche at x=50%, y=48%. Quiet starless night and stacked cliffs.\n\nPiran, veteran commander of Turan at small Persian manuscript scale: tall and spare, a long tawny face, gentle dark almond eyes, high cheekbones and a long tapered grey beard. Low ridged iron helmet over a plain muted turquoise wrap, smoke-blue lamellar over a pale ochre riding coat and thin ivory sash. In the field he rides a dun horse with a smoke-blue saddlecloth. No crown or halo.\n\nSiyavash, son of Kay Kavus, at small Persian manuscript scale: a long oval face, dark almond eyes and gently curved brows, straight black hair ending at the jaw, and a quiet, level gaze. His youth is expressed by a clean-shaven face. He wears a pale turquoise coat edged with a narrow ivory band, a dark lapis sash and, at court as a young adult, a slender gold fillet with one pearl. As an infant he has only a black tuft and an ivory swaddle with a pale turquoise band. As a child he has rounder cheeks and a plain pale turquoise tunic with no fillet. In travel or arms he retains pale turquoise at the collar and dark lapis at the waist.\n\nShabrang Behzad, Siyavash's swift black Arabian horse, at small Persian manuscript scale. Ink-black coat, mane and tail, a slim curved neck, dark eye, no white blaze or stockings, a narrow gilt bridle and a dark lapis saddlecloth with a plain ivory edge. Flat Safavid miniature drawing.\n\nCOMPOSITION: Keep the people and the crucial gesture inside the central 45% of width. Fully flat, stacked miniature space with figures small relative to landscape and architecture. Put the one brightest, very compact white-gold light described above at image centre (50%, 50%). Full-bleed landscape 3:2, 1536 by 1024. Strictly no text, pseudo-letters, calligraphy, borders, frame, margin or signature. No anachronisms and no depictions of the divine or religious figures. No photograph, 3D render or fantasy poster.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion",
+    "attempts": 1,
+    "notes": "Visually reviewed before conversion"
+  },
+  {
+    "file": "18-sarnevesht.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: A restrained, symbolic still life on a dark stone ledge: one fallen pale turquoise sash and a dislodged slender gold fillet with one pearl. A tiny oil flame stands upright at the centre. Two empty carved gates on distant opposing ridges imply unrest between countries. No people, visible harm or battlefield.\n\nCOMPOSITION: Keep the people and the crucial gesture inside the central 45% of width. Fully flat, stacked miniature space with figures small relative to landscape and architecture. Put the one brightest, very compact white-gold light described above at image centre (50%, 50%). Full-bleed landscape 3:2, 1536 by 1024. Strictly no text, pseudo-letters, calligraphy, borders, frame, margin or signature. No anachronisms and no depictions of the divine or religious figures. No photograph, 3D render or fantasy poster.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion",
+    "attempts": 1,
+    "notes": "Visually reviewed before conversion"
+  },
+  {
+    "file": "19-derafsh.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: Imagined aftermath across a broad cultivated plain, with distant dark ranks suggested by tiny silhouettes, red, yellow, black and purple pennants, and a quiet unattended cart at a ford. A single white-gold lamp on the ford's central stone parapet. The scene is symbolic and distant with no clash, wounds or bodies.\n\nCOMPOSITION: Keep the people and the crucial gesture inside the central 45% of width. Fully flat, stacked miniature space with figures small relative to landscape and architecture. Put the one brightest, very compact white-gold light described above at image centre (50%, 50%). Full-bleed landscape 3:2, 1536 by 1024. Strictly no text, pseudo-letters, calligraphy, borders, frame, margin or signature. No anachronisms and no depictions of the divine or religious figures. No photograph, 3D render or fantasy poster.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion",
+    "attempts": 1,
+    "notes": "Visually reviewed before conversion"
+  },
+  {
+    "file": "20-dud.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: A distant once-flourishing walled town seen from a dark vineyard, with pale low ribbons of smoke breaking up a muted lapis skyline. One low table with two simple cups and an illuminated wick at its centre occupies a narrow foreground shelf, echoing the invitation to share what time remains. No figures, firestorm or moon.\n\nCOMPOSITION: Keep the people and the crucial gesture inside the central 45% of width. Fully flat, stacked miniature space with figures small relative to landscape and architecture. Put the one brightest, very compact white-gold light described above at image centre (50%, 50%). Full-bleed landscape 3:2, 1536 by 1024. Strictly no text, pseudo-letters, calligraphy, borders, frame, margin or signature. No anachronisms and no depictions of the divine or religious figures. No photograph, 3D render or fantasy poster.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion",
+    "attempts": 1,
+    "notes": "Visually reviewed before conversion"
+  },
+  {
+    "file": "21-anduh.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: Piran alone under a narrow dark arch, his head lowered just above and left of one centre basin lamp. Hint at the road from Iran by an unoccupied descending path behind the arch. Small figure with face at y=35%, flame at y=50%. No moon.\n\nPiran, veteran commander of Turan at small Persian manuscript scale: tall and spare, a long tawny face, gentle dark almond eyes, high cheekbones and a long tapered grey beard. Low ridged iron helmet over a plain muted turquoise wrap, smoke-blue lamellar over a pale ochre riding coat and thin ivory sash. In the field he rides a dun horse with a smoke-blue saddlecloth. No crown or halo.\n\nCOMPOSITION: Keep the people and the crucial gesture inside the central 45% of width. Fully flat, stacked miniature space with figures small relative to landscape and architecture. Put the one brightest, very compact white-gold light described above at image centre (50%, 50%). Full-bleed landscape 3:2, 1536 by 1024. Strictly no text, pseudo-letters, calligraphy, borders, frame, margin or signature. No anachronisms and no depictions of the divine or religious figures. No photograph, 3D render or fantasy poster.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion",
+    "attempts": 1,
+    "notes": "Visually reviewed before conversion"
+  },
+  {
+    "file": "22-yad-e-iran.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: A painted memory within the scene: Piran stands small at an open garden doorway beside a slender tree. Across the dark opening, an empty distant low throne and a muted lapis canopy suggest the Iranian court he suspects Siyavash misses. One white-gold wick on a ledge at exact centre. No other figures or moon.\n\nPiran, veteran commander of Turan at small Persian manuscript scale: tall and spare, a long tawny face, gentle dark almond eyes, high cheekbones and a long tapered grey beard. Low ridged iron helmet over a plain muted turquoise wrap, smoke-blue lamellar over a pale ochre riding coat and thin ivory sash. In the field he rides a dun horse with a smoke-blue saddlecloth. No crown or halo.\n\nCOMPOSITION: Keep the people and the crucial gesture inside the central 45% of width. Fully flat, stacked miniature space with figures small relative to landscape and architecture. Put the one brightest, very compact white-gold light described above at image centre (50%, 50%). Full-bleed landscape 3:2, 1536 by 1024. Strictly no text, pseudo-letters, calligraphy, borders, frame, margin or signature. No anachronisms and no depictions of the divine or religious figures. No photograph, 3D render or fantasy poster.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion",
+    "attempts": 1,
+    "notes": "Visually reviewed before conversion"
+  },
+  {
+    "file": "23-khvan.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: On a low open terrace, Siyavash and Piran sit across a golden spread, with one musician holding a long-necked lute and another with a frame drum farther back. The two principal heads are above the lamp and at x=38% and 61%, y=34%. One small white-gold oil flame at x=50%, y=50%; the terrace looks out across the mountains. No moon.\n\nPiran, veteran commander of Turan at small Persian manuscript scale: tall and spare, a long tawny face, gentle dark almond eyes, high cheekbones and a long tapered grey beard. Low ridged iron helmet over a plain muted turquoise wrap, smoke-blue lamellar over a pale ochre riding coat and thin ivory sash. In the field he rides a dun horse with a smoke-blue saddlecloth. No crown or halo.\n\nSiyavash, son of Kay Kavus, at small Persian manuscript scale: a long oval face, dark almond eyes and gently curved brows, straight black hair ending at the jaw, and a quiet, level gaze. His youth is expressed by a clean-shaven face. He wears a pale turquoise coat edged with a narrow ivory band, a dark lapis sash and, at court as a young adult, a slender gold fillet with one pearl. As an infant he has only a black tuft and an ivory swaddle with a pale turquoise band. As a child he has rounder cheeks and a plain pale turquoise tunic with no fillet. In travel or arms he retains pale turquoise at the collar and dark lapis at the waist.\n\nCOMPOSITION: Keep the people and the crucial gesture inside the central 45% of width. Fully flat, stacked miniature space with figures small relative to landscape and architecture. Put the one brightest, very compact white-gold light described above at image centre (50%, 50%). Full-bleed landscape 3:2, 1536 by 1024. Strictly no text, pseudo-letters, calligraphy, borders, frame, margin or signature. No anachronisms and no depictions of the divine or religious figures. No photograph, 3D render or fantasy poster.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion",
+    "attempts": 1,
+    "notes": "Visually reviewed before conversion"
+  },
+  {
+    "file": "24-farman.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: A single anonymous courier in a clay-red coat offers Piran a sealed rolled letter beneath a tiled arch at the lodging. The figures' heads are at x=39 and 62%, both y=34%, while the white-gold wick on a raised stone stand between them is central at y=49%. The letter is closed, with no signs, script or numeral.\n\nPiran, veteran commander of Turan at small Persian manuscript scale: tall and spare, a long tawny face, gentle dark almond eyes, high cheekbones and a long tapered grey beard. Low ridged iron helmet over a plain muted turquoise wrap, smoke-blue lamellar over a pale ochre riding coat and thin ivory sash. In the field he rides a dun horse with a smoke-blue saddlecloth. No crown or halo.\n\nCOMPOSITION: Keep the people and the crucial gesture inside the central 45% of width. Fully flat, stacked miniature space with figures small relative to landscape and architecture. Put the one brightest, very compact white-gold light described above at image centre (50%, 50%). Full-bleed landscape 3:2, 1536 by 1024. Strictly no text, pseudo-letters, calligraphy, borders, frame, margin or signature. No anachronisms and no depictions of the divine or religious figures. No photograph, 3D render or fantasy poster.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion",
+    "attempts": 1,
+    "notes": "Visually reviewed before conversion"
+  },
+  {
+    "file": "25-padrud-2.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: On the road between mountain shelves, Piran on his dun horse turns back toward Siyavash on the black Shabrang Behzad. Behind Piran are small rows of mounted travellers and a drummer, while folded gifts lie at the low gate. Place the two clear heads near y=32–35%, with the only white-gold lantern suspended from the gate at x=50%, y=49%. The road continues into darkness. No moon.\n\nPiran, veteran commander of Turan at small Persian manuscript scale: tall and spare, a long tawny face, gentle dark almond eyes, high cheekbones and a long tapered grey beard. Low ridged iron helmet over a plain muted turquoise wrap, smoke-blue lamellar over a pale ochre riding coat and thin ivory sash. In the field he rides a dun horse with a smoke-blue saddlecloth. No crown or halo.\n\nSiyavash, son of Kay Kavus, at small Persian manuscript scale: a long oval face, dark almond eyes and gently curved brows, straight black hair ending at the jaw, and a quiet, level gaze. His youth is expressed by a clean-shaven face. He wears a pale turquoise coat edged with a narrow ivory band, a dark lapis sash and, at court as a young adult, a slender gold fillet with one pearl. As an infant he has only a black tuft and an ivory swaddle with a pale turquoise band. As a child he has rounder cheeks and a plain pale turquoise tunic with no fillet. In travel or arms he retains pale turquoise at the collar and dark lapis at the waist.\n\nShabrang Behzad, Siyavash's swift black Arabian horse, at small Persian manuscript scale. Ink-black coat, mane and tail, a slim curved neck, dark eye, no white blaze or stockings, a narrow gilt bridle and a dark lapis saddlecloth with a plain ivory edge. Flat Safavid miniature drawing.\n\nCOMPOSITION: Keep the people and the crucial gesture inside the central 45% of width. Fully flat, stacked miniature space with figures small relative to landscape and architecture. Put the one brightest, very compact white-gold light described above at image centre (50%, 50%). Full-bleed landscape 3:2, 1536 by 1024. Strictly no text, pseudo-letters, calligraphy, borders, frame, margin or signature. No anachronisms and no depictions of the divine or religious figures. No photograph, 3D render or fantasy poster.\n\nMake a higher, more distant broad landscape composition. Place both mounted heads distinctly above the lantern, eyes at y=29–32%, one at x=38% and the other at x=62%. Hang the small white-gold lantern LOW inside the arch, at waist height, x=50%, y=51% of the entire canvas. Below these figures keep a broad foreground of broken cliffs and road. Show no other bright lights, no moon, and keep the far escort small.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion",
+    "attempts": 2,
+    "notes": "The first composition put the characters’ eyes level with the lamp, where the desktop verse card could cover the farewell."
+  }
+]

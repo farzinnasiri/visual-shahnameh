@@ -1,0 +1,57 @@
+[
+  {
+    "file": "00-deyhim.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: Empty threshold in Kay Kavus's lapis throne hall. The new royal crown rests by itself on a palace steward's low ivory stand, atop a fold of deep jade silk. Show the crown as a small hammered gold circlet with three softly rounded cypress-shaped gold leaves, one oval red spinel and sparse emerald inlay. A small white-gold highlight in the centre of its front rim is the brightest point. Dark blue gold-cypress niche and purple flanking arches like the preceding scene, dark carpet below. No people.\n\nCOMPOSITION: Keep the designated white-gold light at the exact centre as the single brightest point. Important action lies inside the central 45% width; small manuscript-scale figures, dark painted scenery to the edges. Full-bleed landscape 3:2, 1536×1024. No text, pseudo-letters, calligraphy, borders, frame, margin, signature, anachronisms, religious figures, depictions of the divine, photography, 3D, fantasy-poster treatment, or gore.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion"
+  },
+  {
+    "file": "01-taj.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: The same wide interior as the reference from the preceding section: lapis niche patterned with three gold cypresses, purple side arches, thin gilded throne on an ivory platform, court witnesses quietly seated at the edges. Now Khosrow in jade sits on the throne. He has no circlet on his head yet. Kay Kavus stands right beside him, aged with grey beard and wearing his original three-pointed crown with the green gemstone. Kavus lowers the new hammered gold circlet with three rounded cypress-shaped gold leaves and a single oval red spinel toward Khosrow's bare head. A white-gold highlight on that crown rim is the sole brightest point, near the centre. The two people are small, each under one third canvas height. Sparse little offerings on dim bronze trays near the dais.\n\nKay Kavus, son of Kay Qobad and king of Iran, a vigorous man of middle years at small Persian manuscript scale. Warm ivory oval face, dark almond eyes, straight nose, trimmed pointed black beard, and black hair just below the ears. A low gold crown with three narrow petal points and a central oval green gemstone, a narrow gold torque and two small gold hoop earrings. Deep lapis robe with tiny gold cypress motifs over ivory, a narrow malachite sash. On campaign he adds a lapis coat of mail beneath the same robe. No European crown, no halo.\n\nKay Khosrow, son of Siyavash and Farangis, at small Persian manuscript scale: a long oval face, dark almond eyes under straight brows, and centre-parted jaw-length black hair. As a child he is clean-shaven with rounder cheeks and wears a plain deep jade coat with a narrow ivory edge. As a young king he has a short tapered black beard and a deep jade coat with small gold cypress sprays, a dark lapis sash, and a slender gold circlet with a single oval red spinel. In the saddle he keeps deep jade at the collar and lapis at the waist. No halo.\n\nCOMPOSITION: Keep the designated white-gold light at the exact centre as the single brightest point. Important action lies inside the central 45% width; small manuscript-scale figures, dark painted scenery to the edges. Full-bleed landscape 3:2, 1536×1024. No text, pseudo-letters, calligraphy, borders, frame, margin, signature, anachronisms, religious figures, depictions of the divine, photography, 3D, fantasy-poster treatment, or gore.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion"
+  },
+  {
+    "file": "02-afarin.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: A broad elevated view down the lapis palace aisle with purple side arches after the crowning. The jade-clad young king is small on the throne, wearing the newly bestowed gold circlet with three rounded cypress-shaped gold leaves and one red spinel. Two small elders with open hands step forward as the nobles acclaim him. A tray of scattered gold and gemstones lies near the centre of the composition beside a small fold of pale turquoise silk that quietly recalls Siyavash's palette. A tiny white-gold reflection on a pale gem in that tray is the single brightest point, framing the gesture of generosity. No portrait, ghost or apparition. Painted architecture and cloth remain the larger part of the picture.\n\nKay Khosrow, son of Siyavash and Farangis, at small Persian manuscript scale: a long oval face, dark almond eyes under straight brows, and centre-parted jaw-length black hair. As a child he is clean-shaven with rounder cheeks and wears a plain deep jade coat with a narrow ivory edge. As a young king he has a short tapered black beard and a deep jade coat with small gold cypress sprays, a dark lapis sash, and a slender gold circlet with a single oval red spinel. In the saddle he keeps deep jade at the collar and lapis at the waist. No halo.\n\nCOMPOSITION: Keep the designated white-gold light at the exact centre as the single brightest point. Important action lies inside the central 45% width; small manuscript-scale figures, dark painted scenery to the edges. Full-bleed landscape 3:2, 1536×1024. No text, pseudo-letters, calligraphy, borders, frame, margin, signature, anachronisms, religious figures, depictions of the divine, photography, 3D, fantasy-poster treatment, or gore.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion"
+  },
+  {
+    "file": "03-bakhshesh.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: The poem turns from the throne to fortune and generosity. An open pavilion in a dark Persian garden, seen across a channel. Two anonymous small figures sit on a low terrace, one in muted violet, the other saffron. One offers a little bronze bowl with both hands and the other reaches to receive it. A white-gold glint on the rim at the exact centre is the single brightest point. The small figures and hands remain near the middle third. Flower beds and dark flowing water fill the foreground, with a far dark palace and tall cypresses above.\n\nCOMPOSITION: Keep the designated white-gold light at the exact centre as the single brightest point. Important action lies inside the central 45% width; small manuscript-scale figures, dark painted scenery to the edges. Full-bleed landscape 3:2, 1536×1024. No text, pseudo-letters, calligraphy, borders, frame, margin, signature, anachronisms, religious figures, depictions of the divine, photography, 3D, fantasy-poster treatment, or gore.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion"
+  },
+  {
+    "file": "04-sarv.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: The uninhabited palace orchard at night, seen in flat stacked planes. One fresh young emerald cypress grows from a little raised bed where two irrigation channels meet, with a low palace parapet behind. The green tip is nearly as high as the parapet and has room above it to grow. One white-gold reflection of a tiny star in the dark water right at the foot of the cypress is the sole brightest point and lies at the exact centre. Low rosebeds, violet boulders and faint lapis sky. The tree and its reflection provide a quiet doorway into the verse of the growing cypress that opens the next chapter. No people, animals, furniture or buildings other than the receding low palace.\n\nCOMPOSITION: Keep the designated white-gold light at the exact centre as the single brightest point. Important action lies inside the central 45% width; small manuscript-scale figures, dark painted scenery to the edges. Full-bleed landscape 3:2, 1536×1024. No text, pseudo-letters, calligraphy, borders, frame, margin, signature, anachronisms, religious figures, depictions of the divine, photography, 3D, fantasy-poster treatment, or gore.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion"
+  }
+]

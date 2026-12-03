@@ -1,0 +1,222 @@
+[
+  {
+    "file": "00-rah.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine single-hair brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: An empty narrow path between vertical lapis ridges at the Turanian frontier, picking up the winding road from Gudarz’s gate. One small hooded lamp, white-gold at the midpoint on a roadside cairn. No people, animals or rider silhouettes. The path dips toward a dark plain.\n\nCOMPOSITION: Keep the specified light at the exact centre and make it the sole brightest point. Important action and all principal small figures sit inside the central 45% width. Continue dim richly patterned landscape or architecture to the edges. Full-bleed landscape 3:2, 1536×1024. Strictly no text, pseudo-letters, calligraphy, borders, frame, margin or signature. No anachronisms and no depiction of God, the Prophet, the Imams or any religious figure. No 3D rendering, photography or fantasy poster. No gore.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion"
+  },
+  {
+    "file": "01-marz.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine single-hair brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: Giv is a small figure reining in his dark grey horse beside one anonymous wayfarer at an ancient frontier ford. The wayfarer gestures with an open palm. A white-gold glint on one ford stone lights the narrow space between them. The Iranian ridges recede behind Giv and the open Turanian steppe begins beyond the river.\n\nGiv, son of Gudarz, at small Persian manuscript scale: a lean adult rider with a tapered face and pointed dark beard, a deep malachite coat over iron mail and a low iron helmet with a turquoise plume. His dark grey horse has a malachite saddlecloth.\n\nCOMPOSITION: Keep the specified light at the exact centre and make it the sole brightest point. Important action and all principal small figures sit inside the central 45% width. Continue dim richly patterned landscape or architecture to the edges. Full-bleed landscape 3:2, 1536×1024. Strictly no text, pseudo-letters, calligraphy, borders, frame, margin or signature. No anachronisms and no depiction of God, the Prophet, the Imams or any religious figure. No 3D rendering, photography or fantasy poster. No gore.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion"
+  },
+  {
+    "file": "02-raz.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine single-hair brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: After the encounters, Giv rides deeper into Turan with one nameless guide in a plain ochre wool hood walking alongside. A small pale moon reflected in the water of a ditch marks the centre. Empty stone folds and windblown grasses convey isolation. No fighting, no bodies, no injuries.\n\nGiv, son of Gudarz, at small Persian manuscript scale: a lean adult rider with a tapered face and pointed dark beard, a deep malachite coat over iron mail and a low iron helmet with a turquoise plume. His dark grey horse has a malachite saddlecloth.\n\nGiv’s unnamed Turanian guide at small Persian manuscript scale has a narrow tawny face, a sparse black moustache, a plain ochre wool hood, and a slate-blue travelling coat patched at one elbow. He travels on foot.\n\nCOMPOSITION: Keep the specified light at the exact centre and make it the sole brightest point. Important action and all principal small figures sit inside the central 45% width. Continue dim richly patterned landscape or architecture to the edges. Full-bleed landscape 3:2, 1536×1024. Strictly no text, pseudo-letters, calligraphy, borders, frame, margin or signature. No anachronisms and no depiction of God, the Prophet, the Imams or any religious figure. No 3D rendering, photography or fantasy poster. No gore.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion"
+  },
+  {
+    "file": "03-porsojoo.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine single-hair brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: On a stone terrace, Giv leans toward his seated guide, whose plain ochre wool hood is lowered. A small round oil lamp at the centre illuminates their quiet conversation. The dark grey horse waits farther back beside a rock. Empty lapis sky and dry slopes.\n\nGiv, son of Gudarz, at small Persian manuscript scale: a lean adult rider with a tapered face and pointed dark beard, a deep malachite coat over iron mail and a low iron helmet with a turquoise plume. His dark grey horse has a malachite saddlecloth.\n\nGiv’s unnamed Turanian guide at small Persian manuscript scale has a narrow tawny face, a sparse black moustache, a plain ochre wool hood, and a slate-blue travelling coat patched at one elbow. He travels on foot.\n\nCOMPOSITION: Keep the specified light at the exact centre and make it the sole brightest point. Important action and all principal small figures sit inside the central 45% width. Continue dim richly patterned landscape or architecture to the edges. Full-bleed landscape 3:2, 1536×1024. Strictly no text, pseudo-letters, calligraphy, borders, frame, margin or signature. No anachronisms and no depiction of God, the Prophet, the Imams or any religious figure. No 3D rendering, photography or fantasy poster. No gore.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion"
+  },
+  {
+    "file": "04-bineshan.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine single-hair brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: Wide Turanian wilderness after the guide has failed to give news. The guide is absent and only Giv rides on, alone and small. A pale reflected spark in a pool marks the centre with a narrow trail leading away from it. Leave the low foreground quiet. No fighting, bodies or injury.\n\nGiv, son of Gudarz, at small Persian manuscript scale: a lean adult rider with a tapered face and pointed dark beard, a deep malachite coat over iron mail and a low iron helmet with a turquoise plume. His dark grey horse has a malachite saddlecloth.\n\nCOMPOSITION: Keep the specified light at the exact centre and make it the sole brightest point. Important action and all principal small figures sit inside the central 45% width. Continue dim richly patterned landscape or architecture to the edges. Full-bleed landscape 3:2, 1536×1024. Strictly no text, pseudo-letters, calligraphy, borders, frame, margin or signature. No anachronisms and no depiction of God, the Prophet, the Imams or any religious figure. No 3D rendering, photography or fantasy poster. No gore.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion"
+  },
+  {
+    "file": "05-haft-sal.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine single-hair brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: Seven years of the search in one desolate scene. The weary Giv rests one hand on the saddle while his dark grey mount bends to sparse grass. Worn wild-ass hide is wrapped over Giv’s familiar green coat. Dry ridges fade in stacked strata around one small white-gold reflection on a patch of brackish water at the centre.\n\nGiv, son of Gudarz, at small Persian manuscript scale: a lean adult rider with a tapered face and pointed dark beard, a deep malachite coat over iron mail and a low iron helmet with a turquoise plume. His dark grey horse has a malachite saddlecloth.\n\nCOMPOSITION: Keep the specified light at the exact centre and make it the sole brightest point. Important action and all principal small figures sit inside the central 45% width. Continue dim richly patterned landscape or architecture to the edges. Full-bleed landscape 3:2, 1536×1024. Strictly no text, pseudo-letters, calligraphy, borders, frame, margin or signature. No anachronisms and no depiction of God, the Prophet, the Imams or any religious figure. No 3D rendering, photography or fantasy poster. No gore.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion"
+  },
+  {
+    "file": "06-morghzar.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine single-hair brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: The valley opens to a surprisingly green meadow. Giv has dismounted and rests beneath an orchard bough, his dark grey horse loose and grazing nearby. A small white-gold glint where clear spring water breaks around the roots at the centre. Weariness in his posture. Old hide over the familiar coat.\n\nGiv, son of Gudarz, at small Persian manuscript scale: a lean adult rider with a tapered face and pointed dark beard, a deep malachite coat over iron mail and a low iron helmet with a turquoise plume. His dark grey horse has a malachite saddlecloth.\n\nCOMPOSITION: Keep the specified light at the exact centre and make it the sole brightest point. Important action and all principal small figures sit inside the central 45% width. Continue dim richly patterned landscape or architecture to the edges. Full-bleed landscape 3:2, 1536×1024. Strictly no text, pseudo-letters, calligraphy, borders, frame, margin or signature. No anachronisms and no depiction of God, the Prophet, the Imams or any religious figure. No 3D rendering, photography or fantasy poster. No gore.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion"
+  },
+  {
+    "file": "07-delgiri.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine single-hair brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: A quiet moment among the same meadow’s lower orchard boughs. Giv, still in his worn wild-ass hide over the green coat, walks alone with drooping shoulders past a hollow and regards the far slopes. One low branch points toward a distant small white-gold shimmer beyond the tree trunks. The stillness suggests friends far away.\n\nGiv, son of Gudarz, at small Persian manuscript scale: a lean adult rider with a tapered face and pointed dark beard, a deep malachite coat over iron mail and a low iron helmet with a turquoise plume. His dark grey horse has a malachite saddlecloth.\n\nCOMPOSITION: Keep the specified light at the exact centre and make it the sole brightest point. Important action and all principal small figures sit inside the central 45% width. Continue dim richly patterned landscape or architecture to the edges. Full-bleed landscape 3:2, 1536×1024. Strictly no text, pseudo-letters, calligraphy, borders, frame, margin or signature. No anachronisms and no depiction of God, the Prophet, the Imams or any religious figure. No 3D rendering, photography or fantasy poster. No gore.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion"
+  },
+  {
+    "file": "08-chashmeh.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine single-hair brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: A radiant spring in the orchard at night, with one white-gold point of reflected light at the centre. Kay Khosrow, on the near bank, holds a small wine cup and wears a few fragrant flowers tucked above the brow. He is a young adult with the short beard and jade coat, softly poised and clearly visible. The red spinel is small. Lush dark cypresses, flowering sprigs and turquoise water. The young prince is alone.\n\nKay Khosrow, son of Siyavash and Farangis, at small Persian manuscript scale: a long oval face, dark almond eyes under straight brows, and centre-parted jaw-length black hair. As a child he is clean-shaven with rounder cheeks and wears a plain deep jade coat with a narrow ivory edge. As a young king he has a short tapered black beard and a deep jade coat with small gold cypress sprays, a dark lapis sash, and a slender gold circlet with a single oval red spinel. In the saddle he keeps deep jade at the collar and lapis at the waist. No halo.\n\nCOMPOSITION: Keep the specified light at the exact centre and make it the sole brightest point. Important action and all principal small figures sit inside the central 45% width. Continue dim richly patterned landscape or architecture to the edges. Full-bleed landscape 3:2, 1536×1024. Strictly no text, pseudo-letters, calligraphy, borders, frame, margin or signature. No anachronisms and no depiction of God, the Prophet, the Imams or any religious figure. No 3D rendering, photography or fantasy poster. No gore.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion"
+  },
+  {
+    "file": "09-nafash-2.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine single-hair brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: In the same orchard, Giv approaches the water on foot from the left. Kay Khosrow looks up from the spring and smiles in recognition on the right, with his small flower sprig still in his hair. The one thin white-gold reflection links the figures at frame centre. Keep the two faces small but distinct. This is a meeting of exactly two men on foot. Giv left his own horse outside the orchard. The entire composition contains zero horses or other animals. Replace any space behind either man with foliage or dark lapis rocks.\n\nGiv, son of Gudarz, at small Persian manuscript scale: a lean adult rider with a tapered face and pointed dark beard, a deep malachite coat over iron mail and a low iron helmet with a turquoise plume. His dark grey horse has a malachite saddlecloth.\n\nKay Khosrow, son of Siyavash and Farangis, at small Persian manuscript scale: a long oval face, dark almond eyes under straight brows, and centre-parted jaw-length black hair. As a child he is clean-shaven with rounder cheeks and wears a plain deep jade coat with a narrow ivory edge. As a young king he has a short tapered black beard and a deep jade coat with small gold cypress sprays, a dark lapis sash, and a slender gold circlet with a single oval red spinel. In the saddle he keeps deep jade at the collar and lapis at the waist. No halo.\n\nCOMPOSITION: Keep the specified light at the exact centre and make it the sole brightest point. Important action and all principal small figures sit inside the central 45% width. Continue dim richly patterned landscape or architecture to the edges. Full-bleed landscape 3:2, 1536×1024. Strictly no text, pseudo-letters, calligraphy, borders, frame, margin or signature. No anachronisms and no depiction of God, the Prophet, the Imams or any religious figure. No 3D rendering, photography or fantasy poster. No gore.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion"
+  },
+  {
+    "file": "10-namaz-2.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine single-hair brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: At the spring Giv bows deeply in greeting, one hand to his breast. Kay Khosrow stands quietly and acknowledges him with one lowered hand, flowers still tucked above the brow. The light is a bright white-gold point on the edge of the small golden wine cup set down on a low stone at the centre. Both men are on foot with their feet clearly visible on the spring bank. Giv kneels on one knee. The prince stands upright on the ground. Only two human figures are depicted. The whole painting contains zero horses or other animals. Fill the space around him with dark meadow grasses and flowers.\n\nGiv, son of Gudarz, at small Persian manuscript scale: a lean adult rider with a tapered face and pointed dark beard, a deep malachite coat over iron mail and a low iron helmet with a turquoise plume. His dark grey horse has a malachite saddlecloth.\n\nKay Khosrow, son of Siyavash and Farangis, at small Persian manuscript scale: a long oval face, dark almond eyes under straight brows, and centre-parted jaw-length black hair. As a child he is clean-shaven with rounder cheeks and wears a plain deep jade coat with a narrow ivory edge. As a young king he has a short tapered black beard and a deep jade coat with small gold cypress sprays, a dark lapis sash, and a slender gold circlet with a single oval red spinel. In the saddle he keeps deep jade at the collar and lapis at the waist. No halo.\n\nCOMPOSITION: Keep the specified light at the exact centre and make it the sole brightest point. Important action and all principal small figures sit inside the central 45% width. Continue dim richly patterned landscape or architecture to the edges. Full-bleed landscape 3:2, 1536×1024. Strictly no text, pseudo-letters, calligraphy, borders, frame, margin or signature. No anachronisms and no depiction of God, the Prophet, the Imams or any religious figure. No 3D rendering, photography or fantasy poster. No gore.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion"
+  },
+  {
+    "file": "11-yad.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine single-hair brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: The young prince and Giv sit on a low orchard stone, recounting what Farangis remembered of Siyavash. Their poses are intimate in profile, with a bright ivory reflection on the cup at the centre. Behind the pair only a dark path and branches; the parents are present solely through the conversation. No spectral figures.\n\nKay Khosrow, son of Siyavash and Farangis, at small Persian manuscript scale: a long oval face, dark almond eyes under straight brows, and centre-parted jaw-length black hair. As a child he is clean-shaven with rounder cheeks and wears a plain deep jade coat with a narrow ivory edge. As a young king he has a short tapered black beard and a deep jade coat with small gold cypress sprays, a dark lapis sash, and a slender gold circlet with a single oval red spinel. In the saddle he keeps deep jade at the collar and lapis at the waist. No halo.\n\nGiv, son of Gudarz, at small Persian manuscript scale: a lean adult rider with a tapered face and pointed dark beard, a deep malachite coat over iron mail and a low iron helmet with a turquoise plume. His dark grey horse has a malachite saddlecloth.\n\nCOMPOSITION: Keep the specified light at the exact centre and make it the sole brightest point. Important action and all principal small figures sit inside the central 45% width. Continue dim richly patterned landscape or architecture to the edges. Full-bleed landscape 3:2, 1536×1024. Strictly no text, pseudo-letters, calligraphy, borders, frame, margin or signature. No anachronisms and no depiction of God, the Prophet, the Imams or any religious figure. No 3D rendering, photography or fantasy poster. No gore.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion"
+  },
+  {
+    "file": "12-kelid-2.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine single-hair brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: An overhead manuscript view of the spring’s long outlet and the landscape beyond. Giv and Kay Khosrow stand close at its edge, both looking toward the far western saddle in the hills as the prince tells of the prophecy. The water makes a small white-gold crescent at the centre. The two men are shown standing on the grass, feet visibly planted. The image contains zero horses or other people. Replace side buildings with dense cypress silhouettes. No literal throne or apparition.\n\nGiv, son of Gudarz, at small Persian manuscript scale: a lean adult rider with a tapered face and pointed dark beard, a deep malachite coat over iron mail and a low iron helmet with a turquoise plume. His dark grey horse has a malachite saddlecloth.\n\nKay Khosrow, son of Siyavash and Farangis, at small Persian manuscript scale: a long oval face, dark almond eyes under straight brows, and centre-parted jaw-length black hair. As a child he is clean-shaven with rounder cheeks and wears a plain deep jade coat with a narrow ivory edge. As a young king he has a short tapered black beard and a deep jade coat with small gold cypress sprays, a dark lapis sash, and a slender gold circlet with a single oval red spinel. In the saddle he keeps deep jade at the collar and lapis at the waist. No halo.\n\nCOMPOSITION: Keep the specified light at the exact centre and make it the sole brightest point. Important action and all principal small figures sit inside the central 45% width. Continue dim richly patterned landscape or architecture to the edges. Full-bleed landscape 3:2, 1536×1024. Strictly no text, pseudo-letters, calligraphy, borders, frame, margin or signature. No anachronisms and no depiction of God, the Prophet, the Imams or any religious figure. No 3D rendering, photography or fantasy poster. No gore.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion"
+  },
+  {
+    "file": "13-neshan-4.png",
+    "prompt": "Edit the reference painting. Preserve the two seated figures, every costume detail, their pose and especially the small black birthmark. Lower the flame and the top of the stone stand by about 70 pixels in the final 1024-pixel height. It should be below the two men’s elbows, visibly lower in the frame than the black birthmark. Leave the luminous flame between the figures and the base of its stand on the dais. Keep the dark orchard, dimensions, and full-bleed painting.\n\nPersian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine single-hair brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: Two small male figures are seated on a raised flat stone beside one another in a dense orchard at night. Kay Khosrow, seated upright on the right, draws his silk sleeve aside and shows a clearly visible single black birthmark on the outer upper arm. Giv, seated upright to the left, bows his head just slightly to look. Both faces and the marked shoulder are grouped above the centre. Between them a small lit oil lamp stands on a medium-height carved stone stand, placing the white-gold flame below the birthmarked upper arm. The dark dry rock bank and a narrow unlit turquoise channel are far below. The lamp flame is the only bright spot. Small seated miniature figures, only two human beings in the painting. Zero horses, attendants, soldiers, banners or buildings. Dense dark orchard vegetation fills both sides.\n\nKay Khosrow, son of Siyavash and Farangis, at small Persian manuscript scale: a long oval face, dark almond eyes under straight brows, and centre-parted jaw-length black hair. As a child he is clean-shaven with rounder cheeks and wears a plain deep jade coat with a narrow ivory edge. As a young king he has a short tapered black beard and a deep jade coat with small gold cypress sprays, a dark lapis sash, and a slender gold circlet with a single oval red spinel. In the saddle he keeps deep jade at the collar and lapis at the waist. No halo.\n\nGiv, son of Gudarz, at small Persian manuscript scale: a lean adult rider with a tapered face and pointed dark beard, a deep malachite coat over iron mail and a low iron helmet with a turquoise plume. His dark grey horse has a malachite saddlecloth.\n\nCOMPOSITION: Centre the lamp flame at x50%, y53% of the entire 3:2 canvas, near the seated figures’ elbows. The prince’s black birthmark sits at x56%, y36%. His face and bare marked upper arm stay close above it. The lamp flame is farther down in the painting than the mark. Important action and all principal small figures sit inside the central 45% width. Continue dim richly patterned landscape or architecture to the edges. Full-bleed landscape 3:2, 1536×1024. Strictly no text, pseudo-letters, calligraphy, borders, frame, margin or signature. No anachronisms and no depiction of God, the Prophet, the Imams or any religious figure. No 3D rendering, photography or fantasy poster. No gore.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion"
+  },
+  {
+    "file": "14-aghoush.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine single-hair brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: Kay Khosrow embraces Giv in the night orchard beside the stream. Jade silk, worn green and iron mail read as distinct textures. Their bodies are small, just above the centred white-gold drop of reflected light. The dark grey mount waits under the far trees. Warmth in an otherwise blue scene, held and calm.\n\nKay Khosrow, son of Siyavash and Farangis, at small Persian manuscript scale: a long oval face, dark almond eyes under straight brows, and centre-parted jaw-length black hair. As a child he is clean-shaven with rounder cheeks and wears a plain deep jade coat with a narrow ivory edge. As a young king he has a short tapered black beard and a deep jade coat with small gold cypress sprays, a dark lapis sash, and a slender gold circlet with a single oval red spinel. In the saddle he keeps deep jade at the collar and lapis at the waist. No halo.\n\nGiv, son of Gudarz, at small Persian manuscript scale: a lean adult rider with a tapered face and pointed dark beard, a deep malachite coat over iron mail and a low iron helmet with a turquoise plume. His dark grey horse has a malachite saddlecloth.\n\nCOMPOSITION: Keep the specified light at the exact centre and make it the sole brightest point. Important action and all principal small figures sit inside the central 45% width. Continue dim richly patterned landscape or architecture to the edges. Full-bleed landscape 3:2, 1536×1024. Strictly no text, pseudo-letters, calligraphy, borders, frame, margin or signature. No anachronisms and no depiction of God, the Prophet, the Imams or any religious figure. No 3D rendering, photography or fantasy poster. No gore.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion"
+  },
+  {
+    "file": "15-sepas.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine single-hair brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: Giv and the young prince walk out of the orchard together, the grey horse led on a loose rein. A small white-gold light along the first exposed stepping stone marks the centre. The now familiar spring is small behind the pair and the dark road toward Siyavashgerd opens ahead. Exactly one dark grey horse, led behind the two small walking human figures. No white horse, entourage or bystanders.\n\nGiv, son of Gudarz, at small Persian manuscript scale: a lean adult rider with a tapered face and pointed dark beard, a deep malachite coat over iron mail and a low iron helmet with a turquoise plume. His dark grey horse has a malachite saddlecloth.\n\nKay Khosrow, son of Siyavash and Farangis, at small Persian manuscript scale: a long oval face, dark almond eyes under straight brows, and centre-parted jaw-length black hair. As a child he is clean-shaven with rounder cheeks and wears a plain deep jade coat with a narrow ivory edge. As a young king he has a short tapered black beard and a deep jade coat with small gold cypress sprays, a dark lapis sash, and a slender gold circlet with a single oval red spinel. In the saddle he keeps deep jade at the collar and lapis at the waist. No halo.\n\nCOMPOSITION: Keep the specified light at the exact centre and make it the sole brightest point. Important action and all principal small figures sit inside the central 45% width. Continue dim richly patterned landscape or architecture to the edges. Full-bleed landscape 3:2, 1536×1024. Strictly no text, pseudo-letters, calligraphy, borders, frame, margin or signature. No anachronisms and no depiction of God, the Prophet, the Imams or any religious figure. No 3D rendering, photography or fantasy poster. No gore.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion"
+  },
+  {
+    "file": "16-ranj.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine single-hair brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: A pair of travellers paused on a windswept ridge. Giv gestures to the long mountain trail below as he describes the years of wandering and his father’s dream. The young prince listens close by. The horse stands quietly behind them. A hooded hand lamp glows white-gold at the centre; irregular cloud bands recall the turns of the road. Exactly one dark grey horse and two small figures on foot. No second horse or other people.\n\nGiv, son of Gudarz, at small Persian manuscript scale: a lean adult rider with a tapered face and pointed dark beard, a deep malachite coat over iron mail and a low iron helmet with a turquoise plume. His dark grey horse has a malachite saddlecloth.\n\nKay Khosrow, son of Siyavash and Farangis, at small Persian manuscript scale: a long oval face, dark almond eyes under straight brows, and centre-parted jaw-length black hair. As a child he is clean-shaven with rounder cheeks and wears a plain deep jade coat with a narrow ivory edge. As a young king he has a short tapered black beard and a deep jade coat with small gold cypress sprays, a dark lapis sash, and a slender gold circlet with a single oval red spinel. In the saddle he keeps deep jade at the collar and lapis at the waist. No halo.\n\nCOMPOSITION: Keep the specified light at the exact centre and make it the sole brightest point. Important action and all principal small figures sit inside the central 45% width. Continue dim richly patterned landscape or architecture to the edges. Full-bleed landscape 3:2, 1536×1024. Strictly no text, pseudo-letters, calligraphy, borders, frame, margin or signature. No anachronisms and no depiction of God, the Prophet, the Imams or any religious figure. No 3D rendering, photography or fantasy poster. No gore.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion"
+  },
+  {
+    "file": "17-mehr.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine single-hair brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: At a small travelling lamp on a stone beside the path, Kay Khosrow places a hand on Giv’s shoulder as he asks him to act as a father. Keep their two small faces clear. The white-gold flame makes the exact centre, beneath both hands. Quiet dark horse and dim distant roofs against lapis night. Exactly one dark grey horse and two small figures standing on foot. No second horse or other people.\n\nKay Khosrow, son of Siyavash and Farangis, at small Persian manuscript scale: a long oval face, dark almond eyes under straight brows, and centre-parted jaw-length black hair. As a child he is clean-shaven with rounder cheeks and wears a plain deep jade coat with a narrow ivory edge. As a young king he has a short tapered black beard and a deep jade coat with small gold cypress sprays, a dark lapis sash, and a slender gold circlet with a single oval red spinel. In the saddle he keeps deep jade at the collar and lapis at the waist. No halo.\n\nGiv, son of Gudarz, at small Persian manuscript scale: a lean adult rider with a tapered face and pointed dark beard, a deep malachite coat over iron mail and a low iron helmet with a turquoise plume. His dark grey horse has a malachite saddlecloth.\n\nCOMPOSITION: Keep the specified light at the exact centre and make it the sole brightest point. Important action and all principal small figures sit inside the central 45% width. Continue dim richly patterned landscape or architecture to the edges. Full-bleed landscape 3:2, 1536×1024. Strictly no text, pseudo-letters, calligraphy, borders, frame, margin or signature. No anachronisms and no depiction of God, the Prophet, the Imams or any religious figure. No 3D rendering, photography or fantasy poster. No gore.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion"
+  },
+  {
+    "file": "18-siyavashgerd.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine single-hair brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: The prince rides Giv’s dark grey charger toward the gate of Siyavashgerd, its outer arches turquoise. Giv walks ahead with a sheathed sword and clears the path. A tiny white-gold glint at centre on a distant shuttered window, framed by cypresses. No combat, bodies or other people on the road. Exactly one horse, dark grey, beneath the jade-clad prince. Giv leads on foot. No other people or horses.\n\nKay Khosrow, son of Siyavash and Farangis, at small Persian manuscript scale: a long oval face, dark almond eyes under straight brows, and centre-parted jaw-length black hair. As a child he is clean-shaven with rounder cheeks and wears a plain deep jade coat with a narrow ivory edge. As a young king he has a short tapered black beard and a deep jade coat with small gold cypress sprays, a dark lapis sash, and a slender gold circlet with a single oval red spinel. In the saddle he keeps deep jade at the collar and lapis at the waist. No halo.\n\nGiv, son of Gudarz, at small Persian manuscript scale: a lean adult rider with a tapered face and pointed dark beard, a deep malachite coat over iron mail and a low iron helmet with a turquoise plume. His dark grey horse has a malachite saddlecloth.\n\nCOMPOSITION: Keep the specified light at the exact centre and make it the sole brightest point. Important action and all principal small figures sit inside the central 45% width. Continue dim richly patterned landscape or architecture to the edges. Full-bleed landscape 3:2, 1536×1024. Strictly no text, pseudo-letters, calligraphy, borders, frame, margin or signature. No anachronisms and no depiction of God, the Prophet, the Imams or any religious figure. No 3D rendering, photography or fantasy poster. No gore.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion"
+  },
+  {
+    "file": "19-farangis.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine single-hair brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: Inside Siyavashgerd the three sit near a single screened ivory-gold oil lamp in the centre of a tiled room. Farangis leans forward at the start of her warning; Giv and her son listen. A single shuttered turquoise window just behind them, through which dark cypresses can barely be seen. This still and private conference leads into the shuttered window at the next section’s threshold. Exactly three people in a small enclosed room. Zero horses, attendants or other people. The window stays shuttered.\n\nFarangis, eldest daughter of Afrasiyab and wife of Siyavash, at small Persian manuscript scale: a tall young woman with a narrow ivory oval face, long dark almond eyes, straight brows, and centre-parted jet-black hair. Wear a deep malachite silk robe with slender gold cypress sprays, an ivory overveil with a narrow jade edge, and a delicate gold circlet with one oval red spinel. At formal appearances she holds herself upright with a measured gaze. No halo.\n\nKay Khosrow, son of Siyavash and Farangis, at small Persian manuscript scale: a long oval face, dark almond eyes under straight brows, and centre-parted jaw-length black hair. As a child he is clean-shaven with rounder cheeks and wears a plain deep jade coat with a narrow ivory edge. As a young king he has a short tapered black beard and a deep jade coat with small gold cypress sprays, a dark lapis sash, and a slender gold circlet with a single oval red spinel. In the saddle he keeps deep jade at the collar and lapis at the waist. No halo.\n\nGiv, son of Gudarz, at small Persian manuscript scale: a lean adult rider with a tapered face and pointed dark beard, a deep malachite coat over iron mail and a low iron helmet with a turquoise plume. His dark grey horse has a malachite saddlecloth.\n\nCOMPOSITION: Keep the specified light at the exact centre and make it the sole brightest point. Important action and all principal small figures sit inside the central 45% width. Continue dim richly patterned landscape or architecture to the edges. Full-bleed landscape 3:2, 1536×1024. Strictly no text, pseudo-letters, calligraphy, borders, frame, margin or signature. No anachronisms and no depiction of God, the Prophet, the Imams or any religious figure. No 3D rendering, photography or fantasy poster. No gore.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion"
+  }
+]

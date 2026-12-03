@@ -1,0 +1,134 @@
+[
+  {
+    "file": "00-darvazeh.png",
+    "prompt": "A full-bleed 1536 by 1024 landscape illustration of an empty palace gateway at night, rendered as a 15th-century Persian manuscript miniature. Opaque mineral pigment and shell gold on lightly grained burnished paper. Deep lapis and ultramarine, flat stacked hills and spongy painted rocks. The arch opens onto a winding dark road. A tiny bronze oil lamp on a squat stone post is at exact image centre, its white-gold wick the single luminous focal point. Delicate dark scenery extends to every edge. The courtyard and road are empty. No figures, animals, typography, border, signature, photography or 3D.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion"
+  },
+  {
+    "file": "01-kus.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: The dark Turanian column rides right through the gate under layered night hills. Broad-shouldered Afrasiyab in indigo and a narrow vermilion sash leads on his plain dark horse. Beside him a drummer stands with a small kettledrum and a different attendant holds a long bronze horn. The only bright light is a pinprick on the horn's rim exactly at centre. Compose the riders in a compact central knot with the gate still visible.\n\nAfrasiyab, king of Turan, a broad-shouldered mature man at small Persian manuscript scale. A long stern face, dark almond eyes beneath heavy black brows, a straight hooked nose, a short square black beard. A dark indigo coat with a narrow vermilion sash, black mail beneath it, and a low iron helmet with one small dark gold disc. A plain dark horse and a short steel mace when riding. No tall crown, horns, monster features or bright halo. He faces the viewer's right, toward Iran.\n\nCOMPOSITION: Keep the designated white-gold light at the exact centre as the single brightest point. Important action lies inside the central 45% width; small manuscript-scale figures, dark painted scenery to the edges. Full-bleed landscape 3:2, 1536×1024. No text, pseudo-letters, calligraphy, borders, frame, margin, signature, anachronisms, religious figures, depictions of the divine, photography, 3D, fantasy-poster treatment, or gore.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion"
+  },
+  {
+    "file": "02-razmgah.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: Afrasiyab has stopped at the Golzaryun battlefield. He leans forward on his dark horse, asking two subdued scouts at the edge of a trampled flat. A single luminous glint on an abandoned little bronze shield at the centre connects the scene to the broken ranks. The scattered army is suggested by distant riders and abandoned cloth. Keep the stream dark, the hillside moonless, and the foreground empty of bodies.\n\nAfrasiyab, king of Turan, a broad-shouldered mature man at small Persian manuscript scale. A long stern face, dark almond eyes beneath heavy black brows, a straight hooked nose, a short square black beard. A dark indigo coat with a narrow vermilion sash, black mail beneath it, and a low iron helmet with one small dark gold disc. A plain dark horse and a short steel mace when riding. No tall crown, horns, monster features or bright halo. He faces the viewer's right, toward Iran.\n\nCOMPOSITION: Keep the designated white-gold light at the exact centre as the single brightest point. Important action lies inside the central 45% width; small manuscript-scale figures, dark painted scenery to the edges. Full-bleed landscape 3:2, 1536×1024. No text, pseudo-letters, calligraphy, borders, frame, margin, signature, anachronisms, religious figures, depictions of the divine, photography, 3D, fantasy-poster treatment, or gore.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion"
+  },
+  {
+    "file": "03-sepehram.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: Two mature men on foot stand on one rocky shelf above the field. Lean Sepehram, in dusty brick-red and a plain low helmet with a small square brass brow plate, opens a hand in report. Broad Afrasiyab, in dark indigo with his narrow vermilion sash, listens in profile. The single brightest point is a small oil lamp between their gestures at centre. No other figures in the foreground. Dark horses wait at far edges.\n\nSepehram, Turanian commander at small Persian manuscript scale: tall and lean, with a dusky oval face, a straight nose, heavy level brows and a short blue-black pointed moustache and beard. He wears a dusty brick-red riding coat with plain slate-blue cuffs over dark mail, a low iron helmet with a small rectangular brass brow plate and no plume, and a narrow slate sash. His horse is a dark dapple grey with dark mane and a plain brick-red cloth. No crown, halo or striped coat.\n\nAfrasiyab, king of Turan, a broad-shouldered mature man at small Persian manuscript scale. A long stern face, dark almond eyes beneath heavy black brows, a straight hooked nose, a short square black beard. A dark indigo coat with a narrow vermilion sash, black mail beneath it, and a low iron helmet with one small dark gold disc. A plain dark horse and a short steel mace when riding. No tall crown, horns, monster features or bright halo. He faces the viewer's right, toward Iran.\n\nCOMPOSITION: Keep the designated white-gold light at the exact centre as the single brightest point. Important action lies inside the central 45% width; small manuscript-scale figures, dark painted scenery to the edges. Full-bleed landscape 3:2, 1536×1024. No text, pseudo-letters, calligraphy, borders, frame, margin, signature, anachronisms, religious figures, depictions of the divine, photography, 3D, fantasy-poster treatment, or gore.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion"
+  },
+  {
+    "file": "04-piran.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: Afrasiyab turns right from a mounted escort to meet the elderly Piran riding back on his dun horse. The grey-bearded elder is upright, tired and alive, his forearms held behind him, a loose pale binding suggested there by a single small fold of linen. Keep him fully clothed and free of visible injury. Opposite palette blocks of indigo and ochre draw the pair into the central 45 percent. A tiny light at the rim of a trail lantern separates the figures at centre.\n\nAfrasiyab, king of Turan, a broad-shouldered mature man at small Persian manuscript scale. A long stern face, dark almond eyes beneath heavy black brows, a straight hooked nose, a short square black beard. A dark indigo coat with a narrow vermilion sash, black mail beneath it, and a low iron helmet with one small dark gold disc. A plain dark horse and a short steel mace when riding. No tall crown, horns, monster features or bright halo. He faces the viewer's right, toward Iran.\n\nPiran, veteran commander of Turan at small Persian manuscript scale: tall and spare, a long tawny face, gentle dark almond eyes, high cheekbones and a long tapered grey beard. Low ridged iron helmet over a plain muted turquoise wrap, smoke-blue lamellar over a pale ochre riding coat and thin ivory sash. In the field he rides a dun horse with a smoke-blue saddlecloth. No crown or halo.\n\nCOMPOSITION: Keep the designated white-gold light at the exact centre as the single brightest point. Important action lies inside the central 45% width; small manuscript-scale figures, dark painted scenery to the edges. Full-bleed landscape 3:2, 1536×1024. No text, pseudo-letters, calligraphy, borders, frame, margin, signature, anachronisms, religious figures, depictions of the divine, photography, 3D, fantasy-poster treatment, or gore.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion"
+  },
+  {
+    "file": "05-bazgoft.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: Dismounted Piran, grey beard, pale ochre coat and smoke-blue lamellar, speaks wearily to Afrasiyab in indigo. Piran keeps his forearms behind his back. The two men occupy the small central shelf in compact profile. An amber flame in a little dark stone lamp sits at the exact centre, framed by the dark folds of their clothes. Keep the river a tonal band and the soldiers small and distant.\n\nPiran, veteran commander of Turan at small Persian manuscript scale: tall and spare, a long tawny face, gentle dark almond eyes, high cheekbones and a long tapered grey beard. Low ridged iron helmet over a plain muted turquoise wrap, smoke-blue lamellar over a pale ochre riding coat and thin ivory sash. In the field he rides a dun horse with a smoke-blue saddlecloth. No crown or halo.\n\nAfrasiyab, king of Turan, a broad-shouldered mature man at small Persian manuscript scale. A long stern face, dark almond eyes beneath heavy black brows, a straight hooked nose, a short square black beard. A dark indigo coat with a narrow vermilion sash, black mail beneath it, and a low iron helmet with one small dark gold disc. A plain dark horse and a short steel mace when riding. No tall crown, horns, monster features or bright halo. He faces the viewer's right, toward Iran.\n\nCOMPOSITION: Keep the designated white-gold light at the exact centre as the single brightest point. Important action lies inside the central 45% width; small manuscript-scale figures, dark painted scenery to the edges. Full-bleed landscape 3:2, 1536×1024. No text, pseudo-letters, calligraphy, borders, frame, margin, signature, anachronisms, religious figures, depictions of the divine, photography, 3D, fantasy-poster treatment, or gore.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion"
+  },
+  {
+    "file": "06-taban-2.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: Piran's recollection, shown as a single flashback, with young adult Giv alone on his dark grey horse, turquoise plume and malachite saddlecloth. He rides across a high rocky shelf seen in flat stacked perspective while the other riders recede at the far edge. A tiny gold flash on a buckle at centre carries the eye. Retain the same Golzaryun night and broken dark rose standards from the preceding section. No contact, bodies, or active blows.\n\nGiv, son of Gudarz, at small Persian manuscript scale: a lean adult rider with a tapered face and pointed dark beard, a deep malachite coat over iron mail and a low iron helmet with a turquoise plume. His dark grey horse has a malachite saddlecloth.\n\nCOMPOSITION: Keep the designated white-gold light at the exact centre as the single brightest point. Important action lies inside the central 45% width; small manuscript-scale figures, dark painted scenery to the edges. Full-bleed landscape 3:2, 1536×1024. No text, pseudo-letters, calligraphy, borders, frame, margin, signature, anachronisms, religious figures, depictions of the divine, photography, 3D, fantasy-poster treatment, or gore.\n\nThe sky is a solid, very dark lapis pigment wash with a few almost-invisible darker cloud lines. The whole sky stays much darker than the illuminated metal. The compact grey horse and rider are centered and the girth buckle picks up a distinct small spot of white-gold light at exactly the middle of the image. Keep the scene outdoors in the same rocky river ravine. No celestial discs, moon, sun, bright stars, golden clouds, open flames, or glowing objects elsewhere.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion"
+  },
+  {
+    "file": "07-kamand.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: A quiet riverbank flashback after the encounter. Grey-bearded Piran stands unharmed near his dun horse, hands kept behind him. Across a flat boulder Giv in malachite stands beside his dark grey mount. Keep both pairs small. One tiny gilded clasp on the end of the partially folded dark rose standard at the exact centre is the brightest point. A loose coil of rope rests on the boulder. No struggle or visible injury.\n\nGiv, son of Gudarz, at small Persian manuscript scale: a lean adult rider with a tapered face and pointed dark beard, a deep malachite coat over iron mail and a low iron helmet with a turquoise plume. His dark grey horse has a malachite saddlecloth.\n\nPiran, veteran commander of Turan at small Persian manuscript scale: tall and spare, a long tawny face, gentle dark almond eyes, high cheekbones and a long tapered grey beard. Low ridged iron helmet over a plain muted turquoise wrap, smoke-blue lamellar over a pale ochre riding coat and thin ivory sash. In the field he rides a dun horse with a smoke-blue saddlecloth. No crown or halo.\n\nCOMPOSITION: Keep the designated white-gold light at the exact centre as the single brightest point. Important action lies inside the central 45% width; small manuscript-scale figures, dark painted scenery to the edges. Full-bleed landscape 3:2, 1536×1024. No text, pseudo-letters, calligraphy, borders, frame, margin, signature, anachronisms, religious figures, depictions of the divine, photography, 3D, fantasy-poster treatment, or gore.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion"
+  },
+  {
+    "file": "08-sogand.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: Back at the camp at night. Piran in ochre looks downward, hands still behind his back, retelling his oath. Afrasiyab in darkest indigo has turned his face away slightly after hearing him. The bronze stand between their small figures holds a single flame, its wick exactly at centre, shifting attention from speaker to listener. Keep the landscape still behind them and the moon absent.\n\nPiran, veteran commander of Turan at small Persian manuscript scale: tall and spare, a long tawny face, gentle dark almond eyes, high cheekbones and a long tapered grey beard. Low ridged iron helmet over a plain muted turquoise wrap, smoke-blue lamellar over a pale ochre riding coat and thin ivory sash. In the field he rides a dun horse with a smoke-blue saddlecloth. No crown or halo.\n\nAfrasiyab, king of Turan, a broad-shouldered mature man at small Persian manuscript scale. A long stern face, dark almond eyes beneath heavy black brows, a straight hooked nose, a short square black beard. A dark indigo coat with a narrow vermilion sash, black mail beneath it, and a low iron helmet with one small dark gold disc. A plain dark horse and a short steel mace when riding. No tall crown, horns, monster features or bright halo. He faces the viewer's right, toward Iran.\n\nCOMPOSITION: Keep the designated white-gold light at the exact centre as the single brightest point. Important action lies inside the central 45% width; small manuscript-scale figures, dark painted scenery to the edges. Full-bleed landscape 3:2, 1536×1024. No text, pseudo-letters, calligraphy, borders, frame, margin, signature, anachronisms, religious figures, depictions of the divine, photography, 3D, fantasy-poster treatment, or gore.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion"
+  },
+  {
+    "file": "09-khashm.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: The king has wheeled his dark horse to the right in anger. Piran is a few paces behind, on his dun horse, head bowed, grey beard clear. A small glint on the king's saddle clasp is the sole luminous point at the centre. Set both riders against a narrow red-brown track in dust and lapis night. The king's mace is stowed at the saddle. The figures never touch.\n\nAfrasiyab, king of Turan, a broad-shouldered mature man at small Persian manuscript scale. A long stern face, dark almond eyes beneath heavy black brows, a straight hooked nose, a short square black beard. A dark indigo coat with a narrow vermilion sash, black mail beneath it, and a low iron helmet with one small dark gold disc. A plain dark horse and a short steel mace when riding. No tall crown, horns, monster features or bright halo. He faces the viewer's right, toward Iran.\n\nPiran, veteran commander of Turan at small Persian manuscript scale: tall and spare, a long tawny face, gentle dark almond eyes, high cheekbones and a long tapered grey beard. Low ridged iron helmet over a plain muted turquoise wrap, smoke-blue lamellar over a pale ochre riding coat and thin ivory sash. In the field he rides a dun horse with a smoke-blue saddlecloth. No crown or halo.\n\nCOMPOSITION: Keep the designated white-gold light at the exact centre as the single brightest point. Important action lies inside the central 45% width; small manuscript-scale figures, dark painted scenery to the edges. Full-bleed landscape 3:2, 1536×1024. No text, pseudo-letters, calligraphy, borders, frame, margin, signature, anachronisms, religious figures, depictions of the divine, photography, 3D, fantasy-poster treatment, or gore.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion"
+  },
+  {
+    "file": "10-jeyhun.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: The king rides right at the front of a long dark column, with Houman on his dark bay just beside him. Afrasiyab wears dark indigo and vermilion, Houman wears dull malachite with a plum sash and a narrow brass band on his cap. Below them the wide Oxus begins to unfold past a bend in steeply layered hills. A narrow bright line of reflected gold at centre points from road to river. The opposite shore is only a dark reed line. No boats in view yet.\n\nAfrasiyab, king of Turan, a broad-shouldered mature man at small Persian manuscript scale. A long stern face, dark almond eyes beneath heavy black brows, a straight hooked nose, a short square black beard. A dark indigo coat with a narrow vermilion sash, black mail beneath it, and a low iron helmet with one small dark gold disc. A plain dark horse and a short steel mace when riding. No tall crown, horns, monster features or bright halo. He faces the viewer's right, toward Iran.\n\nHouman, Turanian commander at small Persian manuscript scale: a mature lean man with a narrow ochre face, black almond eyes, arching brows, and a short pointed black beard. Dull malachite riding coat over dark mail, plum sash, low dark iron cap with a thin brass band, and a dark bay horse when mounted. No royal crown or decorated standard.\n\nCOMPOSITION: Keep the designated white-gold light at the exact centre as the single brightest point. Important action lies inside the central 45% width; small manuscript-scale figures, dark painted scenery to the edges. Full-bleed landscape 3:2, 1536×1024. No text, pseudo-letters, calligraphy, borders, frame, margin, signature, anachronisms, religious figures, depictions of the divine, photography, 3D, fantasy-poster treatment, or gore.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion"
+  },
+  {
+    "file": "11-kenareh.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: Exactly three adult mounted travelers turn down to the near bank of the broad Oxus. Giv has his dark grey mount with green tack, the bearded adult Kay Khosrow has the ink-black Shabrang Behzad, and Farangis in her ivory traveling veil rides a modest chestnut. Keep the party small and draw it from behind in three-quarter profile facing the water. A sheltered lamp at the centre gleams on the distant landing below, with the mooring post and dark furled sail barely visible. All are still ashore. The reflected light shows the way into the next section.\n\nGiv, son of Gudarz, at small Persian manuscript scale: a lean adult rider with a tapered face and pointed dark beard, a deep malachite coat over iron mail and a low iron helmet with a turquoise plume. His dark grey horse has a malachite saddlecloth.\n\nKay Khosrow, son of Siyavash and Farangis, at small Persian manuscript scale: a long oval face, dark almond eyes under straight brows, and centre-parted jaw-length black hair. As a child he is clean-shaven with rounder cheeks and wears a plain deep jade coat with a narrow ivory edge. As a young king he has a short tapered black beard and a deep jade coat with small gold cypress sprays, a dark lapis sash, and a slender gold circlet with a single oval red spinel. In the saddle he keeps deep jade at the collar and lapis at the waist. No halo.\n\nFarangis, eldest daughter of Afrasiyab and wife of Siyavash, at small Persian manuscript scale: a tall young woman with a narrow ivory oval face, long dark almond eyes, straight brows, and centre-parted jet-black hair. Wear a deep malachite silk robe with slender gold cypress sprays, an ivory overveil with a narrow jade edge, and a delicate gold circlet with one oval red spinel. At formal appearances she holds herself upright with a measured gaze. No halo.\n\nShabrang Behzad, Siyavash's swift black Arabian horse, at small Persian manuscript scale. Ink-black coat, mane and tail, a slim curved neck, dark eye, no white blaze or stockings, a narrow gilt bridle and a dark lapis saddlecloth with a plain ivory edge. Flat Safavid miniature drawing.\n\nCOMPOSITION: Keep the designated white-gold light at the exact centre as the single brightest point. Important action lies inside the central 45% width; small manuscript-scale figures, dark painted scenery to the edges. Full-bleed landscape 3:2, 1536×1024. No text, pseudo-letters, calligraphy, borders, frame, margin, signature, anachronisms, religious figures, depictions of the divine, photography, 3D, fantasy-poster treatment, or gore.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion"
+  }
+]

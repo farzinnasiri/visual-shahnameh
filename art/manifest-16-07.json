@@ -1,0 +1,457 @@
+[
+  {
+    "file": "00-shabestan.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\nSUBJECT: The third approach to the women's quarters of Kay Kavus, an empty palace passage under lapis night, framed by cypresses and climbing roses. Tall indigo tile piers, dark folded brocade, and a single low oil lamp glimmering at the closed inner doorway. The space feels knowingly still before Sudabeh's summons.\nCOMPOSITION: Stacked courts and carpets guide the eye inward to the lamp, the brightest element at the exact centre of the frame. Key content inside the central 45% width; full-bleed, landscape 3:2, 1536×1024. Small gold rosette stars and restrained gold cloud bands at the periphery. Strictly no text, letters, calligraphy, border, frame, margin or signature. No anachronisms, no divine figures. Not a 3D render, not photographic, not fantasy concept art.\n",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion",
+    "attempts": 1,
+    "notes": "Reviewed before conversion"
+  },
+  {
+    "file": "01-takht-2.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: Sudabeh sits in earrings and a patterned diadem on a low throne and invites Siyavash to hear of the wedding gifts in the royal treasury, indicated by a single open chest.\n\nSiyavash, son of Kay Kavus, at small Persian manuscript scale: a long oval face, dark almond eyes and gently curved brows, straight black hair ending at the jaw, and a quiet, level gaze. His youth is expressed by a clean-shaven face. He wears a pale turquoise coat edged with a narrow ivory band, a dark lapis sash and, at court as a young adult, a slender gold fillet with one pearl. As an infant he has only a black tuft and an ivory swaddle with a pale turquoise band. As a child he has rounder cheeks and a plain pale turquoise tunic with no fillet. In travel or arms he retains pale turquoise at the collar and dark lapis at the waist.\n\nSudabeh, queen at Kay Kavus’s court, at small Persian manuscript scale: an adult woman with an angular oval face, high curved black eyebrows, dark almond eyes and centre-parted black hair. A deep wine-red silk veil over a narrow gold diadem with three small pearls, a dark indigo robe embroidered with small gold pomegranates at the cuffs, and a single strand of pearls at the throat. Her posture is upright and her gaze direct. Her costume stays fully draped; use the hands, the gaze and the spacing between figures to carry her emotion.\n\nCOMPOSITION: Use fully flat stacked depth and small manuscript figures, with key action and faces within the central 45 percent of width, just above the centre. The brightest element is a single concentrated point of white-gold at the exact centre, a believable lantern, flame or reflection present in the scene. The sides may show only supporting architecture, vegetation or landscape. Fully full-bleed landscape 3:2, 1536 by 1024. Strictly no text, pseudo-letters, calligraphy, borders, frame, margin or signature. No anachronisms and no depictions of the divine or religious figures. No photograph, 3D render, fantasy poster or gore.\n\nFrame this as a wide architectural view. Place both small figures entirely between x=33% and 67%, opposite each other and seated close together on a single central rug. Let the empty tiled court fill the sides. Use a single little standing oil lamp near the treasure chest at x=50%, y=50% as the light, with no hanging lantern or second bright source.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion",
+    "attempts": 2,
+    "notes": "Brought the figures and the little lamp together at the centre for the transition."
+  },
+  {
+    "file": "02-mehr.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: Sudabeh pleads with Siyavash after years of longing, one hand over her heart as he stands formally at a respectful distance, a closed court curtain behind them.\n\nSiyavash, son of Kay Kavus, at small Persian manuscript scale: a long oval face, dark almond eyes and gently curved brows, straight black hair ending at the jaw, and a quiet, level gaze. His youth is expressed by a clean-shaven face. He wears a pale turquoise coat edged with a narrow ivory band, a dark lapis sash and, at court as a young adult, a slender gold fillet with one pearl. As an infant he has only a black tuft and an ivory swaddle with a pale turquoise band. As a child he has rounder cheeks and a plain pale turquoise tunic with no fillet. In travel or arms he retains pale turquoise at the collar and dark lapis at the waist.\n\nSudabeh, queen at Kay Kavus’s court, at small Persian manuscript scale: an adult woman with an angular oval face, high curved black eyebrows, dark almond eyes and centre-parted black hair. A deep wine-red silk veil over a narrow gold diadem with three small pearls, a dark indigo robe embroidered with small gold pomegranates at the cuffs, and a single strand of pearls at the throat. Her posture is upright and her gaze direct. Her costume stays fully draped; use the hands, the gaze and the spacing between figures to carry her emotion.\n\nCOMPOSITION: Use fully flat stacked depth and small manuscript figures, with key action and faces within the central 45 percent of width, just above the centre. The brightest element is a single concentrated point of white-gold at the exact centre, a believable lantern, flame or reflection present in the scene. The sides may show only supporting architecture, vegetation or landscape. Fully full-bleed landscape 3:2, 1536 by 1024. Strictly no text, pseudo-letters, calligraphy, borders, frame, margin or signature. No anachronisms and no depictions of the divine or religious figures. No photograph, 3D render, fantasy poster or gore.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion",
+    "attempts": 1,
+    "notes": "Reviewed before conversion"
+  },
+  {
+    "file": "03-peymaan.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: The prince takes a quiet step back from the queen's throne, holding his open hand upright as he refuses her bargain and chooses loyalty to his father.\n\nSiyavash, son of Kay Kavus, at small Persian manuscript scale: a long oval face, dark almond eyes and gently curved brows, straight black hair ending at the jaw, and a quiet, level gaze. His youth is expressed by a clean-shaven face. He wears a pale turquoise coat edged with a narrow ivory band, a dark lapis sash and, at court as a young adult, a slender gold fillet with one pearl. As an infant he has only a black tuft and an ivory swaddle with a pale turquoise band. As a child he has rounder cheeks and a plain pale turquoise tunic with no fillet. In travel or arms he retains pale turquoise at the collar and dark lapis at the waist.\n\nSudabeh, queen at Kay Kavus’s court, at small Persian manuscript scale: an adult woman with an angular oval face, high curved black eyebrows, dark almond eyes and centre-parted black hair. A deep wine-red silk veil over a narrow gold diadem with three small pearls, a dark indigo robe embroidered with small gold pomegranates at the cuffs, and a single strand of pearls at the throat. Her posture is upright and her gaze direct. Her costume stays fully draped; use the hands, the gaze and the spacing between figures to carry her emotion.\n\nCOMPOSITION: Use fully flat stacked depth and small manuscript figures, with key action and faces within the central 45 percent of width, just above the centre. The brightest element is a single concentrated point of white-gold at the exact centre, a believable lantern, flame or reflection present in the scene. The sides may show only supporting architecture, vegetation or landscape. Fully full-bleed landscape 3:2, 1536 by 1024. Strictly no text, pseudo-letters, calligraphy, borders, frame, margin or signature. No anachronisms and no depictions of the divine or religious figures. No photograph, 3D render, fantasy poster or gore.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion",
+    "attempts": 1,
+    "notes": "Reviewed before conversion"
+  },
+  {
+    "file": "04-faghan.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: Sudabeh raises an anguished hand to her own cheek while her torn outer sleeve and fallen diadem lie above the carpet. The fully clothed prince has withdrawn a step, and attendants rush in from the garden. Implied distress only, with no wound detail.\n\nSiyavash, son of Kay Kavus, at small Persian manuscript scale: a long oval face, dark almond eyes and gently curved brows, straight black hair ending at the jaw, and a quiet, level gaze. His youth is expressed by a clean-shaven face. He wears a pale turquoise coat edged with a narrow ivory band, a dark lapis sash and, at court as a young adult, a slender gold fillet with one pearl. As an infant he has only a black tuft and an ivory swaddle with a pale turquoise band. As a child he has rounder cheeks and a plain pale turquoise tunic with no fillet. In travel or arms he retains pale turquoise at the collar and dark lapis at the waist.\n\nSudabeh, queen at Kay Kavus’s court, at small Persian manuscript scale: an adult woman with an angular oval face, high curved black eyebrows, dark almond eyes and centre-parted black hair. A deep wine-red silk veil over a narrow gold diadem with three small pearls, a dark indigo robe embroidered with small gold pomegranates at the cuffs, and a single strand of pearls at the throat. Her posture is upright and her gaze direct. Her costume stays fully draped; use the hands, the gaze and the spacing between figures to carry her emotion.\n\nCOMPOSITION: Use fully flat stacked depth and small manuscript figures, with key action and faces within the central 45 percent of width, just above the centre. The brightest element is a single concentrated point of white-gold at the exact centre, a believable lantern, flame or reflection present in the scene. The sides may show only supporting architecture, vegetation or landscape. Fully full-bleed landscape 3:2, 1536 by 1024. Strictly no text, pseudo-letters, calligraphy, borders, frame, margin or signature. No anachronisms and no depictions of the divine or religious figures. No photograph, 3D render, fantasy poster or gore.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion",
+    "attempts": 1,
+    "notes": "Reviewed before conversion"
+  },
+  {
+    "file": "05-khorush.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: Alarm draws Kay Kavus from his throne to the apartments. He stands beneath the inner arch among startled attendants and sees the queen with a shallow red mark on her cheek.\n\nKay Kavus, son of Kay Qobad and king of Iran, a vigorous man of middle years at small Persian manuscript scale. Warm ivory oval face, dark almond eyes, straight nose, trimmed pointed black beard, and black hair just below the ears. A low gold crown with three narrow petal points and a central oval green gemstone, a narrow gold torque and two small gold hoop earrings. Deep lapis robe with tiny gold cypress motifs over ivory, a narrow malachite sash. On campaign he adds a lapis coat of mail beneath the same robe. No European crown, no halo.\n\nSudabeh, queen at Kay Kavus’s court, at small Persian manuscript scale: an adult woman with an angular oval face, high curved black eyebrows, dark almond eyes and centre-parted black hair. A deep wine-red silk veil over a narrow gold diadem with three small pearls, a dark indigo robe embroidered with small gold pomegranates at the cuffs, and a single strand of pearls at the throat. Her posture is upright and her gaze direct. Her costume stays fully draped; use the hands, the gaze and the spacing between figures to carry her emotion.\n\nCOMPOSITION: Use fully flat stacked depth and small manuscript figures, with key action and faces within the central 45 percent of width, just above the centre. The brightest element is a single concentrated point of white-gold at the exact centre, a believable lantern, flame or reflection present in the scene. The sides may show only supporting architecture, vegetation or landscape. Fully full-bleed landscape 3:2, 1536 by 1024. Strictly no text, pseudo-letters, calligraphy, borders, frame, margin or signature. No anachronisms and no depictions of the divine or religious figures. No photograph, 3D render, fantasy poster or gore.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion",
+    "attempts": 1,
+    "notes": "Reviewed before conversion"
+  },
+  {
+    "file": "06-etteham.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: Sudabeh points toward her fallen crown, recounting her accusation to Kay Kavus. A broken arrangement of veil, sleeve and crown lies on the carpet. Kay Kavus listens with his arm tense on the throne.\n\nKay Kavus, son of Kay Qobad and king of Iran, a vigorous man of middle years at small Persian manuscript scale. Warm ivory oval face, dark almond eyes, straight nose, trimmed pointed black beard, and black hair just below the ears. A low gold crown with three narrow petal points and a central oval green gemstone, a narrow gold torque and two small gold hoop earrings. Deep lapis robe with tiny gold cypress motifs over ivory, a narrow malachite sash. On campaign he adds a lapis coat of mail beneath the same robe. No European crown, no halo.\n\nSudabeh, queen at Kay Kavus’s court, at small Persian manuscript scale: an adult woman with an angular oval face, high curved black eyebrows, dark almond eyes and centre-parted black hair. A deep wine-red silk veil over a narrow gold diadem with three small pearls, a dark indigo robe embroidered with small gold pomegranates at the cuffs, and a single strand of pearls at the throat. Her posture is upright and her gaze direct. Her costume stays fully draped; use the hands, the gaze and the spacing between figures to carry her emotion.\n\nCOMPOSITION: Use fully flat stacked depth and small manuscript figures, with key action and faces within the central 45 percent of width, just above the centre. The brightest element is a single concentrated point of white-gold at the exact centre, a believable lantern, flame or reflection present in the scene. The sides may show only supporting architecture, vegetation or landscape. Fully full-bleed landscape 3:2, 1536 by 1024. Strictly no text, pseudo-letters, calligraphy, borders, frame, margin or signature. No anachronisms and no depictions of the divine or religious figures. No photograph, 3D render, fantasy poster or gore.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion",
+    "attempts": 1,
+    "notes": "Reviewed before conversion"
+  },
+  {
+    "file": "07-khalvat.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: Attendants file out behind the lattice while Kay Kavus summons the prince and queen for a private hearing. The two stand just inside the chamber facing the ruler.\n\nKay Kavus, son of Kay Qobad and king of Iran, a vigorous man of middle years at small Persian manuscript scale. Warm ivory oval face, dark almond eyes, straight nose, trimmed pointed black beard, and black hair just below the ears. A low gold crown with three narrow petal points and a central oval green gemstone, a narrow gold torque and two small gold hoop earrings. Deep lapis robe with tiny gold cypress motifs over ivory, a narrow malachite sash. On campaign he adds a lapis coat of mail beneath the same robe. No European crown, no halo.\n\nSudabeh, queen at Kay Kavus’s court, at small Persian manuscript scale: an adult woman with an angular oval face, high curved black eyebrows, dark almond eyes and centre-parted black hair. A deep wine-red silk veil over a narrow gold diadem with three small pearls, a dark indigo robe embroidered with small gold pomegranates at the cuffs, and a single strand of pearls at the throat. Her posture is upright and her gaze direct. Her costume stays fully draped; use the hands, the gaze and the spacing between figures to carry her emotion.\n\nSiyavash, son of Kay Kavus, at small Persian manuscript scale: a long oval face, dark almond eyes and gently curved brows, straight black hair ending at the jaw, and a quiet, level gaze. His youth is expressed by a clean-shaven face. He wears a pale turquoise coat edged with a narrow ivory band, a dark lapis sash and, at court as a young adult, a slender gold fillet with one pearl. As an infant he has only a black tuft and an ivory swaddle with a pale turquoise band. As a child he has rounder cheeks and a plain pale turquoise tunic with no fillet. In travel or arms he retains pale turquoise at the collar and dark lapis at the waist.\n\nCOMPOSITION: Use fully flat stacked depth and small manuscript figures, with key action and faces within the central 45 percent of width, just above the centre. The brightest element is a single concentrated point of white-gold at the exact centre, a believable lantern, flame or reflection present in the scene. The sides may show only supporting architecture, vegetation or landscape. Fully full-bleed landscape 3:2, 1536 by 1024. Strictly no text, pseudo-letters, calligraphy, borders, frame, margin or signature. No anachronisms and no depictions of the divine or religious figures. No photograph, 3D render, fantasy poster or gore.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion",
+    "attempts": 1,
+    "notes": "Reviewed before conversion"
+  },
+  {
+    "file": "08-rasti-2.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: Kay Kavus asks his son to speak freely. Siyavash gestures toward the door he had entered through, calm and composed despite his father's worry.\n\nKay Kavus, son of Kay Qobad and king of Iran, a vigorous man of middle years at small Persian manuscript scale. Warm ivory oval face, dark almond eyes, straight nose, trimmed pointed black beard, and black hair just below the ears. A low gold crown with three narrow petal points and a central oval green gemstone, a narrow gold torque and two small gold hoop earrings. Deep lapis robe with tiny gold cypress motifs over ivory, a narrow malachite sash. On campaign he adds a lapis coat of mail beneath the same robe. No European crown, no halo.\n\nSiyavash, son of Kay Kavus, at small Persian manuscript scale: a long oval face, dark almond eyes and gently curved brows, straight black hair ending at the jaw, and a quiet, level gaze. His youth is expressed by a clean-shaven face. He wears a pale turquoise coat edged with a narrow ivory band, a dark lapis sash and, at court as a young adult, a slender gold fillet with one pearl. As an infant he has only a black tuft and an ivory swaddle with a pale turquoise band. As a child he has rounder cheeks and a plain pale turquoise tunic with no fillet. In travel or arms he retains pale turquoise at the collar and dark lapis at the waist.\n\nCOMPOSITION: Use fully flat stacked depth and small manuscript figures, with key action and faces within the central 45 percent of width, just above the centre. The brightest element is a single concentrated point of white-gold at the exact centre, a believable lantern, flame or reflection present in the scene. The sides may show only supporting architecture, vegetation or landscape. Fully full-bleed landscape 3:2, 1536 by 1024. Strictly no text, pseudo-letters, calligraphy, borders, frame, margin or signature. No anachronisms and no depictions of the divine or religious figures. No photograph, 3D render, fantasy poster or gore.\n\nAn entirely private hearing. Show exactly two adults, the king and prince. No guards, spectators or attendants anywhere in this painting. Place the two seated figures small on an intimate rectangular carpet within x=34–66%, a small flame in a bronze dish in the middle.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion",
+    "attempts": 2,
+    "notes": "Removed the attendants to match the private hearing."
+  },
+  {
+    "file": "09-ganj-2.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: The queen presents her version of the offer of a daughter, wealth and a crown using a small treasure tray as she addresses the king in the intimate chamber.\n\nKay Kavus, son of Kay Qobad and king of Iran, a vigorous man of middle years at small Persian manuscript scale. Warm ivory oval face, dark almond eyes, straight nose, trimmed pointed black beard, and black hair just below the ears. A low gold crown with three narrow petal points and a central oval green gemstone, a narrow gold torque and two small gold hoop earrings. Deep lapis robe with tiny gold cypress motifs over ivory, a narrow malachite sash. On campaign he adds a lapis coat of mail beneath the same robe. No European crown, no halo.\n\nSudabeh, queen at Kay Kavus’s court, at small Persian manuscript scale: an adult woman with an angular oval face, high curved black eyebrows, dark almond eyes and centre-parted black hair. A deep wine-red silk veil over a narrow gold diadem with three small pearls, a dark indigo robe embroidered with small gold pomegranates at the cuffs, and a single strand of pearls at the throat. Her posture is upright and her gaze direct. Her costume stays fully draped; use the hands, the gaze and the spacing between figures to carry her emotion.\n\nCOMPOSITION: Use fully flat stacked depth and small manuscript figures, with key action and faces within the central 45 percent of width, just above the centre. The brightest element is a single concentrated point of white-gold at the exact centre, a believable lantern, flame or reflection present in the scene. The sides may show only supporting architecture, vegetation or landscape. Fully full-bleed landscape 3:2, 1536 by 1024. Strictly no text, pseudo-letters, calligraphy, borders, frame, margin or signature. No anachronisms and no depictions of the divine or religious figures. No photograph, 3D render, fantasy poster or gore.\n\nA tray holds only gold coins and a small crown, no dolls, figures, figurines, portraits or humans on the tray. Only the two principal characters appear in the painting. Pull back to make their bodies smaller and close to centre.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion",
+    "attempts": 2,
+    "notes": "Kept the gold tray grounded in the verse by showing only a crown and coins."
+  },
+  {
+    "file": "10-daavi.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: Sudabeh puts a hand to her waist and tells the king of a threatened pregnancy. Two still manuscript figures sit on a patterned rug beneath an indigo arch.\n\nKay Kavus, son of Kay Qobad and king of Iran, a vigorous man of middle years at small Persian manuscript scale. Warm ivory oval face, dark almond eyes, straight nose, trimmed pointed black beard, and black hair just below the ears. A low gold crown with three narrow petal points and a central oval green gemstone, a narrow gold torque and two small gold hoop earrings. Deep lapis robe with tiny gold cypress motifs over ivory, a narrow malachite sash. On campaign he adds a lapis coat of mail beneath the same robe. No European crown, no halo.\n\nSudabeh, queen at Kay Kavus’s court, at small Persian manuscript scale: an adult woman with an angular oval face, high curved black eyebrows, dark almond eyes and centre-parted black hair. A deep wine-red silk veil over a narrow gold diadem with three small pearls, a dark indigo robe embroidered with small gold pomegranates at the cuffs, and a single strand of pearls at the throat. Her posture is upright and her gaze direct. Her costume stays fully draped; use the hands, the gaze and the spacing between figures to carry her emotion.\n\nCOMPOSITION: Use fully flat stacked depth and small manuscript figures, with key action and faces within the central 45 percent of width, just above the centre. The brightest element is a single concentrated point of white-gold at the exact centre, a believable lantern, flame or reflection present in the scene. The sides may show only supporting architecture, vegetation or landscape. Fully full-bleed landscape 3:2, 1536 by 1024. Strictly no text, pseudo-letters, calligraphy, borders, frame, margin or signature. No anachronisms and no depictions of the divine or religious figures. No photograph, 3D render, fantasy poster or gore.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion",
+    "attempts": 1,
+    "notes": "Reviewed before conversion"
+  },
+  {
+    "file": "11-darang.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: Kay Kavus pauses alone in a narrow room, hand near a small lit oil lamp, considering how to learn the truth slowly and fairly.\n\nKay Kavus, son of Kay Qobad and king of Iran, a vigorous man of middle years at small Persian manuscript scale. Warm ivory oval face, dark almond eyes, straight nose, trimmed pointed black beard, and black hair just below the ears. A low gold crown with three narrow petal points and a central oval green gemstone, a narrow gold torque and two small gold hoop earrings. Deep lapis robe with tiny gold cypress motifs over ivory, a narrow malachite sash. On campaign he adds a lapis coat of mail beneath the same robe. No European crown, no halo.\n\nCOMPOSITION: Use fully flat stacked depth and small manuscript figures, with key action and faces within the central 45 percent of width, just above the centre. The brightest element is a single concentrated point of white-gold at the exact centre, a believable lantern, flame or reflection present in the scene. The sides may show only supporting architecture, vegetation or landscape. Fully full-bleed landscape 3:2, 1536 by 1024. Strictly no text, pseudo-letters, calligraphy, borders, frame, margin or signature. No anachronisms and no depictions of the divine or religious figures. No photograph, 3D render, fantasy poster or gore.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion",
+    "attempts": 1,
+    "notes": "Reviewed before conversion"
+  },
+  {
+    "file": "12-golab.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: The king gently takes the prince's hand to search for traces of rosewater or musk. Sudabeh watches from a low seat, a small rosewater flask on a stand referring to the perfume.\n\nKay Kavus, son of Kay Qobad and king of Iran, a vigorous man of middle years at small Persian manuscript scale. Warm ivory oval face, dark almond eyes, straight nose, trimmed pointed black beard, and black hair just below the ears. A low gold crown with three narrow petal points and a central oval green gemstone, a narrow gold torque and two small gold hoop earrings. Deep lapis robe with tiny gold cypress motifs over ivory, a narrow malachite sash. On campaign he adds a lapis coat of mail beneath the same robe. No European crown, no halo.\n\nSiyavash, son of Kay Kavus, at small Persian manuscript scale: a long oval face, dark almond eyes and gently curved brows, straight black hair ending at the jaw, and a quiet, level gaze. His youth is expressed by a clean-shaven face. He wears a pale turquoise coat edged with a narrow ivory band, a dark lapis sash and, at court as a young adult, a slender gold fillet with one pearl. As an infant he has only a black tuft and an ivory swaddle with a pale turquoise band. As a child he has rounder cheeks and a plain pale turquoise tunic with no fillet. In travel or arms he retains pale turquoise at the collar and dark lapis at the waist.\n\nSudabeh, queen at Kay Kavus’s court, at small Persian manuscript scale: an adult woman with an angular oval face, high curved black eyebrows, dark almond eyes and centre-parted black hair. A deep wine-red silk veil over a narrow gold diadem with three small pearls, a dark indigo robe embroidered with small gold pomegranates at the cuffs, and a single strand of pearls at the throat. Her posture is upright and her gaze direct. Her costume stays fully draped; use the hands, the gaze and the spacing between figures to carry her emotion.\n\nCOMPOSITION: Use fully flat stacked depth and small manuscript figures, with key action and faces within the central 45 percent of width, just above the centre. The brightest element is a single concentrated point of white-gold at the exact centre, a believable lantern, flame or reflection present in the scene. The sides may show only supporting architecture, vegetation or landscape. Fully full-bleed landscape 3:2, 1536 by 1024. Strictly no text, pseudo-letters, calligraphy, borders, frame, margin or signature. No anachronisms and no depictions of the divine or religious figures. No photograph, 3D render, fantasy poster or gore.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion",
+    "attempts": 1,
+    "notes": "Reviewed before conversion"
+  },
+  {
+    "file": "13-hamavaran.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: The king stands before a shadowed lattice whose pattern faintly recalls the prison at Hamavaran, with a folded cloth on a low ledge under a small lamp.\n\nKay Kavus, son of Kay Qobad and king of Iran, a vigorous man of middle years at small Persian manuscript scale. Warm ivory oval face, dark almond eyes, straight nose, trimmed pointed black beard, and black hair just below the ears. A low gold crown with three narrow petal points and a central oval green gemstone, a narrow gold torque and two small gold hoop earrings. Deep lapis robe with tiny gold cypress motifs over ivory, a narrow malachite sash. On campaign he adds a lapis coat of mail beneath the same robe. No European crown, no halo.\n\nCOMPOSITION: Use fully flat stacked depth and small manuscript figures, with key action and faces within the central 45 percent of width, just above the centre. The brightest element is a single concentrated point of white-gold at the exact centre, a believable lantern, flame or reflection present in the scene. The sides may show only supporting architecture, vegetation or landscape. Fully full-bleed landscape 3:2, 1536 by 1024. Strictly no text, pseudo-letters, calligraphy, borders, frame, margin or signature. No anachronisms and no depictions of the divine or religious figures. No photograph, 3D render, fantasy poster or gore.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion",
+    "attempts": 1,
+    "notes": "Reviewed before conversion"
+  },
+  {
+    "file": "14-andishe.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: Kay Kavus alone in a small court recess, his hand at his beard. A folded cloth and two small children's slippers recall Sudabeh's care in captivity and their children. Lattice shadow cuts across the carpet.\n\nKay Kavus, son of Kay Qobad and king of Iran, a vigorous man of middle years at small Persian manuscript scale. Warm ivory oval face, dark almond eyes, straight nose, trimmed pointed black beard, and black hair just below the ears. A low gold crown with three narrow petal points and a central oval green gemstone, a narrow gold torque and two small gold hoop earrings. Deep lapis robe with tiny gold cypress motifs over ivory, a narrow malachite sash. On campaign he adds a lapis coat of mail beneath the same robe. No European crown, no halo.\n\nCOMPOSITION: Use fully flat stacked depth and small manuscript figures, with key action and faces within the central 45 percent of width, just above the centre. The brightest element is a single concentrated point of white-gold at the exact centre, a believable lantern, flame or reflection present in the scene. The sides may show only supporting architecture, vegetation or landscape. Fully full-bleed landscape 3:2, 1536 by 1024. Strictly no text, pseudo-letters, calligraphy, borders, frame, margin or signature. No anachronisms and no depictions of the divine or religious figures. No photograph, 3D render, fantasy poster or gore.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion",
+    "attempts": 1,
+    "notes": "Reviewed before conversion"
+  },
+  {
+    "file": "15-khamoshi.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: The king quietly dismisses the vindicated prince and asks for silence. Sudabeh watches him depart through an inner arch, one hand half-hidden in the curtain folds.\n\nKay Kavus, son of Kay Qobad and king of Iran, a vigorous man of middle years at small Persian manuscript scale. Warm ivory oval face, dark almond eyes, straight nose, trimmed pointed black beard, and black hair just below the ears. A low gold crown with three narrow petal points and a central oval green gemstone, a narrow gold torque and two small gold hoop earrings. Deep lapis robe with tiny gold cypress motifs over ivory, a narrow malachite sash. On campaign he adds a lapis coat of mail beneath the same robe. No European crown, no halo.\n\nSiyavash, son of Kay Kavus, at small Persian manuscript scale: a long oval face, dark almond eyes and gently curved brows, straight black hair ending at the jaw, and a quiet, level gaze. His youth is expressed by a clean-shaven face. He wears a pale turquoise coat edged with a narrow ivory band, a dark lapis sash and, at court as a young adult, a slender gold fillet with one pearl. As an infant he has only a black tuft and an ivory swaddle with a pale turquoise band. As a child he has rounder cheeks and a plain pale turquoise tunic with no fillet. In travel or arms he retains pale turquoise at the collar and dark lapis at the waist.\n\nSudabeh, queen at Kay Kavus’s court, at small Persian manuscript scale: an adult woman with an angular oval face, high curved black eyebrows, dark almond eyes and centre-parted black hair. A deep wine-red silk veil over a narrow gold diadem with three small pearls, a dark indigo robe embroidered with small gold pomegranates at the cuffs, and a single strand of pearls at the throat. Her posture is upright and her gaze direct. Her costume stays fully draped; use the hands, the gaze and the spacing between figures to carry her emotion.\n\nCOMPOSITION: Use fully flat stacked depth and small manuscript figures, with key action and faces within the central 45 percent of width, just above the centre. The brightest element is a single concentrated point of white-gold at the exact centre, a believable lantern, flame or reflection present in the scene. The sides may show only supporting architecture, vegetation or landscape. Fully full-bleed landscape 3:2, 1536 by 1024. Strictly no text, pseudo-letters, calligraphy, borders, frame, margin or signature. No anachronisms and no depictions of the divine or religious figures. No photograph, 3D render, fantasy poster or gore.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion",
+    "attempts": 1,
+    "notes": "Reviewed before conversion"
+  },
+  {
+    "file": "16-hamraz.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: Sudabeh slips a small pouch of valuables to her confidante in a hidden chamber, both adults in court clothing. The lower chamber is sealed and the only lamp stands on a low shelf behind the two women.\n\nSudabeh, queen at Kay Kavus’s court, at small Persian manuscript scale: an adult woman with an angular oval face, high curved black eyebrows, dark almond eyes and centre-parted black hair. A deep wine-red silk veil over a narrow gold diadem with three small pearls, a dark indigo robe embroidered with small gold pomegranates at the cuffs, and a single strand of pearls at the throat. Her posture is upright and her gaze direct. Her costume stays fully draped; use the hands, the gaze and the spacing between figures to carry her emotion.\n\nSudabeh's unnamed confidante, a visibly adult woman with a narrow tan face, straight dark brows and dark hair under a plain plum headwrap, in a faded malachite dress with one brown sash. She is visibly pregnant only in the first private meeting. Small, flat Persian manuscript figure.\n\nCOMPOSITION: Use fully flat stacked depth and small manuscript figures, with key action and faces within the central 45 percent of width, just above the centre. The brightest element is a single concentrated point of white-gold at the exact centre, a believable lantern, flame or reflection present in the scene. The sides may show only supporting architecture, vegetation or landscape. Fully full-bleed landscape 3:2, 1536 by 1024. Strictly no text, pseudo-letters, calligraphy, borders, frame, margin or signature. No anachronisms and no depictions of the divine or religious figures. No photograph, 3D render, fantasy poster or gore.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion",
+    "attempts": 1,
+    "notes": "Reviewed before conversion"
+  },
+  {
+    "file": "17-raz.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: The confidante inclines her head to accept Sudabeh's secret bargain while the queen turns her gaze toward a closed wooden door; small figures amid muted plum and lapis architectural bands.\n\nSudabeh, queen at Kay Kavus’s court, at small Persian manuscript scale: an adult woman with an angular oval face, high curved black eyebrows, dark almond eyes and centre-parted black hair. A deep wine-red silk veil over a narrow gold diadem with three small pearls, a dark indigo robe embroidered with small gold pomegranates at the cuffs, and a single strand of pearls at the throat. Her posture is upright and her gaze direct. Her costume stays fully draped; use the hands, the gaze and the spacing between figures to carry her emotion.\n\nSudabeh's unnamed confidante, a visibly adult woman with a narrow tan face, straight dark brows and dark hair under a plain plum headwrap, in a faded malachite dress with one brown sash. She is visibly pregnant only in the first private meeting. Small, flat Persian manuscript figure.\n\nCOMPOSITION: Use fully flat stacked depth and small manuscript figures, with key action and faces within the central 45 percent of width, just above the centre. The brightest element is a single concentrated point of white-gold at the exact centre, a believable lantern, flame or reflection present in the scene. The sides may show only supporting architecture, vegetation or landscape. Fully full-bleed landscape 3:2, 1536 by 1024. Strictly no text, pseudo-letters, calligraphy, borders, frame, margin or signature. No anachronisms and no depictions of the divine or religious figures. No photograph, 3D render, fantasy poster or gore.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion",
+    "attempts": 1,
+    "notes": "Reviewed before conversion"
+  },
+  {
+    "file": "18-poshide.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: An empty concealed palace passage at night, one indigo curtain newly drawn with a small white-gold lamp at its base. No glimpse behind the curtain.\n\nCOMPOSITION: Use fully flat stacked depth and small manuscript figures, with key action and faces within the central 45 percent of width, just above the centre. The brightest element is a single concentrated point of white-gold at the exact centre, a believable lantern, flame or reflection present in the scene. The sides may show only supporting architecture, vegetation or landscape. Fully full-bleed landscape 3:2, 1536 by 1024. Strictly no text, pseudo-letters, calligraphy, borders, frame, margin or signature. No anachronisms and no depictions of the divine or religious figures. No photograph, 3D render, fantasy poster or gore.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion",
+    "attempts": 1,
+    "notes": "Reviewed before conversion"
+  },
+  {
+    "file": "19-tasht.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: Attendants gather around a gold basin fully covered by dark folded cloth while Sudabeh raises her hands in a staged lament. No bodies or injuries visible; the fabric over the bowl carries the weight of the news.\n\nSudabeh, queen at Kay Kavus’s court, at small Persian manuscript scale: an adult woman with an angular oval face, high curved black eyebrows, dark almond eyes and centre-parted black hair. A deep wine-red silk veil over a narrow gold diadem with three small pearls, a dark indigo robe embroidered with small gold pomegranates at the cuffs, and a single strand of pearls at the throat. Her posture is upright and her gaze direct. Her costume stays fully draped; use the hands, the gaze and the spacing between figures to carry her emotion.\n\nCOMPOSITION: Use fully flat stacked depth and small manuscript figures, with key action and faces within the central 45 percent of width, just above the centre. The brightest element is a single concentrated point of white-gold at the exact centre, a believable lantern, flame or reflection present in the scene. The sides may show only supporting architecture, vegetation or landscape. Fully full-bleed landscape 3:2, 1536 by 1024. Strictly no text, pseudo-letters, calligraphy, borders, frame, margin or signature. No anachronisms and no depictions of the divine or religious figures. No photograph, 3D render, fantasy poster or gore.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion",
+    "attempts": 1,
+    "notes": "Reviewed before conversion"
+  },
+  {
+    "file": "20-shabgir.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: Kay Kavus arrives at the troubled apartments in dim blue twilight. Sudabeh lies fully clothed on a low couch and the covered gold basin catches one light; no bodies or injury.\n\nKay Kavus, son of Kay Qobad and king of Iran, a vigorous man of middle years at small Persian manuscript scale. Warm ivory oval face, dark almond eyes, straight nose, trimmed pointed black beard, and black hair just below the ears. A low gold crown with three narrow petal points and a central oval green gemstone, a narrow gold torque and two small gold hoop earrings. Deep lapis robe with tiny gold cypress motifs over ivory, a narrow malachite sash. On campaign he adds a lapis coat of mail beneath the same robe. No European crown, no halo.\n\nSudabeh, queen at Kay Kavus’s court, at small Persian manuscript scale: an adult woman with an angular oval face, high curved black eyebrows, dark almond eyes and centre-parted black hair. A deep wine-red silk veil over a narrow gold diadem with three small pearls, a dark indigo robe embroidered with small gold pomegranates at the cuffs, and a single strand of pearls at the throat. Her posture is upright and her gaze direct. Her costume stays fully draped; use the hands, the gaze and the spacing between figures to carry her emotion.\n\nCOMPOSITION: Use fully flat stacked depth and small manuscript figures, with key action and faces within the central 45 percent of width, just above the centre. The brightest element is a single concentrated point of white-gold at the exact centre, a believable lantern, flame or reflection present in the scene. The sides may show only supporting architecture, vegetation or landscape. Fully full-bleed landscape 3:2, 1536 by 1024. Strictly no text, pseudo-letters, calligraphy, borders, frame, margin or signature. No anachronisms and no depictions of the divine or religious figures. No photograph, 3D render, fantasy poster or gore.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion",
+    "attempts": 1,
+    "notes": "Reviewed before conversion"
+  },
+  {
+    "file": "21-badgoman.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: Sudabeh addresses the troubled king from her couch as he turns outward into a shadowed arcade to think. One small wall niche with a candle serves as the light toward the next consultation.\n\nKay Kavus, son of Kay Qobad and king of Iran, a vigorous man of middle years at small Persian manuscript scale. Warm ivory oval face, dark almond eyes, straight nose, trimmed pointed black beard, and black hair just below the ears. A low gold crown with three narrow petal points and a central oval green gemstone, a narrow gold torque and two small gold hoop earrings. Deep lapis robe with tiny gold cypress motifs over ivory, a narrow malachite sash. On campaign he adds a lapis coat of mail beneath the same robe. No European crown, no halo.\n\nSudabeh, queen at Kay Kavus’s court, at small Persian manuscript scale: an adult woman with an angular oval face, high curved black eyebrows, dark almond eyes and centre-parted black hair. A deep wine-red silk veil over a narrow gold diadem with three small pearls, a dark indigo robe embroidered with small gold pomegranates at the cuffs, and a single strand of pearls at the throat. Her posture is upright and her gaze direct. Her costume stays fully draped; use the hands, the gaze and the spacing between figures to carry her emotion.\n\nCOMPOSITION: Use fully flat stacked depth and small manuscript figures, with key action and faces within the central 45 percent of width, just above the centre. The brightest element is a single concentrated point of white-gold at the exact centre, a believable lantern, flame or reflection present in the scene. The sides may show only supporting architecture, vegetation or landscape. Fully full-bleed landscape 3:2, 1536 by 1024. Strictly no text, pseudo-letters, calligraphy, borders, frame, margin or signature. No anachronisms and no depictions of the divine or religious figures. No photograph, 3D render, fantasy poster or gore.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion",
+    "attempts": 1,
+    "notes": "Reviewed before conversion"
+  },
+  {
+    "file": "22-zij.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: Kay Kavus consults three astrologers who unroll a geometric chart and set a gold astrolabe on a low stand. The chart and instrument bear purely abstract lines and circles, no glyphs whatsoever.\n\nKay Kavus, son of Kay Qobad and king of Iran, a vigorous man of middle years at small Persian manuscript scale. Warm ivory oval face, dark almond eyes, straight nose, trimmed pointed black beard, and black hair just below the ears. A low gold crown with three narrow petal points and a central oval green gemstone, a narrow gold torque and two small gold hoop earrings. Deep lapis robe with tiny gold cypress motifs over ivory, a narrow malachite sash. On campaign he adds a lapis coat of mail beneath the same robe. No European crown, no halo.\n\nElderly court astrologers at small Persian manuscript scale, gold-trimmed grey-green robes, round ivory turbans and short salt-and-pepper beards. They carry a plain geometric brass astrolabe or an abstract ruled chart with no script.\n\nCOMPOSITION: Use fully flat stacked depth and small manuscript figures, with key action and faces within the central 45 percent of width, just above the centre. The brightest element is a single concentrated point of white-gold at the exact centre, a believable lantern, flame or reflection present in the scene. The sides may show only supporting architecture, vegetation or landscape. Fully full-bleed landscape 3:2, 1536 by 1024. Strictly no text, pseudo-letters, calligraphy, borders, frame, margin or signature. No anachronisms and no depictions of the divine or religious figures. No photograph, 3D render, fantasy poster or gore.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion",
+    "attempts": 1,
+    "notes": "Reviewed before conversion"
+  },
+  {
+    "file": "23-akhter.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: After days of inquiry the eldest astrologer tells Kavus what the instruments disclosed, gesturing toward two separated abstract circles on a blank folio. The king signals secrecy with a lowered hand.\n\nKay Kavus, son of Kay Qobad and king of Iran, a vigorous man of middle years at small Persian manuscript scale. Warm ivory oval face, dark almond eyes, straight nose, trimmed pointed black beard, and black hair just below the ears. A low gold crown with three narrow petal points and a central oval green gemstone, a narrow gold torque and two small gold hoop earrings. Deep lapis robe with tiny gold cypress motifs over ivory, a narrow malachite sash. On campaign he adds a lapis coat of mail beneath the same robe. No European crown, no halo.\n\nElderly court astrologers at small Persian manuscript scale, gold-trimmed grey-green robes, round ivory turbans and short salt-and-pepper beards. They carry a plain geometric brass astrolabe or an abstract ruled chart with no script.\n\nCOMPOSITION: Use fully flat stacked depth and small manuscript figures, with key action and faces within the central 45 percent of width, just above the centre. The brightest element is a single concentrated point of white-gold at the exact centre, a believable lantern, flame or reflection present in the scene. The sides may show only supporting architecture, vegetation or landscape. Fully full-bleed landscape 3:2, 1536 by 1024. Strictly no text, pseudo-letters, calligraphy, borders, frame, margin or signature. No anachronisms and no depictions of the divine or religious figures. No photograph, 3D render, fantasy poster or gore.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion",
+    "attempts": 1,
+    "notes": "Reviewed before conversion"
+  },
+  {
+    "file": "24-dadkhahi.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: Sudabeh pleads with the king in front of a shaded court window. His raised palm asks for quiet as a servant withdraws into a secondary hall.\n\nSudabeh, queen at Kay Kavus’s court, at small Persian manuscript scale: an adult woman with an angular oval face, high curved black eyebrows, dark almond eyes and centre-parted black hair. A deep wine-red silk veil over a narrow gold diadem with three small pearls, a dark indigo robe embroidered with small gold pomegranates at the cuffs, and a single strand of pearls at the throat. Her posture is upright and her gaze direct. Her costume stays fully draped; use the hands, the gaze and the spacing between figures to carry her emotion.\n\nKay Kavus, son of Kay Qobad and king of Iran, a vigorous man of middle years at small Persian manuscript scale. Warm ivory oval face, dark almond eyes, straight nose, trimmed pointed black beard, and black hair just below the ears. A low gold crown with three narrow petal points and a central oval green gemstone, a narrow gold torque and two small gold hoop earrings. Deep lapis robe with tiny gold cypress motifs over ivory, a narrow malachite sash. On campaign he adds a lapis coat of mail beneath the same robe. No European crown, no halo.\n\nCOMPOSITION: Use fully flat stacked depth and small manuscript figures, with key action and faces within the central 45 percent of width, just above the centre. The brightest element is a single concentrated point of white-gold at the exact centre, a believable lantern, flame or reflection present in the scene. The sides may show only supporting architecture, vegetation or landscape. Fully full-bleed landscape 3:2, 1536 by 1024. Strictly no text, pseudo-letters, calligraphy, borders, frame, margin or signature. No anachronisms and no depictions of the divine or religious figures. No photograph, 3D render, fantasy poster or gore.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion",
+    "attempts": 1,
+    "notes": "Reviewed before conversion"
+  },
+  {
+    "file": "25-roozban-2.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: Palace watchmen find the queen's confidante in a narrow night lane and escort her toward the waiting courtyard. Small stepped mud brick houses and cypress branches, a lamp at the gate.\n\nSudabeh's unnamed confidante, a visibly adult woman with a narrow tan face, straight dark brows and dark hair under a plain plum headwrap, in a faded malachite dress with one brown sash. She is visibly pregnant only in the first private meeting. Small, flat Persian manuscript figure.\n\nCOMPOSITION: Use fully flat stacked depth and small manuscript figures, with key action and faces within the central 45 percent of width, just above the centre. The brightest element is a single concentrated point of white-gold at the exact centre, a believable lantern, flame or reflection present in the scene. The sides may show only supporting architecture, vegetation or landscape. Fully full-bleed landscape 3:2, 1536 by 1024. Strictly no text, pseudo-letters, calligraphy, borders, frame, margin or signature. No anachronisms and no depictions of the divine or religious figures. No photograph, 3D render, fantasy poster or gore.\n\nAt this later scene the woman's faded malachite dress hangs in a straight line and she has a clearly slender waist. She puts both hands in front of her thighs, away from her waist. A palace watchman with a hand-held torch walks immediately beside her at image centre.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion",
+    "attempts": 2,
+    "notes": "Showed the confidante after the pregnancy loss and put the watchman’s torch near the centre."
+  },
+  {
+    "file": "26-porsesh-2.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: The king hears the unnamed woman from a low seat, his palms open in questioning. The small woman looks away toward a plain column, both beyond a small hanging lantern.\n\nKay Kavus, son of Kay Qobad and king of Iran, a vigorous man of middle years at small Persian manuscript scale. Warm ivory oval face, dark almond eyes, straight nose, trimmed pointed black beard, and black hair just below the ears. A low gold crown with three narrow petal points and a central oval green gemstone, a narrow gold torque and two small gold hoop earrings. Deep lapis robe with tiny gold cypress motifs over ivory, a narrow malachite sash. On campaign he adds a lapis coat of mail beneath the same robe. No European crown, no halo.\n\nSudabeh's unnamed confidante, a visibly adult woman with a narrow tan face, straight dark brows and dark hair under a plain plum headwrap, in a faded malachite dress with one brown sash. She is visibly pregnant only in the first private meeting. Small, flat Persian manuscript figure.\n\nCOMPOSITION: Use fully flat stacked depth and small manuscript figures, with key action and faces within the central 45 percent of width, just above the centre. The brightest element is a single concentrated point of white-gold at the exact centre, a believable lantern, flame or reflection present in the scene. The sides may show only supporting architecture, vegetation or landscape. Fully full-bleed landscape 3:2, 1536 by 1024. Strictly no text, pseudo-letters, calligraphy, borders, frame, margin or signature. No anachronisms and no depictions of the divine or religious figures. No photograph, 3D render, fantasy poster or gore.\n\nAt this later hearing the woman is no longer pregnant. Her dress falls straight, her waist is slender, and both hands are lifted in a small guarded gesture away from her waist. Show two small full-body figures around the centre of a much larger dark tiled room and a low lamp at the midpoint. No hanging lantern.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion",
+    "attempts": 2,
+    "notes": "Corrected the woman’s silhouette after the pregnancy loss and moved the light between the figures."
+  },
+  {
+    "file": "27-bazpors-2.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: The woman stands before the king under questioning, hands clasped, as guard silhouettes wait in the colonnade. Her denial is rendered through gesture alone, no abuse or weapons.\n\nKay Kavus, son of Kay Qobad and king of Iran, a vigorous man of middle years at small Persian manuscript scale. Warm ivory oval face, dark almond eyes, straight nose, trimmed pointed black beard, and black hair just below the ears. A low gold crown with three narrow petal points and a central oval green gemstone, a narrow gold torque and two small gold hoop earrings. Deep lapis robe with tiny gold cypress motifs over ivory, a narrow malachite sash. On campaign he adds a lapis coat of mail beneath the same robe. No European crown, no halo.\n\nSudabeh's unnamed confidante, a visibly adult woman with a narrow tan face, straight dark brows and dark hair under a plain plum headwrap, in a faded malachite dress with one brown sash. She is visibly pregnant only in the first private meeting. Small, flat Persian manuscript figure.\n\nCOMPOSITION: Use fully flat stacked depth and small manuscript figures, with key action and faces within the central 45 percent of width, just above the centre. The brightest element is a single concentrated point of white-gold at the exact centre, a believable lantern, flame or reflection present in the scene. The sides may show only supporting architecture, vegetation or landscape. Fully full-bleed landscape 3:2, 1536 by 1024. Strictly no text, pseudo-letters, calligraphy, borders, frame, margin or signature. No anachronisms and no depictions of the divine or religious figures. No photograph, 3D render, fantasy poster or gore.\n\nThe queen's confidante is past the pregnancy loss by this later scene. Her belt is tight against a flat waist and her long dress hangs in a straight line. Paint her standing with her hands clasped up at chin level. Pull the camera farther back and show the two main figures very small on opposite sides of a single low flaming oil lamp at the centre.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion",
+    "attempts": 2,
+    "notes": "Corrected the confidante’s post-loss appearance and drew the figures back into the larger court."
+  },
+  {
+    "file": "28-goftegu.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: An astrologer gives his findings to the queen and king across a narrow floor carpet. Sudabeh counters him with one open palm, three small figures and dark carved pillars.\n\nKay Kavus, son of Kay Qobad and king of Iran, a vigorous man of middle years at small Persian manuscript scale. Warm ivory oval face, dark almond eyes, straight nose, trimmed pointed black beard, and black hair just below the ears. A low gold crown with three narrow petal points and a central oval green gemstone, a narrow gold torque and two small gold hoop earrings. Deep lapis robe with tiny gold cypress motifs over ivory, a narrow malachite sash. On campaign he adds a lapis coat of mail beneath the same robe. No European crown, no halo.\n\nSudabeh, queen at Kay Kavus’s court, at small Persian manuscript scale: an adult woman with an angular oval face, high curved black eyebrows, dark almond eyes and centre-parted black hair. A deep wine-red silk veil over a narrow gold diadem with three small pearls, a dark indigo robe embroidered with small gold pomegranates at the cuffs, and a single strand of pearls at the throat. Her posture is upright and her gaze direct. Her costume stays fully draped; use the hands, the gaze and the spacing between figures to carry her emotion.\n\nElderly court astrologers at small Persian manuscript scale, gold-trimmed grey-green robes, round ivory turbans and short salt-and-pepper beards. They carry a plain geometric brass astrolabe or an abstract ruled chart with no script.\n\nCOMPOSITION: Use fully flat stacked depth and small manuscript figures, with key action and faces within the central 45 percent of width, just above the centre. The brightest element is a single concentrated point of white-gold at the exact centre, a believable lantern, flame or reflection present in the scene. The sides may show only supporting architecture, vegetation or landscape. Fully full-bleed landscape 3:2, 1536 by 1024. Strictly no text, pseudo-letters, calligraphy, borders, frame, margin or signature. No anachronisms and no depictions of the divine or religious figures. No photograph, 3D render, fantasy poster or gore.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion",
+    "attempts": 1,
+    "notes": "Reviewed before conversion"
+  },
+  {
+    "file": "29-beem.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: Sudabeh insists that fear of the absent champion dictates the astrologers' testimony. In the royal court the king half-turns away, shoulders lowered, as the queen speaks beside a carved niche.\n\nSudabeh, queen at Kay Kavus’s court, at small Persian manuscript scale: an adult woman with an angular oval face, high curved black eyebrows, dark almond eyes and centre-parted black hair. A deep wine-red silk veil over a narrow gold diadem with three small pearls, a dark indigo robe embroidered with small gold pomegranates at the cuffs, and a single strand of pearls at the throat. Her posture is upright and her gaze direct. Her costume stays fully draped; use the hands, the gaze and the spacing between figures to carry her emotion.\n\nKay Kavus, son of Kay Qobad and king of Iran, a vigorous man of middle years at small Persian manuscript scale. Warm ivory oval face, dark almond eyes, straight nose, trimmed pointed black beard, and black hair just below the ears. A low gold crown with three narrow petal points and a central oval green gemstone, a narrow gold torque and two small gold hoop earrings. Deep lapis robe with tiny gold cypress motifs over ivory, a narrow malachite sash. On campaign he adds a lapis coat of mail beneath the same robe. No European crown, no halo.\n\nCOMPOSITION: Use fully flat stacked depth and small manuscript figures, with key action and faces within the central 45 percent of width, just above the centre. The brightest element is a single concentrated point of white-gold at the exact centre, a believable lantern, flame or reflection present in the scene. The sides may show only supporting architecture, vegetation or landscape. Fully full-bleed landscape 3:2, 1536 by 1024. Strictly no text, pseudo-letters, calligraphy, borders, frame, margin or signature. No anachronisms and no depictions of the divine or religious figures. No photograph, 3D render, fantasy poster or gore.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion",
+    "attempts": 1,
+    "notes": "Reviewed before conversion"
+  },
+  {
+    "file": "30-ashk.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: Kavus and Sudabeh sit with grief in a near-empty room, eyes lowered across a lamp. A curtain between the two tall dark pillars hangs still.\n\nKay Kavus, son of Kay Qobad and king of Iran, a vigorous man of middle years at small Persian manuscript scale. Warm ivory oval face, dark almond eyes, straight nose, trimmed pointed black beard, and black hair just below the ears. A low gold crown with three narrow petal points and a central oval green gemstone, a narrow gold torque and two small gold hoop earrings. Deep lapis robe with tiny gold cypress motifs over ivory, a narrow malachite sash. On campaign he adds a lapis coat of mail beneath the same robe. No European crown, no halo.\n\nSudabeh, queen at Kay Kavus’s court, at small Persian manuscript scale: an adult woman with an angular oval face, high curved black eyebrows, dark almond eyes and centre-parted black hair. A deep wine-red silk veil over a narrow gold diadem with three small pearls, a dark indigo robe embroidered with small gold pomegranates at the cuffs, and a single strand of pearls at the throat. Her posture is upright and her gaze direct. Her costume stays fully draped; use the hands, the gaze and the spacing between figures to carry her emotion.\n\nCOMPOSITION: Use fully flat stacked depth and small manuscript figures, with key action and faces within the central 45 percent of width, just above the centre. The brightest element is a single concentrated point of white-gold at the exact centre, a believable lantern, flame or reflection present in the scene. The sides may show only supporting architecture, vegetation or landscape. Fully full-bleed landscape 3:2, 1536 by 1024. Strictly no text, pseudo-letters, calligraphy, borders, frame, margin or signature. No anachronisms and no depictions of the divine or religious figures. No photograph, 3D render, fantasy poster or gore.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion",
+    "attempts": 1,
+    "notes": "Reviewed before conversion"
+  },
+  {
+    "file": "31-ray.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: The king consults elder counsellors in simple ivory turbans. The eldest leans slightly toward him while others sit in a circle. A stone and a ceramic pitcher quietly echo the verse's metaphor.\n\nKay Kavus, son of Kay Qobad and king of Iran, a vigorous man of middle years at small Persian manuscript scale. Warm ivory oval face, dark almond eyes, straight nose, trimmed pointed black beard, and black hair just below the ears. A low gold crown with three narrow petal points and a central oval green gemstone, a narrow gold torque and two small gold hoop earrings. Deep lapis robe with tiny gold cypress motifs over ivory, a narrow malachite sash. On campaign he adds a lapis coat of mail beneath the same robe. No European crown, no halo.\n\nElderly counsellors in plain cream turbans and long indigo robes, short white beards, easy seated postures, small Persian manuscript figures.\n\nCOMPOSITION: Use fully flat stacked depth and small manuscript figures, with key action and faces within the central 45 percent of width, just above the centre. The brightest element is a single concentrated point of white-gold at the exact centre, a believable lantern, flame or reflection present in the scene. The sides may show only supporting architecture, vegetation or landscape. Fully full-bleed landscape 3:2, 1536 by 1024. Strictly no text, pseudo-letters, calligraphy, borders, frame, margin or signature. No anachronisms and no depictions of the divine or religious figures. No photograph, 3D render, fantasy poster or gore.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion",
+    "attempts": 1,
+    "notes": "Reviewed before conversion"
+  },
+  {
+    "file": "32-sogand.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: The king summons prince and queen and proposes the trial of fire. A single symbolic brazier with a small white-gold ember sits between them in the throne room, the first hint of the ordeal.\n\nKay Kavus, son of Kay Qobad and king of Iran, a vigorous man of middle years at small Persian manuscript scale. Warm ivory oval face, dark almond eyes, straight nose, trimmed pointed black beard, and black hair just below the ears. A low gold crown with three narrow petal points and a central oval green gemstone, a narrow gold torque and two small gold hoop earrings. Deep lapis robe with tiny gold cypress motifs over ivory, a narrow malachite sash. On campaign he adds a lapis coat of mail beneath the same robe. No European crown, no halo.\n\nSudabeh, queen at Kay Kavus’s court, at small Persian manuscript scale: an adult woman with an angular oval face, high curved black eyebrows, dark almond eyes and centre-parted black hair. A deep wine-red silk veil over a narrow gold diadem with three small pearls, a dark indigo robe embroidered with small gold pomegranates at the cuffs, and a single strand of pearls at the throat. Her posture is upright and her gaze direct. Her costume stays fully draped; use the hands, the gaze and the spacing between figures to carry her emotion.\n\nSiyavash, son of Kay Kavus, at small Persian manuscript scale: a long oval face, dark almond eyes and gently curved brows, straight black hair ending at the jaw, and a quiet, level gaze. His youth is expressed by a clean-shaven face. He wears a pale turquoise coat edged with a narrow ivory band, a dark lapis sash and, at court as a young adult, a slender gold fillet with one pearl. As an infant he has only a black tuft and an ivory swaddle with a pale turquoise band. As a child he has rounder cheeks and a plain pale turquoise tunic with no fillet. In travel or arms he retains pale turquoise at the collar and dark lapis at the waist.\n\nCOMPOSITION: Use fully flat stacked depth and small manuscript figures, with key action and faces within the central 45 percent of width, just above the centre. The brightest element is a single concentrated point of white-gold at the exact centre, a believable lantern, flame or reflection present in the scene. The sides may show only supporting architecture, vegetation or landscape. Fully full-bleed landscape 3:2, 1536 by 1024. Strictly no text, pseudo-letters, calligraphy, borders, frame, margin or signature. No anachronisms and no depictions of the divine or religious figures. No photograph, 3D render, fantasy poster or gore.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion",
+    "attempts": 1,
+    "notes": "Reviewed before conversion"
+  },
+  {
+    "file": "33-pazir.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: Siyavash is upright beside the court brazier, one hand calmly on his heart as he accepts the ordeal. Kavus and the queen watch in silence. The fire is a small central lamp-like flame, no one is near danger.\n\nKay Kavus, son of Kay Qobad and king of Iran, a vigorous man of middle years at small Persian manuscript scale. Warm ivory oval face, dark almond eyes, straight nose, trimmed pointed black beard, and black hair just below the ears. A low gold crown with three narrow petal points and a central oval green gemstone, a narrow gold torque and two small gold hoop earrings. Deep lapis robe with tiny gold cypress motifs over ivory, a narrow malachite sash. On campaign he adds a lapis coat of mail beneath the same robe. No European crown, no halo.\n\nSudabeh, queen at Kay Kavus’s court, at small Persian manuscript scale: an adult woman with an angular oval face, high curved black eyebrows, dark almond eyes and centre-parted black hair. A deep wine-red silk veil over a narrow gold diadem with three small pearls, a dark indigo robe embroidered with small gold pomegranates at the cuffs, and a single strand of pearls at the throat. Her posture is upright and her gaze direct. Her costume stays fully draped; use the hands, the gaze and the spacing between figures to carry her emotion.\n\nSiyavash, son of Kay Kavus, at small Persian manuscript scale: a long oval face, dark almond eyes and gently curved brows, straight black hair ending at the jaw, and a quiet, level gaze. His youth is expressed by a clean-shaven face. He wears a pale turquoise coat edged with a narrow ivory band, a dark lapis sash and, at court as a young adult, a slender gold fillet with one pearl. As an infant he has only a black tuft and an ivory swaddle with a pale turquoise band. As a child he has rounder cheeks and a plain pale turquoise tunic with no fillet. In travel or arms he retains pale turquoise at the collar and dark lapis at the waist.\n\nCOMPOSITION: Use fully flat stacked depth and small manuscript figures, with key action and faces within the central 45 percent of width, just above the centre. The brightest element is a single concentrated point of white-gold at the exact centre, a believable lantern, flame or reflection present in the scene. The sides may show only supporting architecture, vegetation or landscape. Fully full-bleed landscape 3:2, 1536 by 1024. Strictly no text, pseudo-letters, calligraphy, borders, frame, margin or signature. No anachronisms and no depictions of the divine or religious figures. No photograph, 3D render, fantasy poster or gore.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion",
+    "attempts": 1,
+    "notes": "Reviewed before conversion"
+  },
+  {
+    "file": "34-delgahar-2.png",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure.\n\nSUBJECT: Kay Kavus sits near the foot of the throne, torn between wife and son. Beyond a low arch, a bright ember in a bronze vessel is the only lively thing in the otherwise still indigo court.\n\nKay Kavus, son of Kay Qobad and king of Iran, a vigorous man of middle years at small Persian manuscript scale. Warm ivory oval face, dark almond eyes, straight nose, trimmed pointed black beard, and black hair just below the ears. A low gold crown with three narrow petal points and a central oval green gemstone, a narrow gold torque and two small gold hoop earrings. Deep lapis robe with tiny gold cypress motifs over ivory, a narrow malachite sash. On campaign he adds a lapis coat of mail beneath the same robe. No European crown, no halo.\n\nCOMPOSITION: Use fully flat stacked depth and small manuscript figures, with key action and faces within the central 45 percent of width, just above the centre. The brightest element is a single concentrated point of white-gold at the exact centre, a believable lantern, flame or reflection present in the scene. The sides may show only supporting architecture, vegetation or landscape. Fully full-bleed landscape 3:2, 1536 by 1024. Strictly no text, pseudo-letters, calligraphy, borders, frame, margin or signature. No anachronisms and no depictions of the divine or religious figures. No photograph, 3D render, fantasy poster or gore.\n\nThe frame contains exactly one solitary person, King Kavus, sitting on the floor at the foot of the vacant high-backed throne in a vast dark temple-like palace gallery. Show his face in profile and the weight of his thoughts through his folded posture. No other figures, portraits or silhouettes. A tiny flame in a single bronze brazier just in front of him at x=50%, y=50% is the one central light. Midnight palette predominates.",
+    "tool": "Codex built-in image generation",
+    "source_format": "PNG",
+    "source_size": [
+      1536,
+      1024
+    ],
+    "processing": "Repository AVIF conversion",
+    "attempts": 2,
+    "notes": "Closed on the king alone and carried the brazier forward into the next section."
+  }
+]
