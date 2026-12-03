@@ -19,8 +19,9 @@ PDF layout facts this relies on (checked by hand on several pages):
 The PDF is a reference for rebuilding the text. Extraction follows its
 headings, then text/chapter-map.json gathers those sections into 61 chapters.
 Published section ids are the chapter number plus the section's place in that
-chapter. Chapter 07 keeps its ids because an empty heading was joined into
-07.14. The written text is text/chapters/NN.json.
+chapter. A few empty headings are then joined into the section that follows
+them (text/chapter-map.json `joinedHeadings`); the sections keep their ids and
+the retired heading ids redirect. The written text is text/chapters/NN.json.
 """
 
 import hashlib
@@ -44,34 +45,41 @@ def section_digest(sections):
     return hashlib.sha256(json.dumps(payload, ensure_ascii=False, separators=(",", ":")).encode()).hexdigest()
 
 
-def join_wrapped_headings(chapters, mapping):
-    """Join reviewed heading continuations without guessing or renumbering."""
-    sections = [s for ch in chapters for s in ch["sections"]]
-    if section_digest(sections) != mapping["pdfSectionContentSha256"]:
-        raise ValueError("PDF extraction changed; review it before updating the source checksum")
+def join_headings(chapters, mapping):
+    """Join reviewed empty headings into the next section, keeping published ids."""
     aliases = {}
     for join in mapping["joinedHeadings"]:
         group = next(ch["sections"] for ch in chapters if any(s["id"] == join["heading"] for s in ch["sections"]))
         at = next(i for i, s in enumerate(group) if s["id"] == join["heading"])
         heading = group[at]
         if at + 1 >= len(group):
-            raise ValueError("A wrapped heading must have an adjacent continuation")
+            raise ValueError("A joined heading must have an adjacent continuation")
         section = group[at + 1]
         if heading["couplets"] or section["id"] != join["section"] or not section["couplets"]:
             raise ValueError("Only an empty heading followed by its text section can be joined")
         if heading["pdfPage"] != join["pdfPage"] or section["pdfPage"] != join["pdfPage"]:
-            raise ValueError("Wrapped heading lines must be on the reviewed PDF page")
-        section["title"] = f"{heading['title']} {section['title']}"
+            raise ValueError("Joined headings must be on the reviewed PDF page")
+        section["title"] = f"{heading['title']}{join.get('separator', ' ')}{section['title']}"
         del group[at]
         aliases[heading["id"]] = section["id"]
     return aliases
 
 
+def correct_titles(chapters, mapping):
+    """Apply reviewed corrections to extracted section titles. Verses are never edited."""
+    titles = {s["id"]: s for ch in chapters for s in ch["sections"]}
+    for fix in mapping.get("titleCorrections", []):
+        section = titles[fix["section"]]
+        if section["title"].count(fix["from"]) != 1:
+            raise ValueError(f"Title correction for {fix['section']} no longer matches")
+        section["title"] = section["title"].replace(fix["from"], fix["to"])
+
+
 def regroup_chapters(chapters, mapping):
     """Apply a complete, contiguous partition of the existing section order."""
     sections = [s for ch in chapters for s in ch["sections"]]
-    if section_digest(sections) != mapping["sectionContentSha256"]:
-        raise ValueError("Extracted section content changed; review it before updating the chapter map checksum")
+    if section_digest(sections) != mapping["pdfSectionContentSha256"]:
+        raise ValueError("PDF extraction changed; review it before updating the source checksum")
     positions = {s["id"]: i for i, s in enumerate(sections)}
     if len(positions) != len(sections):
         raise ValueError("Duplicate source section IDs")
@@ -100,10 +108,8 @@ def regroup_chapters(chapters, mapping):
 
 
 def publish_section_ids(chapters):
-    """Number each section as chapter.place. Chapter 07 already uses its chapter number."""
+    """Number each section as chapter.place."""
     for chapter in chapters:
-        if chapter["id"] == "07":
-            continue
         for index, section in enumerate(chapter["sections"], 1):
             section["id"] = f"{chapter['id']}.{index:02d}"
 
@@ -216,9 +222,10 @@ def main():
     map_path = Path(__file__).resolve().parent.parent / "text/chapter-map.json"
     with map_path.open(encoding="utf-8") as f:
         mapping = json.load(f)
-    aliases = join_wrapped_headings(chapters, mapping)
     chapters = regroup_chapters(chapters, mapping)
     publish_section_ids(chapters)
+    aliases = join_headings(chapters, mapping)
+    correct_titles(chapters, mapping)
     known = {section["id"] for chapter in chapters for section in chapter["sections"]}
     missing = [target for target in aliases.values() if target not in known]
     if missing:

@@ -6,11 +6,13 @@ generative score. It is a static Vite + TypeScript site; paintings are
 served by Cloudflare Workers Static Assets in production; R2 is an optional
 future migration (`DEPLOY.md`).
 
-The book is 61 chapters (داستان), 645 sections (بخش). Each chapter is one
+The book is 61 chapters (داستان), 638 sections (بخش). Each chapter is one
 file, `text/chapters/NN.json`, and that file is the text. A section id is
 `chapter.place`: `10.01` is the first section of chapter 10. The number
-before the dot is always the chapter. Chapter 07 has no `07.13`; that empty
-heading belongs to `07.14`, which redirects the old address. Copy the
+before the dot is always the chapter. A few numbers are skipped where an
+empty heading was joined into the next section, which keeps its id: `07.13`
+into `07.14`, and the Seven Trials headings `13.06`–`13.18` (even numbers)
+into `13.07`–`13.19`. The old addresses redirect. Copy the
 couplets from the chapter file. Name the section file, paintings, prompt,
 manifest and report with that same id.
 The unit of work is

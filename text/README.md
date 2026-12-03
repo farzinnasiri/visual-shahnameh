@@ -16,7 +16,7 @@ Joneydi edition; our earlier attribution to "Joneydi's 1354 edition" was wrong.
 | [chapter-map.json](chapter-map.json) | Used only when rebuilding the chapter files from the PDF. Its `legacyFirstSection` values are the PDF's own heading numbers, not the published section ids. |
 | `anomalies.txt` | The 10 rows where a hemistich had no partner in the PDF. Check these by eye against the PDF before using those passages. |
 
-The book is 61 chapters, 645 sections, 49,615 verse rows.
+The book is 61 chapters, 638 sections, 49,615 verse rows.
 Ten rows lack one hemistich, so this is not a fully proofread couplet count.
 The chapter files follow the 61-chapter list used by Ganjoor. The finer
 subsection divisions and the PDF's verse pairings have not been replaced
@@ -30,6 +30,24 @@ couplets under `07.14`. They are now joined into one full title on `07.14`.
 The retired `07.13` URL redirects to `07.14`, preserving existing reading
 positions and artwork. No verses changed; the contents no longer includes
 an empty stop between `07.12` and `07.14`.
+
+Chapter 13's Seven Trials (هفت خوان) put each stage's number on its own
+heading (خوان نخست … خوان هفتم) directly above the episode's heading, on the
+same PDF page. Those seven empty headings, `13.06`, `13.08` … `13.18`, are
+joined into the following section's title with a colon, for example
+`13.07` «خوان نخست: کشتن رخش، شیر را». The sections keep their ids, the
+retired ids redirect, and no verses changed. `text/chapter-map.json`
+`joinedHeadings` lists every join.
+
+`titleCorrections` in the same file fixes reviewed typos in extracted section
+titles, such as the missing space in «رزم رستم» (`13.11`). Verses are never
+corrected there.
+
+Ten more empty headings remain in later chapters (`20.07`, `24.03`, `26.07`,
+`31.01`, `32.01`, `33.01`, `34.05`, `54.36`, `61.02`, `61.12`). Check each against
+the PDF and add a `joinedHeadings` entry before its chapter is built; then run
+`pnpm text:build`. Joining one after its neighbours are built keeps their ids.
+
 
 ## How it was made
 

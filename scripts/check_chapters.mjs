@@ -16,6 +16,8 @@ assert.equal(sections.find(s => s.id === "07.14")?.title,
   "آگاه شدن سلم و تور از پادشاهی منوچهر فرستادن پیام به نزد فریدون",
   "The two-line heading on PDF page 106 must be one section title");
 assert(!ids.includes("07.13"), "The first heading line must not create an empty section");
+assert.equal(sections.find(s => s.id === "13.07")?.title, "خوان نخست: کشتن رخش، شیر را",
+  "Each Seven Trials stage heading is joined into the episode after it");
 assert.equal(new Set(ids).size, ids.length, "Section IDs must be unique");
 assert.equal(book.chapters.length, 61, "Expected the 61-chapter organization");
 assert.equal(mapping.chapters.length, 61);
@@ -28,8 +30,11 @@ for (const [i, chapter] of book.chapters.entries()) {
   for (const key of ["title", "era", "pdfPage", "reference"]) assert.equal(chapter[key], expected[key]);
   chapter.sections.forEach((section, index) => {
     assert(section.id.startsWith(`${chapter.id}.`), `${section.id} is not in chapter ${chapter.id}`);
-    if (chapter.id !== "07") assert.equal(section.id, `${chapter.id}.${String(index + 1).padStart(2, "0")}`);
   });
+  const retired = Object.keys(sectionAliases).filter(id => id.startsWith(`${chapter.id}.`));
+  const places = [...chapter.sections.map(s => s.id), ...retired].map(id => Number(id.slice(3))).sort((x, y) => x - y);
+  assert.deepEqual(places, places.map((_, j) => j + 1), `Chapter ${chapter.id} ids must be its places, with joined headings skipped`);
+  assert.deepEqual(chapter.sections.map(s => s.id), [...chapter.sections.map(s => s.id)].sort(), `Chapter ${chapter.id} ids must be in order`);
   assert(toc.eras.some(era => era.id === chapter.era), `Unknown era ${chapter.era}`);
 }
 assert.deepEqual(book.chapters.find(c => c.id === "07").sections.map(s => s.id), chapter07, "Chapter 07 keeps its published ids, with no 07.13");

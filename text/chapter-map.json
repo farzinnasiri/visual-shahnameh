@@ -552,14 +552,62 @@
       "legacyLastSection": "50.14"
     }
   ],
-  "sectionContentSha256": "0b7a52779b3d127f55c3c581d8700a30710c6e5e354c5262e3ca40c7622cdbe9",
   "pdfSectionContentSha256": "9376a9c01c1e2baae3800c4c37886c4ae26e5465e16c664a9fe66469575a3de8",
-  "coupletTextSha256": "5288ebccaaec373cb0bd36b229ba34c757505513e6e5d0b45adb9b5b57c36fac",
+  "coupletTextSha256": "e21c472498247dcf8a576ea4fa3351d4eab0430b32b4c95711c6be8dc0413e05",
   "joinedHeadings": [
     {
       "heading": "07.13",
       "section": "07.14",
       "pdfPage": 106
+    },
+    {
+      "heading": "13.06",
+      "section": "13.07",
+      "pdfPage": 253,
+      "separator": ": "
+    },
+    {
+      "heading": "13.08",
+      "section": "13.09",
+      "pdfPage": 253,
+      "separator": ": "
+    },
+    {
+      "heading": "13.10",
+      "section": "13.11",
+      "pdfPage": 255,
+      "separator": ": "
+    },
+    {
+      "heading": "13.12",
+      "section": "13.13",
+      "pdfPage": 257,
+      "separator": ": "
+    },
+    {
+      "heading": "13.14",
+      "section": "13.15",
+      "pdfPage": 258,
+      "separator": ": "
+    },
+    {
+      "heading": "13.16",
+      "section": "13.17",
+      "pdfPage": 261,
+      "separator": ": "
+    },
+    {
+      "heading": "13.18",
+      "section": "13.19",
+      "pdfPage": 264,
+      "separator": ": "
+    }
+  ],
+  "titleCorrections": [
+    {
+      "section": "13.11",
+      "from": "رزمرستم",
+      "to": "رزم رستم"
     }
   ]
 }

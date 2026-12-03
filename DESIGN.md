@@ -85,9 +85,10 @@ view transitions.
 
 The book is 61 chapter files in `text/chapters`. A section id is
 `chapter.place`, so `10.01` is the first section of chapter 10 and its route
-is `#/10.01`. Chapter 07 has no `07.13`: a wrapped heading was joined into
-`07.14`, and `sectionAliases` redirects `#/07.13` there. Aliases never appear
-as extra entries in the contents.
+is `#/10.01`. A few empty headings were joined into the section after them,
+which keeps its id: `07.13` into `07.14`, and the Seven Trials headings
+`13.06`–`13.18` into `13.07`–`13.19`. `sectionAliases` redirects the old
+routes. Aliases never appear as extra entries in the contents.
 
 ```
 threshold   →  dive  →  scene 1  →  dive  →  scene 2  → … →  last scene  →  ending
