@@ -85,6 +85,12 @@ section end to end: `src/content/sections/02-01.ts` with
     requirement that every face remain visible during every verse.
 11. **Write `reports/<slug>.md`** (template below). This file is how your
     work is evaluated; the check fails without it.
+12. **Clean up.** Once the section passes, delete the raw images your image
+    tool saved for it (Codex: the files under `~/.codex*/generated_images/`
+    that you copied into `art/incoming/<slug>/`), anything left in
+    `art/incoming/<slug>/`, and your own scratch files in `work/`. Keep a
+    resume note only while a section is unfinished. Never delete another
+    agent's files, `public/art/`, or paintings of an unfinished section.
 
 Don't run `pnpm build` or `pnpm dev`, don't edit files that aren't yours
 (see `AGENTS.md`), don't commit.

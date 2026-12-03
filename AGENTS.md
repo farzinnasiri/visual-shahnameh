@@ -120,6 +120,14 @@ Follow `docs/BUILDER_BRIEF.md`; it is the complete checklist. In short:
 - **Keep the repository concise.** Section reports belong in `reports/<id>.md`.
   Put batch logs, investigations, comparisons and other temporary notes in the
   ignored `work/` directory. Do not add a public report for routine changes.
+- **Clean up after yourself.** Generated images are large and disks fill up.
+  Once a section passes its check, delete what only you made for it: the raw
+  copies your image tool saved (Codex keeps one per image under
+  `~/.codex*/generated_images/`; delete only the files you copied into
+  `art/incoming/<id>/`), any PNGs left in `art/incoming/<id>/`, and your scratch
+  files in `work/` (keep a resume note only while the section is unfinished).
+  Never delete another agent's files, anything in `public/art/`, or an
+  unfinished section's paintings.
 - **No shared registry.** Sections are discovered from
   `src/content/sections/`, and the "next section" link is worked out from
   the table of contents. There is nothing to register or link.
