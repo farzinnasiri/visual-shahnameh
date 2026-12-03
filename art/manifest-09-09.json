@@ -1,0 +1,107 @@
+[
+  {
+    "file": "00-hirmand.png",
+    "couplets": "threshold",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure. Lapis-black corners, jewel-pigment spongy rocks, gold chi cloud bands and sparse gold rosette stars. All figures small at manuscript scale.\nSUBJECT: An unoccupied ford over the Helmand at night. A single tiny guard lantern hangs on a forked wooden pole where the stony path dips toward the silver-blue thread of the river. Across the ford, densely stacked reed banks and small unlit Turanian tents foreshadow the arrival of the host. A high horizon hosts a tiny walled silhouette of Sistan, with no light inside. Fine etched river waves, flowering tamarisk on both banks, and layers of teal and honey-brown sculpted rocks. The river is flat patterned pigment.\nCOMPOSITION: The brightest element, the white-gold core of the single guard lantern, is at the exact centre of the frame. The winding ford and lantern stay inside the central 45% width. Full-bleed landscape 3:2, 1536 by 1024. No text, letters, calligraphy, border, frame, margin, signature or watermark. No divine or religious figures, no modern objects, no gore. No photorealism, 3D or fantasy concept art.",
+    "attempts": 1,
+    "selected": true,
+    "measuredBrightCore": [
+      766,
+      475
+    ],
+    "size": [
+      1536,
+      1024
+    ]
+  },
+  {
+    "file": "01-lashkar.png",
+    "couplets": "1–4",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure. Lapis-black corners, jewel-pigment spongy rocks, gold chi cloud bands and sparse gold rosette stars. All figures small at manuscript scale.\nSUBJECT: The two very small mounted Turanian commanders move into the Helmand valley at the head of their host, switching back down steep terraces in parallel files. Shamasas leads, identifiable by his mulberry coat, with the lean ochre-clad Khazarvan just behind. Bundled standards repeat down the zigzag riverbank, reeds yield to layered rock, and one forward sentry raises a small lantern.\nShamasas, a mature Turanian commander at small Persian manuscript scale, with a square olive face, thick sweeping moustache and short black beard. A dark mulberry-red riding coat with an ochre sash, dark lamellar armour and a rounded iron helmet with a small bronze crescent ornament, no plume. Plain russet horse and a dark red pennon with a small undecorated bronze finial. Human, flat and finely drawn.\nKhazarvan, a lean adult Turanian commander at small Persian manuscript scale, with a narrow olive face, a tapering dark beard and clear arched brows. A muted ochre riding coat over black lamellar armour, a narrow indigo sash and a low conical bronze helmet with a black neck cloth. Dark bay horse and an unlettered muted ochre pennon. Human, flat and finely drawn.\nCOMPOSITION: The brightest element, the forward sentry's modest brass lantern flame, is at the exact centre of the frame. All key figures and action stay inside the central 45% width. Full-bleed landscape 3:2, 1536 by 1024. No text, letters, calligraphy, border, frame, margin, signature or watermark. No divine or religious figures, no modern objects, no gore. No photorealism, 3D or fantasy concept art.",
+    "attempts": 1,
+    "selected": true,
+    "measuredBrightCore": [
+      817,
+      498
+    ],
+    "size": [
+      1536,
+      1024
+    ]
+  },
+  {
+    "file": "02-dakhmeh.png",
+    "couplets": "5–8",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure. Lapis-black corners, jewel-pigment spongy rocks, gold chi cloud bands and sparse gold rosette stars. All figures small at manuscript scale.\nSUBJECT: Two adjacent levels of the same stacked country: small, young, white-haired Zal, in his turquoise coat, grieves at the mouth of Sam's rock-cut tomb near Gurab on a rear terrace; on a lower terrace just right of centre, green-robed Mehrab stands awake at his Sistan gate, sending his slight courier toward the distant camp. Use rock, partition wall, and narrow cypress to separate the two locations without any panel or frame.\nZal, son of Sam, a human of unusually fair skin, dark almond eyes with white eyelashes, vermilion lips and a straight nose. His hair is pure ivory-white from birth, never blond, silver-grey or dark. At infant age he is a small unarmed baby with a soft tuft of white hair; at youth age he is tall and broad-shouldered with a narrow waist, no beard and long white hair falling below his arms. In the nest his clothing is only a simple ivory wrap; after Sam clothes him he wears an ivory tunic beneath a turquoise champion's coat with a narrow gold belt. No halo, wings, claws or animal features. A crown or weapon appears only when the source scene grants it. All figures remain small and flat at Persian manuscript scale.\nMehrab, the adult king of Kabul, tall and broad-shouldered at small manuscript scale, with an upright cypress-like bearing, an oval olive face, dark almond eyes, a straight nose and a neat short black beard. Black hair to his shoulders beneath a narrow gold diadem with one small malachite disc. A deep malachite-green long robe with an ivory collar, a narrow saffron sash, a plain gold belt and soft dark shoes. A short ceremonial straight sword in a closed dark scabbard, never drawn at a feast or audience. No snakes, no horns, no wings and no farr. He is dignified and recognisably human; all metal stays dimmer than the painting's central light.\nMehrab's envoy, a slight middle-aged Sistani court messenger at small Persian manuscript scale, with a narrow brown face and short greying moustache. Ivory riding cap with a lapis wrap, muted teal riding robe and an undyed leather belt. He wears no armour and carries a small folded ivory message with all surfaces blank.\nCOMPOSITION: The brightest element, the tiny flame of a gate lantern between the two connected terraces, is at the exact centre of the frame. All key figures and action stay inside the central 45% width. Full-bleed landscape 3:2, 1536 by 1024. No text, letters, calligraphy, border, frame, margin, signature or watermark. No divine or religious figures, no modern objects, no gore. No photorealism, 3D or fantasy concept art.",
+    "attempts": 1,
+    "selected": true,
+    "measuredBrightCore": [
+      808,
+      486
+    ],
+    "size": [
+      1536,
+      1024
+    ]
+  },
+  {
+    "file": "03-payam.png",
+    "couplets": "9–13",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure. Lapis-black corners, jewel-pigment spongy rocks, gold chi cloud bands and sparse gold rosette stars. All figures small at manuscript scale.\nSUBJECT: Inside a low, open-sided Turanian pavilion, the slight Sistani courier bows before the mulberry-clad commander, helmet still on. Hands carry a folded blank message between them while the envoy delivers the deceptive greeting. Delicate tent ropes and narrow bands of eslimi, parked horses, reed beds and river beyond.\nShamasas, a mature Turanian commander at small Persian manuscript scale, with a square olive face, thick sweeping moustache and short black beard. A dark mulberry-red riding coat with an ochre sash, dark lamellar armour and a rounded iron helmet with a small bronze crescent ornament, no plume. Plain russet horse and a dark red pennon with a small undecorated bronze finial. Human, flat and finely drawn.\nMehrab's envoy, a slight middle-aged Sistani court messenger at small Persian manuscript scale, with a narrow brown face and short greying moustache. Ivory riding cap with a lapis wrap, muted teal riding robe and an undyed leather belt. He wears no armour and carries a small folded ivory message with all surfaces blank.\nCOMPOSITION: The brightest element, a small pierced brass oil lamp at the base of the open tent, is at the exact centre of the frame. All key figures and action stay inside the central 45% width. Full-bleed landscape 3:2, 1536 by 1024. No text, letters, calligraphy, border, frame, margin, signature or watermark. No divine or religious figures, no modern objects, no gore. No photorealism, 3D or fantasy concept art.",
+    "attempts": 1,
+    "selected": true,
+    "measuredBrightCore": [
+      730,
+      711
+    ],
+    "size": [
+      1536,
+      1024
+    ]
+  },
+  {
+    "file": "04-zaman.png",
+    "couplets": "14–18",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure. Lapis-black corners, jewel-pigment spongy rocks, gold chi cloud bands and sparse gold rosette stars. All figures small at manuscript scale.\nSUBJECT: The commander and the envoy confer just outside the tent along a thin crescent-shaped band of reeds. The envoy, his horse held by a groom, asks for time to send a second rider to Afrasiyab and quietly indicates two closed tribute chests resting on the ground. Shamasas waits with one hand lowered. Shallow stacked night space, reed plumes and fine winding river lines.\nShamasas, a mature Turanian commander at small Persian manuscript scale, with a square olive face, thick sweeping moustache and short black beard. A dark mulberry-red riding coat with an ochre sash, dark lamellar armour and a rounded iron helmet with a small bronze crescent ornament, no plume. Plain russet horse and a dark red pennon with a small undecorated bronze finial. Human, flat and finely drawn.\nMehrab's envoy, a slight middle-aged Sistani court messenger at small Persian manuscript scale, with a narrow brown face and short greying moustache. Ivory riding cap with a lapis wrap, muted teal riding robe and an undyed leather belt. He wears no armour and carries a small folded ivory message with all surfaces blank.\nCOMPOSITION: The brightest element, one wicker-framed candle between the closed tribute chests, is at the exact centre of the frame. All key figures and action stay inside the central 45% width. Full-bleed landscape 3:2, 1536 by 1024. No text, letters, calligraphy, border, frame, margin, signature or watermark. No divine or religious figures, no modern objects, no gore. No photorealism, 3D or fantasy concept art.",
+    "attempts": 1,
+    "selected": true,
+    "measuredBrightCore": [
+      752,
+      628
+    ],
+    "size": [
+      1536,
+      1024
+    ]
+  },
+  {
+    "file": "05-dinar.png",
+    "couplets": "19–22",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure. Lapis-black corners, jewel-pigment spongy rocks, gold chi cloud bands and sparse gold rosette stars. All figures small at manuscript scale.\nSUBJECT: The foreground bends around a treasury doorway in a plaster wall. Inside this courtyard Mehrab directs stewards handling covered tribute trays, while far beyond the open arch the two tiny Turanian chiefs confer by their tents. One tray of coins near the centre, all other metal matte, no ostentation. The quiet movement of the stewards should suggest buying time.\nMehrab, the adult king of Kabul, tall and broad-shouldered at small manuscript scale, with an upright cypress-like bearing, an oval olive face, dark almond eyes, a straight nose and a neat short black beard. Black hair to his shoulders beneath a narrow gold diadem with one small malachite disc. A deep malachite-green long robe with an ivory collar, a narrow saffron sash, a plain gold belt and soft dark shoes. A short ceremonial straight sword in a closed dark scabbard, never drawn at a feast or audience. No snakes, no horns, no wings and no farr. He is dignified and recognisably human; all metal stays dimmer than the painting's central light.\nShamasas, a mature Turanian commander at small Persian manuscript scale, with a square olive face, thick sweeping moustache and short black beard. A dark mulberry-red riding coat with an ochre sash, dark lamellar armour and a rounded iron helmet with a small bronze crescent ornament, no plume. Plain russet horse and a dark red pennon with a small undecorated bronze finial. Human, flat and finely drawn.\nKhazarvan, a lean adult Turanian commander at small Persian manuscript scale, with a narrow olive face, a tapering dark beard and clear arched brows. A muted ochre riding coat over black lamellar armour, a narrow indigo sash and a low conical bronze helmet with a black neck cloth. Dark bay horse and an unlettered muted ochre pennon. Human, flat and finely drawn.\nCOMPOSITION: The brightest element, a tiny candle reflected in one gold coin on the nearest tribute tray, is at the exact centre of the frame. All key figures and action stay inside the central 45% width. Full-bleed landscape 3:2, 1536 by 1024. No text, letters, calligraphy, border, frame, margin, signature or watermark. No divine or religious figures, no modern objects, no gore. No photorealism, 3D or fantasy concept art.",
+    "attempts": 1,
+    "selected": true,
+    "measuredBrightCore": [
+      772,
+      723
+    ],
+    "size": [
+      1536,
+      1024
+    ]
+  },
+  {
+    "file": "06-novand.png",
+    "couplets": "23–27",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure. Lapis-black corners, jewel-pigment spongy rocks, gold chi cloud bands and sparse gold rosette stars. All figures small at manuscript scale.\nSUBJECT: A fresh Sistani rider in a dusty lapis cloak spurs his horse away from a rear gate of Sistan toward Zal, a blank folded note held tight against the chest. Let the road fold upward, its curve echoing the river, and let dozens of distant dark lances across that river read as a threat without any struggle. Flat cypress and paired stony shelves close the sides.\nCOMPOSITION: The brightest element, a small lantern suspended just above the horseman's road at a narrow passage, is at the exact centre of the frame. All key figures and action stay inside the central 45% width. Full-bleed landscape 3:2, 1536 by 1024. No text, letters, calligraphy, border, frame, margin, signature or watermark. No divine or religious figures, no modern objects, no gore. No photorealism, 3D or fantasy concept art.",
+    "attempts": 1,
+    "selected": true,
+    "measuredBrightCore": [
+      751,
+      486
+    ],
+    "size": [
+      1536,
+      1024
+    ]
+  }
+]

@@ -1,0 +1,257 @@
+[
+  {
+    "file": "00-velayat.png",
+    "couplets": "threshold",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure. Lapis-black corners, jewel-pigment spongy rocks, gold chi cloud bands and sparse gold rosette stars. All figures small at manuscript scale.\nSUBJECT: Night view of the indigo-walled city of Ray just beyond the foreground terrace. One narrow turquoise arch in the middle bears a warm hanging lamp. Beyond it a distant passage bends away toward dark hills and Sistan. An empty saddle and a folded cloth on the near parapet carry the loss over from the previous section. Only one lamp. Vegetation and miniature tilework fill the sides.\nCOMPOSITION: The brightest element, the white-gold core of the hanging arch lamp, is at the exact centre of the frame. All key figures and action stay inside the central 45% width. Full-bleed landscape 3:2, 1536 by 1024. No text, letters, calligraphy, border, frame, margin, signature or watermark. No divine or religious figures, no modern objects, no gore. No photorealism, 3D or fantasy concept art.",
+    "attempts": 1,
+    "selected": true,
+    "measuredBrightCore": [
+      745,
+      478
+    ],
+    "size": [
+      1536,
+      1024
+    ]
+  },
+  {
+    "file": "01-sog.png",
+    "couplets": "1–5",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure. Lapis-black corners, jewel-pigment spongy rocks, gold chi cloud bands and sparse gold rosette stars. All figures small at manuscript scale.\nSUBJECT: An Iranian mourning procession comes into Zabol. A small group of dust-covered travellers with torn outer coats and heads bowed arrives under a stone gate. Tus and Gostaham, the young king's sons, walk near its head and a clean-shaven Zal in turquoise receives them. A folded indigo saddlecloth on a walking horse suggests Nowzar's death. Show no body, wound or violence. All faces lie between x=38% and 62%.\nTus, son of Nowzar, a broad, mature Iranian commander at small Persian manuscript scale, with a square olive face, thick black moustache, short squared beard, and a narrow scar in his left eyebrow. Saffron riding coat with an ivory collar and lapis cuffs, a plain bronze helmet with a small black plume outdoors. A round dark bronze shield with an ivory rim in battle. No crown, halo or jewels.\nGostaham, younger-looking son of Nowzar at small Persian manuscript scale, with a slender build, warm oval face, dark almond eyes, thin black moustache and little pointed beard. A muted malachite riding coat with plain ivory collar, a wine-coloured sash and a dull rounded steel helmet without a plume outdoors. No crown or halo.\nZal, son of Sam, a human of unusually fair skin, dark almond eyes with white eyelashes, vermilion lips and a straight nose. His hair is pure ivory-white from birth, never blond, silver-grey or dark. At infant age he is a small unarmed baby with a soft tuft of white hair; at youth age he is tall and broad-shouldered with a narrow waist, no beard and long white hair falling below his arms. In the nest his clothing is only a simple ivory wrap; after Sam clothes him he wears an ivory tunic beneath a turquoise champion's coat with a narrow gold belt. No halo, wings, claws or animal features. A crown or weapon appears only when the source scene grants it. All figures remain small and flat at Persian manuscript scale.\nCOMPOSITION: The brightest element, a modest stone-gate lantern near the meeting, is at the exact centre of the frame. All key figures and action stay inside the central 45% width. Full-bleed landscape 3:2, 1536 by 1024. No text, letters, calligraphy, border, frame, margin, signature or watermark. No divine or religious figures, no modern objects, no gore. No photorealism, 3D or fantasy concept art.",
+    "attempts": 1,
+    "selected": true,
+    "measuredBrightCore": [
+      771,
+      440
+    ],
+    "size": [
+      1536,
+      1024
+    ]
+  },
+  {
+    "file": "02-marsieh.png",
+    "couplets": "6–9",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure. Lapis-black corners, jewel-pigment spongy rocks, gold chi cloud bands and sparse gold rosette stars. All figures small at manuscript scale.\nSUBJECT: A commemorative close landscape with no people. On the central rock ledge an unoccupied riding cloak and narrow gold band lie near a tiny oil lamp. The branch and the grasses bow to the earth. Beyond them is the deep indigo route to Ray, with a folded row of dark cypresses.\nCOMPOSITION: The brightest element, the small white-gold oil flame directly above the memorial ledge, is at the exact centre of the frame. All key figures and action stay inside the central 45% width. Full-bleed landscape 3:2, 1536 by 1024. No text, letters, calligraphy, border, frame, margin, signature or watermark. No divine or religious figures, no modern objects, no gore. No photorealism, 3D or fantasy concept art.",
+    "attempts": 1,
+    "selected": true,
+    "measuredBrightCore": [
+      723,
+      535
+    ],
+    "size": [
+      1536,
+      1024
+    ]
+  },
+  {
+    "file": "03-dadkhahi.png",
+    "couplets": "10–13",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure. Lapis-black corners, jewel-pigment spongy rocks, gold chi cloud bands and sparse gold rosette stars. All figures small at manuscript scale.\nSUBJECT: In the long central bay of Zal's dark hall the two Iranian princes ask for redress. Saffron-clad Tus takes a step forward; Gostaham in malachite kneels beside a folded riding cloth. Zal listens with his ivory hair over the shoulder and his palms relaxed. Keep each small figure around a central low fire. The roof and a row of listeners remain visible above, no violence.\nTus, son of Nowzar, a broad, mature Iranian commander at small Persian manuscript scale, with a square olive face, thick black moustache, short squared beard, and a narrow scar in his left eyebrow. Saffron riding coat with an ivory collar and lapis cuffs, a plain bronze helmet with a small black plume outdoors. A round dark bronze shield with an ivory rim in battle. No crown, halo or jewels.\nGostaham, younger-looking son of Nowzar at small Persian manuscript scale, with a slender build, warm oval face, dark almond eyes, thin black moustache and little pointed beard. A muted malachite riding coat with plain ivory collar, a wine-coloured sash and a dull rounded steel helmet without a plume outdoors. No crown or halo.\nZal, son of Sam, a human of unusually fair skin, dark almond eyes with white eyelashes, vermilion lips and a straight nose. His hair is pure ivory-white from birth, never blond, silver-grey or dark. At infant age he is a small unarmed baby with a soft tuft of white hair; at youth age he is tall and broad-shouldered with a narrow waist, no beard and long white hair falling below his arms. In the nest his clothing is only a simple ivory wrap; after Sam clothes him he wears an ivory tunic beneath a turquoise champion's coat with a narrow gold belt. No halo, wings, claws or animal features. A crown or weapon appears only when the source scene grants it. All figures remain small and flat at Persian manuscript scale.\nCOMPOSITION: The brightest element, the low clay lamp flame between the young princes and Zal, is at the exact centre of the frame. All key figures and action stay inside the central 45% width. Full-bleed landscape 3:2, 1536 by 1024. No text, letters, calligraphy, border, frame, margin, signature or watermark. No divine or religious figures, no modern objects, no gore. No photorealism, 3D or fantasy concept art.",
+    "attempts": 1,
+    "selected": true,
+    "measuredBrightCore": [
+      776,
+      701
+    ],
+    "size": [
+      1536,
+      1024
+    ]
+  },
+  {
+    "file": "04-anjoman.png",
+    "couplets": "14–17",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure. Lapis-black corners, jewel-pigment spongy rocks, gold chi cloud bands and sparse gold rosette stars. All figures small at manuscript scale.\nSUBJECT: A group seen from above in flat Persian miniature space, mourners' loose cloaks of dim turquoise and bronze around the low dying embers, their small faces down, hats resting at their feet. A crescent of tiles seals off a dark courtyard and a cypress shades the steps. Do not depict blood or wounded faces. One luminous ember only.\nCOMPOSITION: The brightest element, one pale gold point of hot coal in the centre of the quiet brazier, is at the exact centre of the frame. All key figures and action stay inside the central 45% width. Full-bleed landscape 3:2, 1536 by 1024. No text, letters, calligraphy, border, frame, margin, signature or watermark. No divine or religious figures, no modern objects, no gore. No photorealism, 3D or fantasy concept art.",
+    "attempts": 1,
+    "selected": true,
+    "measuredBrightCore": [
+      751,
+      611
+    ],
+    "size": [
+      1536,
+      1024
+    ]
+  },
+  {
+    "file": "05-payman.png",
+    "couplets": "18–21",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure. Lapis-black corners, jewel-pigment spongy rocks, gold chi cloud bands and sparse gold rosette stars. All figures small at manuscript scale.\nSUBJECT: Zal, young clean-shaven and ivory-haired, takes a solemn oath by his unsaddled dark ivory horse. On the wall behind, a spear stands upright next to an empty scabbard. He holds his hands at his side, beside the horse's long stirrup; a shadowed chest and an open low door imply he will not sit at ease. One continuous Persian night interior with folded geometric carpets and no personification.\nZal, son of Sam, a human of unusually fair skin, dark almond eyes with white eyelashes, vermilion lips and a straight nose. His hair is pure ivory-white from birth, never blond, silver-grey or dark. At infant age he is a small unarmed baby with a soft tuft of white hair; at youth age he is tall and broad-shouldered with a narrow waist, no beard and long white hair falling below his arms. In the nest his clothing is only a simple ivory wrap; after Sam clothes him he wears an ivory tunic beneath a turquoise champion's coat with a narrow gold belt. No halo, wings, claws or animal features. A crown or weapon appears only when the source scene grants it. All figures remain small and flat at Persian manuscript scale.\nCOMPOSITION: The brightest element, a lamp clipped to the centre post of the stone doorway beside Zal, is at the exact centre of the frame. All key figures and action stay inside the central 45% width. Full-bleed landscape 3:2, 1536 by 1024. No text, letters, calligraphy, border, frame, margin, signature or watermark. No divine or religious figures, no modern objects, no gore. No photorealism, 3D or fantasy concept art.",
+    "attempts": 1,
+    "selected": true,
+    "measuredBrightCore": [
+      758,
+      396
+    ],
+    "size": [
+      1536,
+      1024
+    ]
+  },
+  {
+    "file": "06-ravan.png",
+    "couplets": "22–24",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure. Lapis-black corners, jewel-pigment spongy rocks, gold chi cloud bands and sparse gold rosette stars. All figures small at manuscript scale.\nSUBJECT: A hushed blessing at the foot of a cypress on an east-facing night terrace. Small human Zal in turquoise and ivory raises open palms beside a still lamp toward a vacant clear patch of deep blue sky. A few fellow mourners stand still by the narrow garden gate, no supernatural apparition, no deity or figure in the sky. Distinct from the previous indoor oath.\nZal, son of Sam, a human of unusually fair skin, dark almond eyes with white eyelashes, vermilion lips and a straight nose. His hair is pure ivory-white from birth, never blond, silver-grey or dark. At infant age he is a small unarmed baby with a soft tuft of white hair; at youth age he is tall and broad-shouldered with a narrow waist, no beard and long white hair falling below his arms. In the nest his clothing is only a simple ivory wrap; after Sam clothes him he wears an ivory tunic beneath a turquoise champion's coat with a narrow gold belt. No halo, wings, claws or animal features. A crown or weapon appears only when the source scene grants it. All figures remain small and flat at Persian manuscript scale.\nCOMPOSITION: The brightest element, a single white-gold lamp flame beside the foot of the cypress, is at the exact centre of the frame. All key figures and action stay inside the central 45% width. Full-bleed landscape 3:2, 1536 by 1024. No text, letters, calligraphy, border, frame, margin, signature or watermark. No divine or religious figures, no modern objects, no gore. No photorealism, 3D or fantasy concept art.",
+    "attempts": 1,
+    "selected": true,
+    "measuredBrightCore": [
+      692,
+      730
+    ],
+    "size": [
+      1536,
+      1024
+    ]
+  },
+  {
+    "file": "07-sari.png",
+    "couplets": "25–28",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure. Lapis-black corners, jewel-pigment spongy rocks, gold chi cloud bands and sparse gold rosette stars. All figures small at manuscript scale.\nSUBJECT: Go back to the same porous jewel-coloured cavern outside Sari. Captive Iranian men in plain ivory gathered at its mouth send an elder to ask the mulberry-clad prince Aghrirath for help. They stand anxious but dignified, with no exposed suffering. Rust-coloured unlit watch pavilion to the side and a single luminous light between the men, at 52% of canvas height.\nAghrirath, a slender Turanian prince and counsellor at small manuscript scale, with a narrow ochre face, attentive dark almond eyes, a straight nose and a short pointed dark beard flecked with grey. A muted mulberry coat over dim bronze mail and an ivory sash, with a low brown cap edged in dark gold. Often holds his palms open when speaking. No crown, plume or halo.\nCOMPOSITION: The brightest element, a modest flame in a brass stand at the edge of the cave, is at the exact centre of the frame. All key figures and action stay inside the central 45% width. Full-bleed landscape 3:2, 1536 by 1024. No text, letters, calligraphy, border, frame, margin, signature or watermark. No divine or religious figures, no modern objects, no gore. No photorealism, 3D or fantasy concept art.",
+    "attempts": 1,
+    "selected": true,
+    "measuredBrightCore": [
+      747,
+      531
+    ],
+    "size": [
+      1536,
+      1024
+    ]
+  },
+  {
+    "file": "08-bim.png",
+    "couplets": "29–33",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure. Lapis-black corners, jewel-pigment spongy rocks, gold chi cloud bands and sparse gold rosette stars. All figures small at manuscript scale.\nSUBJECT: At Sari the elder captive (salt-and-pepper beard and plain cream tunic) warns attentive Aghrirath in his muted mulberry coat. A small group of other prisoners listens in profile beneath the rocky shelter. In the high distance a thin row of tiny unmarked cavalry banners alludes to the approaching Iranian host; do not identify distant riders or show a fight. Put the lantern between the two men's mouths and the top of the small table.\nAghrirath, a slender Turanian prince and counsellor at small manuscript scale, with a narrow ochre face, attentive dark almond eyes, a straight nose and a short pointed dark beard flecked with grey. A muted mulberry coat over dim bronze mail and an ivory sash, with a low brown cap edged in dark gold. Often holds his palms open when speaking. No crown, plume or halo.\nCOMPOSITION: The brightest element, the tiny core of the lantern on the rough-stone plinth, is at the exact centre of the frame. All key figures and action stay inside the central 45% width. Full-bleed landscape 3:2, 1536 by 1024. No text, letters, calligraphy, border, frame, margin, signature or watermark. No divine or religious figures, no modern objects, no gore. No photorealism, 3D or fantasy concept art.",
+    "attempts": 1,
+    "selected": true,
+    "measuredBrightCore": [
+      736,
+      632
+    ],
+    "size": [
+      1536,
+      1024
+    ]
+  },
+  {
+    "file": "09-goshayesh.png",
+    "couplets": "34–37",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure. Lapis-black corners, jewel-pigment spongy rocks, gold chi cloud bands and sparse gold rosette stars. All figures small at manuscript scale.\nSUBJECT: A low view across the cave floor. Two thin, slack chains and a closed lock on a stone ledge; the representative small captive in ivory is on one side of it with palms open, the small prince in mulberry on the other, listening rather than reaching. A second much smaller knot of prisoners listens beyond. At the edges a band of delicate plants and gold veins in spongy rock.\nAghrirath, a slender Turanian prince and counsellor at small manuscript scale, with a narrow ochre face, attentive dark almond eyes, a straight nose and a short pointed dark beard flecked with grey. A muted mulberry coat over dim bronze mail and an ivory sash, with a low brown cap edged in dark gold. Often holds his palms open when speaking. No crown, plume or halo.\nCOMPOSITION: The brightest element, a hot glint in the pinhead of one centrally located unlit lock, adjacent to a shaded source and visibly warmer than the rest, is at the exact centre of the frame. All key figures and action stay inside the central 45% width. Full-bleed landscape 3:2, 1536 by 1024. No text, letters, calligraphy, border, frame, margin, signature or watermark. No divine or religious figures, no modern objects, no gore. No photorealism, 3D or fantasy concept art.",
+    "attempts": 1,
+    "selected": true,
+    "measuredBrightCore": [
+      707,
+      599
+    ],
+    "size": [
+      1536,
+      1024
+    ]
+  },
+  {
+    "file": "10-chareh.png",
+    "couplets": "38–44",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure. Lapis-black corners, jewel-pigment spongy rocks, gold chi cloud bands and sparse gold rosette stars. All figures small at manuscript scale.\nSUBJECT: Within an open rock-cut passage looking out onto a high night landscape, Aghrirath in mulberry places one open hand on a blank folded map and indicates the landscape with his other hand. A semicircle of very small ivory-clad men, heads inclined. Behind them the winding road separates toward two distant foothill towns. Keep one room and one moment, with a cloth mat and small court lamp.\nAghrirath, a slender Turanian prince and counsellor at small manuscript scale, with a narrow ochre face, attentive dark almond eyes, a straight nose and a short pointed dark beard flecked with grey. A muted mulberry coat over dim bronze mail and an ivory sash, with a low brown cap edged in dark gold. Often holds his palms open when speaking. No crown, plume or halo.\nCOMPOSITION: The brightest element, the clay lamp at the fold of the map, is at the exact centre of the frame. All key figures and action stay inside the central 45% width. Full-bleed landscape 3:2, 1536 by 1024. No text, letters, calligraphy, border, frame, margin, signature or watermark. No divine or religious figures, no modern objects, no gore. No photorealism, 3D or fantasy concept art.",
+    "attempts": 1,
+    "selected": true,
+    "measuredBrightCore": [
+      729,
+      604
+    ],
+    "size": [
+      1536,
+      1024
+    ]
+  },
+  {
+    "file": "11-novand.png",
+    "couplets": "45–49",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure. Lapis-black corners, jewel-pigment spongy rocks, gold chi cloud bands and sparse gold rosette stars. All figures small at manuscript scale.\nSUBJECT: The Sari courier rides a dun horse at the curve of a high-banked narrow road. His body and small blank note are inside the middle third. A reserve of dark blue sky above, wild cypress and tan finely veined rocks, the distant mouth of a cavern. One modest lantern on a forked wooden pole at the centre, no visual repetition.\nThe Sari courier, a small Persian manuscript figure, a wiry middle-aged man with short black moustache, dark eyes and olive face, in a faded russet riding coat over an ivory tunic, lapis headwrap, buff boots and plain belt. He carries a small blank folded note and rides a dun horse with a muted teal saddlecloth and dark unornamented tack. No armour, crown or halo.\nCOMPOSITION: The brightest element, the small travel lantern on the forked wooden pole, is at the exact centre of the frame. All key figures and action stay inside the central 45% width. Full-bleed landscape 3:2, 1536 by 1024. No text, letters, calligraphy, border, frame, margin, signature or watermark. No divine or religious figures, no modern objects, no gore. No photorealism, 3D or fantasy concept art.",
+    "attempts": 1,
+    "selected": true,
+    "measuredBrightCore": [
+      787,
+      398
+    ],
+    "size": [
+      1536,
+      1024
+    ]
+  },
+  {
+    "file": "12-payam.png",
+    "couplets": "50–53",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure. Lapis-black corners, jewel-pigment spongy rocks, gold chi cloud bands and sparse gold rosette stars. All figures small at manuscript scale.\nSUBJECT: The Sari courier, still in his faded russet coat and lapis headwrap, recites the agreement to Zal. Zal, young and clean-shaven, sits between two silent, anonymous councillors beneath a cypress-shaded narrow portico. White hair, dark eyes and turquoise coat stand out. A blank folded paper on the carpet is closed. All important faces near the single lamp, near x=50% y=50%.\nThe Sari courier, a small Persian manuscript figure, a wiry middle-aged man with short black moustache, dark eyes and olive face, in a faded russet riding coat over an ivory tunic, lapis headwrap, buff boots and plain belt. He carries a small blank folded note and rides a dun horse with a muted teal saddlecloth and dark unornamented tack. No armour, crown or halo.\nZal, son of Sam, a human of unusually fair skin, dark almond eyes with white eyelashes, vermilion lips and a straight nose. His hair is pure ivory-white from birth, never blond, silver-grey or dark. At infant age he is a small unarmed baby with a soft tuft of white hair; at youth age he is tall and broad-shouldered with a narrow waist, no beard and long white hair falling below his arms. In the nest his clothing is only a simple ivory wrap; after Sam clothes him he wears an ivory tunic beneath a turquoise champion's coat with a narrow gold belt. No halo, wings, claws or animal features. A crown or weapon appears only when the source scene grants it. All figures remain small and flat at Persian manuscript scale.\nCOMPOSITION: The brightest element, a small lantern with plain glass and one flame, is at the exact centre of the frame. All key figures and action stay inside the central 45% width. Full-bleed landscape 3:2, 1536 by 1024. No text, letters, calligraphy, border, frame, margin, signature or watermark. No divine or religious figures, no modern objects, no gore. No photorealism, 3D or fantasy concept art.",
+    "attempts": 1,
+    "selected": true,
+    "measuredBrightCore": [
+      706,
+      626
+    ],
+    "size": [
+      1536,
+      1024
+    ]
+  },
+  {
+    "file": "13-keshvad.png",
+    "couplets": "54–58",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure. Lapis-black corners, jewel-pigment spongy rocks, gold chi cloud bands and sparse gold rosette stars. All figures small at manuscript scale.\nSUBJECT: Zal calls for a volunteer beneath an open arch. The saffron-clad Keshvad, pointed greying beard and low dull-gold helmet, rises to offer his service. White-haired Zal stands with a quiet blessing. Decorated side chambers nest around the high central bay. Keep small figures facing inward, hands relaxed and centred in one scene.\nZal, son of Sam, a human of unusually fair skin, dark almond eyes with white eyelashes, vermilion lips and a straight nose. His hair is pure ivory-white from birth, never blond, silver-grey or dark. At infant age he is a small unarmed baby with a soft tuft of white hair; at youth age he is tall and broad-shouldered with a narrow waist, no beard and long white hair falling below his arms. In the nest his clothing is only a simple ivory wrap; after Sam clothes him he wears an ivory tunic beneath a turquoise champion's coat with a narrow gold belt. No halo, wings, claws or animal features. A crown or weapon appears only when the source scene grants it. All figures remain small and flat at Persian manuscript scale.\nKeshvad, an experienced Iranian commander at small Persian manuscript scale, with a narrow weathered face, almond eyes, and a short pointed black beard streaked with grey. A low dull-gold helmet with a smooth rim, a muted saffron coat over black mail, an ivory sash, and an undecorated round shield. No royal diadem or farr. His horse is smoke-grey with a plain dark saddlecloth.\nCOMPOSITION: The brightest element, a brass hanging lamp between Zal and Keshvad, is at the exact centre of the frame. All key figures and action stay inside the central 45% width. Full-bleed landscape 3:2, 1536 by 1024. No text, letters, calligraphy, border, frame, margin, signature or watermark. No divine or religious figures, no modern objects, no gore. No photorealism, 3D or fantasy concept art.",
+    "attempts": 1,
+    "selected": true,
+    "measuredBrightCore": [
+      768,
+      473
+    ],
+    "size": [
+      1536,
+      1024
+    ]
+  },
+  {
+    "file": "14-amel.png",
+    "couplets": "59–62",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure. Lapis-black corners, jewel-pigment spongy rocks, gold chi cloud bands and sparse gold rosette stars. All figures small at manuscript scale.\nSUBJECT: Show a single maplike manuscript landscape around Sari and the Amol road. Two flanks of small horsemen on distinct stone paths are both moving without contact. In saffron on a smoke-grey horse, Keshvad approaches the cavern and a quiet gatekeeper at the middle. Farther up a back road, the mulberry-clad Aghrirath travels away with mounted attendants and one tiny horn player, no combat and no depiction of a battle. Cool rocks and cypress divide departures from arrivals.\nKeshvad, an experienced Iranian commander at small Persian manuscript scale, with a narrow weathered face, almond eyes, and a short pointed black beard streaked with grey. A low dull-gold helmet with a smooth rim, a muted saffron coat over black mail, an ivory sash, and an undecorated round shield. No royal diadem or farr. His horse is smoke-grey with a plain dark saddlecloth.\nAghrirath, a slender Turanian prince and counsellor at small manuscript scale, with a narrow ochre face, attentive dark almond eyes, a straight nose and a short pointed dark beard flecked with grey. A muted mulberry coat over dim bronze mail and an ivory sash, with a low brown cap edged in dark gold. Often holds his palms open when speaking. No crown, plume or halo.\nCOMPOSITION: The brightest element, the one bright lantern glowing at the Sari cave mouth, is at the exact centre of the frame. All key figures and action stay inside the central 45% width. Full-bleed landscape 3:2, 1536 by 1024. No text, letters, calligraphy, border, frame, margin, signature or watermark. No divine or religious figures, no modern objects, no gore. No photorealism, 3D or fantasy concept art.",
+    "attempts": 1,
+    "selected": true,
+    "measuredBrightCore": [
+      799,
+      496
+    ],
+    "size": [
+      1536,
+      1024
+    ]
+  },
+  {
+    "file": "15-rahayi.png",
+    "couplets": "63–66",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure. Lapis-black corners, jewel-pigment spongy rocks, gold chi cloud bands and sparse gold rosette stars. All figures small at manuscript scale.\nSUBJECT: Small ranks of newly freed men ride home on modestly equipped horses into a dark, aquamarine-walled Zabol under a cypress. Keshvad, the saffron-clad helmeted leader on smoke-grey, dismounts near Zal who receives him in turquoise. A householder gives a plain folded coat to a traveller nearby. The figures remain small around a central lantern at the bend in the road.\nKeshvad, an experienced Iranian commander at small Persian manuscript scale, with a narrow weathered face, almond eyes, and a short pointed black beard streaked with grey. A low dull-gold helmet with a smooth rim, a muted saffron coat over black mail, an ivory sash, and an undecorated round shield. No royal diadem or farr. His horse is smoke-grey with a plain dark saddlecloth.\nZal, son of Sam, a human of unusually fair skin, dark almond eyes with white eyelashes, vermilion lips and a straight nose. His hair is pure ivory-white from birth, never blond, silver-grey or dark. At infant age he is a small unarmed baby with a soft tuft of white hair; at youth age he is tall and broad-shouldered with a narrow waist, no beard and long white hair falling below his arms. In the nest his clothing is only a simple ivory wrap; after Sam clothes him he wears an ivory tunic beneath a turquoise champion's coat with a narrow gold belt. No halo, wings, claws or animal features. A crown or weapon appears only when the source scene grants it. All figures remain small and flat at Persian manuscript scale.\nCOMPOSITION: The brightest element, the white-gold core of a single welcome lamp, is at the exact centre of the frame. All key figures and action stay inside the central 45% width. Full-bleed landscape 3:2, 1536 by 1024. No text, letters, calligraphy, border, frame, margin, signature or watermark. No divine or religious figures, no modern objects, no gore. No photorealism, 3D or fantasy concept art.",
+    "attempts": 1,
+    "selected": true,
+    "measuredBrightCore": [
+      768,
+      527
+    ],
+    "size": [
+      1536,
+      1024
+    ]
+  },
+  {
+    "file": "16-bazamad.png",
+    "couplets": "67–71",
+    "prompt": "Persian miniature painting, Timurid–Safavid manuscript style (Herat/Tabriz school, 15th–16th century), opaque mineral pigments and shell gold on burnished paper, fine brushwork, flat stacked perspective, no Western shading. Night palette: deep lapis-lazuli and ultramarine, glowing gold leaf, small vermilion accents, malachite and turquoise, ivory. Visible paper grain and slight gold craquelure. Lapis-black corners, jewel-pigment spongy rocks, gold chi cloud bands and sparse gold rosette stars. All figures small at manuscript scale.\nSUBJECT: A high turquoise-and-ivory reception hall in Zabol at night. Zal stands with a hand held to his face in grief for Nowzar, but restored Iranian guests sit together in dignity around a small welcoming lamp and folded gifts. Open space between compassion and celebration, no crowns on the guests, no harm. Patterned central doorway, fine manuscript botanical lines and burnished grain.\nZal, son of Sam, a human of unusually fair skin, dark almond eyes with white eyelashes, vermilion lips and a straight nose. His hair is pure ivory-white from birth, never blond, silver-grey or dark. At infant age he is a small unarmed baby with a soft tuft of white hair; at youth age he is tall and broad-shouldered with a narrow waist, no beard and long white hair falling below his arms. In the nest his clothing is only a simple ivory wrap; after Sam clothes him he wears an ivory tunic beneath a turquoise champion's coat with a narrow gold belt. No halo, wings, claws or animal features. A crown or weapon appears only when the source scene grants it. All figures remain small and flat at Persian manuscript scale.\nCOMPOSITION: The brightest element, the white-gold flame on the low table between Zal and the returned men, is at the exact centre of the frame. All key figures and action stay inside the central 45% width. Full-bleed landscape 3:2, 1536 by 1024. No text, letters, calligraphy, border, frame, margin, signature or watermark. No divine or religious figures, no modern objects, no gore. No photorealism, 3D or fantasy concept art.",
+    "attempts": 1,
+    "selected": true,
+    "measuredBrightCore": [
+      773,
+      660
+    ],
+    "size": [
+      1536,
+      1024
+    ]
+  }
+]
