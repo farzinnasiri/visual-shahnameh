@@ -26,6 +26,8 @@ const PAINTING_ASPECT = 1.5;
 const OVERSCAN = 1.12;
 /** Constant forward push-in, per beat. Gives the feeling of always drifting deeper. */
 const PUSH_IN = 0.08;
+/** Most a scene may push in while it is read, so long scenes never crop their figures. */
+const MAX_READING_ZOOM = 1.1;
 /** How quickly the camera catches up with the scroll position (per second). */
 const FOLLOW = 7;
 interface SceneNode {
@@ -388,7 +390,9 @@ export class Journey {
     }));
     this.readingCenters = extents.map(([above, below], i) => {
       const portrait = this.portraitLayouts[i];
-      return portrait?.fits ? portrait.readingAnchor : clamp(this.vh * .6, top + above + padding, bottom - below - padding);
+      // Immersive reading keeps the panel low, just above the controls, so the
+      // painting's figures stay visible above it.
+      return portrait?.fits ? portrait.readingAnchor : Math.max(top + above + padding, bottom - below - padding);
     });
     this.readingPanelCenters = extents.map(([above, below], i) => this.readingCenters[i] + (below - above) / 2);
     this.lastReadingScene = -1;
@@ -460,7 +464,9 @@ export class Journey {
       const [fx, fy] = scene.focus ?? [0.5, 0.5];
 
       // The threshold painting starts at full size and pushes in from the first scroll.
-      let scale = Math.exp(push * (i === 0 ? u : u - span.revealed));
+      // A scene's push-in is spread over its reading so it never exceeds MAX_READING_ZOOM.
+      const rate = i === 0 ? push : Math.min(push, Math.log(MAX_READING_ZOOM) / Math.max(1, span.end - span.revealed));
+      let scale = Math.exp(rate * (i === 0 ? u : u - span.revealed));
       const offsetY = 0;
 
       // Leaving: accelerate into the painting's centre.

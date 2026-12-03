@@ -192,9 +192,10 @@ Text conventions:
 ## 6. Verse layout
 
 - **Every screen:** the first hemistich sits above the reading anchor and the
-  second below it, with a small gold star between them. The anchor is slightly
-  below the painting's centre, aiming at 60% of viewport height and moving up
-  when necessary to leave room for controls. Both may wrap. Desktop text
+  second below it, with a small gold star between them. In the immersive
+  (desktop and landscape) layout the panel sits low, just above the reading
+  controls, so the figures painted around the centre stay visible above it.
+  Portrait reading places it below the fitted painting. Both may wrap. Desktop text
   stays within the central reading column; phones use up to 92vw.
 - **Legibility:** solid ivory words sit above one fitted frosted lapis panel,
   with a fine highlighted edge and soft corners. A dark translucent tint
@@ -220,6 +221,7 @@ animations on stage except the dust's idle drift and the hint ring.
 | `BEATS.couplet` | `timeline.ts` | 1.3 | One deliberate scroll gesture per couplet, with a held middle |
 | `BEATS.ending` | `timeline.ts` | 1.9 | The closing veil and title need room to settle |
 | `PUSH_IN` | `journey.ts` | 0.08/beat | Constant forward drift (exponential, so the speed feels steady) |
+| `MAX_READING_ZOOM` | `journey.ts` | 1.1 | A scene's drift is spread over its reading so it never pushes in more than 10%; long scenes no longer crop their figures |
 | `FOLLOW` | `journey.ts` | 7/s | Touch input follow; desktop already uses the detent spring and receives no second easing |
 | `OVERSCAN` | `journey.ts` | 1.12 | Paintings are drawn 12% larger than "cover", so drift never shows an edge |
 | `SENSITIVITY` | `detents.ts` | 2.2 | Wheel distance to beats: one swipe or two notches reaches the next couplet |
