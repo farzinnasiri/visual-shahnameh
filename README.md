@@ -128,14 +128,21 @@ The `work/claims/` locks still coordinate agents sharing one checkout.
 
 ## Chapter checklist
 
-As of 2026-11-08, chapters 01–08, 10, and 11 are complete: 01–07 through **07.18, درگذشتن فریدون**,
-chapter 08 through **08.32, اندرز کردن منوچهر**, chapter 10, **پادشاهی زوطهماسپ** (`10.01`),
-and chapter 11 through **11.06, آوردن رستم، کیقباد را از البرز کوه**. The portrait
-reader keeps the painting above its verses; validation is recorded in the
+As of 2026-12-03, chapters 01–16 are complete, from **01.01, آغاز کتاب** through
+**16.55**, the end of داستان سیاوش. Chapter 09 was rebuilt, and chapter 13's Seven
+Trials now carry their stage names in their titles. The portrait reader keeps
+the painting above its verses; validation is recorded in the
 [section reports](reports/).
-The app includes **78 of 645 sections** and **3,846 couplets**, with paintings
+The app includes **199 of 638 sections** and **10,963 couplets**, with paintings
 and generative music.
-Next: **09.01, پادشاهی نوذر**. Unchecked chapters remain to be illustrated and scored.
+Next: **17.01, آغاز داستان** in پادشاهی کیخسرو. Unchecked chapters remain to be illustrated and scored.
+
+**Empty headings still to join.** Ten headings in later chapters have no
+couplets: `20.07`, `24.03`, `26.07`, `31.01`, `32.01`, `33.01`, `34.05`, `54.36`,
+`61.02` and `61.12`. Most are a title that wraps onto a second PDF line, like the
+old `07.13`. Don't build them as sections. Before building those chapters,
+review each one and join it into the section after it through `joinedHeadings`
+in `text/chapter-map.json`, as [text/README.md](text/README.md) describes.
 
 Open any of the 61 chapters below to see its subsections.[^chapters]
 Checked items have reader sections; their reports record validation and remaining issues.
@@ -264,20 +271,20 @@ The [original PDF](text/shahnameh-ferdowsi.pdf) is a reference for checking a li
 </details>
 
 <details>
-<summary>○ 09 · پادشاهی نوذر (0/12 sections)</summary>
+<summary>✓ 09 · پادشاهی نوذر (12/12 sections)</summary>
 
-- [ ] 09.01 · پادشاهی نوذر
-- [ ] 09.02 · نامه نوشتن نوذر به نزدیک سام
-- [ ] 09.03 · آگاهی یافتن پشنگ از مرگ منوچهر
-- [ ] 09.04 · آمدن افراسیاب به ایرانزمین
-- [ ] 09.05 · رزم نخستین افراسیاب
-- [ ] 09.06 · دیگر میدان رزم
-- [ ] 09.07 · گرفتار شدن نوذر بر دست افراسیاب
-- [ ] 09.08 · نبرد قارو و ویسه، و گریختن ویسه
-- [ ] 09.09 · لشکر کشی شماساس و خزروان به سیستان
-- [ ] 09.10 · رسیدن زال به یاری مهراب
-- [ ] 09.11 · پادشاهی افراسیاب اندر ایرانزمین
-- [ ] 09.12 · کشتن افراسیاب، اغریث نیک پی را
+- [x] [09.01 · پادشاهی نوذر](src/content/sections/09-01.ts)
+- [x] [09.02 · نامه نوشتن نوذر به نزدیک سام](src/content/sections/09-02.ts)
+- [x] [09.03 · آگاهی یافتن پشنگ از مرگ منوچهر](src/content/sections/09-03.ts)
+- [x] [09.04 · آمدن افراسیاب به ایرانزمین](src/content/sections/09-04.ts)
+- [x] [09.05 · رزم نخستین افراسیاب](src/content/sections/09-05.ts)
+- [x] [09.06 · دیگر میدان رزم](src/content/sections/09-06.ts)
+- [x] [09.07 · گرفتار شدن نوذر بر دست افراسیاب](src/content/sections/09-07.ts)
+- [x] [09.08 · نبرد قارو و ویسه، و گریختن ویسه](src/content/sections/09-08.ts)
+- [x] [09.09 · لشکر کشی شماساس و خزروان به سیستان](src/content/sections/09-09.ts)
+- [x] [09.10 · رسیدن زال به یاری مهراب](src/content/sections/09-10.ts)
+- [x] [09.11 · پادشاهی افراسیاب اندر ایرانزمین](src/content/sections/09-11.ts)
+- [x] [09.12 · کشتن افراسیاب، اغریث نیک پی را](src/content/sections/09-12.ts)
 
 </details>
 
@@ -301,148 +308,141 @@ The [original PDF](text/shahnameh-ferdowsi.pdf) is a reference for checking a li
 </details>
 
 <details>
-<summary>○ 12 · کیقباد (0/4 sections)</summary>
+<summary>✓ 12 · کیقباد (4/4 sections)</summary>
 
-- [ ] 12.01 · پادشاهی کیقباد
-- [ ] 12.02 · نخستین نبرد رستم با اسفندیار
-- [ ] 12.03 · گریختن افراسیاب نزد پدرش، پشنگ
-- [ ] 12.04 · آشتی خواستن پشنگ از کیقباد
-
-</details>
-
-<details>
-<summary>○ 13 · پادشاهی کی‌کاووس و رفتن او به مازندران (0/24 sections)</summary>
-
-- [ ] 13.01 · پادشاهی کاووس، آمدن رامشگری از مازندران نزد کاووس
-- [ ] 13.02 · پند دادن زال مر کاووس را
-- [ ] 13.03 · لشکر کشیدن کیکاووس به مازندران
-- [ ] 13.04 · پیام کاووس به نزد زال
-- [ ] 13.05 · هفت خوان رستم
-- [ ] 13.06 · خوان نخست
-- [ ] 13.07 · کشتن رخش، شیر را
-- [ ] 13.08 · خوان دویم
-- [ ] 13.09 · گذر از بیابان خشک
-- [ ] 13.10 · خوان سیوم
-- [ ] 13.11 · رزمرستم با اژدها
-- [ ] 13.12 · خوان چهارم
-- [ ] 13.13 · زن جادو
-- [ ] 13.14 · خوان پنجم
-- [ ] 13.15 · گرفتار شدن اولاد بر دست رستم
-- [ ] 13.16 · خوان ششم
-- [ ] 13.17 · رسیدن رستم به نزد کاووس و ایرانیان
-- [ ] 13.18 · خوان هفتم
-- [ ] 13.19 · رزم رستم با دیو سپید
-- [ ] 13.20 · نامه کیکاووس به شاه مازندران
-- [ ] 13.21 · رفتن رستم به نزد شاه مازندران
-- [ ] 13.22 · نبرد کاووس با شاه مازندران
-- [ ] 13.23 · بخشیدن کاووس مازندران را به اولاد
-- [ ] 13.24 · باز آمدن کاووس به شهر ایران و رفتن رستم به سیستان
+- [x] [12.01 · پادشاهی کیقباد](src/content/sections/12-01.ts)
+- [x] [12.02 · نخستین نبرد رستم با اسفندیار](src/content/sections/12-02.ts)
+- [x] [12.03 · گریختن افراسیاب نزد پدرش، پشنگ](src/content/sections/12-03.ts)
+- [x] [12.04 · آشتی خواستن پشنگ از کیقباد](src/content/sections/12-04.ts)
 
 </details>
 
 <details>
-<summary>○ 14 · رزم کاووس با شاه هاماوران (0/14 sections)</summary>
+<summary>✓ 13 · پادشاهی کی‌کاووس و رفتن او به مازندران (17/17 sections)</summary>
 
-- [ ] 14.01 · گشتن کاووس بر گرد جهان
-- [ ] 14.02 · رزم کاووس با شاه هاماوران
-- [ ] 14.03 · بزن خواستن کاووس، سودابه دختر شاه هاماوران را
-- [ ] 14.04 · به بند افکندن شاه هاماوران، کاووس را
-- [ ] 14.05 · آمدن تورانیان و تازیان به ایران
-- [ ] 14.06 · یاری خواستن ایرانیان از رستم
-- [ ] 14.07 · رزم رستم با سه شاه و گشادن کاووس را از بند
-- [ ] 14.08 · نامه کاووس به افراسیاب
-- [ ] 14.09 · آراستن کاووس، جهان را
-- [ ] 14.10 · پرواز کاووس بر آسمان
-- [ ] 14.11 · آوردن پهلوانان، کاووس را
-- [ ] 14.12 · نبرد هفت پهلوان
-- [ ] 14.13 · آگاه شدن افراسیاب از آمدن پهلوانان ایران به نخچیرگاه
-- [ ] 14.14 · گریختن افراسیاب از رزمگاه
-
-</details>
-
-<details>
-<summary>○ 15 · سهراب (0/19 sections)</summary>
-
-- [ ] 15.01 · داستان رستم و سهراب
-- [ ] 15.02 · آغاز داستان
-- [ ] 15.03 · رسیدن رستم به شهر سمنگان
-- [ ] 15.04 · آمدن تهمینه دخت شاه سمنگان ببالین رستم
-- [ ] 15.05 · زادن سهراب از مادر
-- [ ] 15.06 · فرستادن افراسیاب، هومان و بارمان را به نزد سهراب
-- [ ] 15.07 · آمدن سهراب به ایران و گرفتن دژ سپید را
-- [ ] 15.08 · رزم سهراب با گرد آفرید
-- [ ] 15.09 · نامه گژدهم به کیکاووس
-- [ ] 15.10 · نامه کیکاووس به رستم زال
-- [ ] 15.11 · خشم گرفتن کاووس بر رستم
-- [ ] 15.12 · رایزنی در انجمن مهیستان ایران
-- [ ] 15.13 · لشکر کشیدن کاووس بجنگ سهراب
-- [ ] 15.14 · کشته شدن ژنده رزم، بر دست رستم
-- [ ] 15.15 · نشان جستن سهراب از هجیر
-- [ ] 15.16 · رزم رستم و سهراب
-- [ ] 15.17 · بازگشتن رستم و سهراب به لشگرگاه
-- [ ] 15.18 · کشتی گرفتن رستم با سهراب
-- [ ] 15.19 · کشته شدن سهراب به دست رستم
+- [x] [13.01 · پادشاهی کاووس، آمدن رامشگری از مازندران نزد کاووس](src/content/sections/13-01.ts)
+- [x] [13.02 · پند دادن زال مر کاووس را](src/content/sections/13-02.ts)
+- [x] [13.03 · لشکر کشیدن کیکاووس به مازندران](src/content/sections/13-03.ts)
+- [x] [13.04 · پیام کاووس به نزد زال](src/content/sections/13-04.ts)
+- [x] [13.05 · هفت خوان رستم](src/content/sections/13-05.ts)
+- [x] [13.07 · خوان نخست: کشتن رخش، شیر را](src/content/sections/13-07.ts)
+- [x] [13.09 · خوان دویم: گذر از بیابان خشک](src/content/sections/13-09.ts)
+- [x] [13.11 · خوان سیوم: رزم رستم با اژدها](src/content/sections/13-11.ts)
+- [x] [13.13 · خوان چهارم: زن جادو](src/content/sections/13-13.ts)
+- [x] [13.15 · خوان پنجم: گرفتار شدن اولاد بر دست رستم](src/content/sections/13-15.ts)
+- [x] [13.17 · خوان ششم: رسیدن رستم به نزد کاووس و ایرانیان](src/content/sections/13-17.ts)
+- [x] [13.19 · خوان هفتم: رزم رستم با دیو سپید](src/content/sections/13-19.ts)
+- [x] [13.20 · نامه کیکاووس به شاه مازندران](src/content/sections/13-20.ts)
+- [x] [13.21 · رفتن رستم به نزد شاه مازندران](src/content/sections/13-21.ts)
+- [x] [13.22 · نبرد کاووس با شاه مازندران](src/content/sections/13-22.ts)
+- [x] [13.23 · بخشیدن کاووس مازندران را به اولاد](src/content/sections/13-23.ts)
+- [x] [13.24 · باز آمدن کاووس به شهر ایران و رفتن رستم به سیستان](src/content/sections/13-24.ts)
 
 </details>
 
 <details>
-<summary>○ 16 · داستان سیاوش (0/55 sections)</summary>
+<summary>✓ 14 · رزم کاووس با شاه هاماوران (14/14 sections)</summary>
 
-- [ ] 16.01 · داستان سیاوش
-- [ ] 16.02 · بردن رستم سیاوش را به سیستان و پروریدن وی را
-- [ ] 16.03 · باز آمدن سیاوش از زابلستان
-- [ ] 16.04 · شیفته شدن سودابه بر سیاوش
-- [ ] 16.05 · رفتن سیاوش به شبستان کاووس
-- [ ] 16.06 · رفتن سیاوش به شبستان دو دیگر بار
-- [ ] 16.07 · رفتن سیاوش به شبستان سدیگر بار
-- [ ] 16.08 · گذشتن سیاوش بر آتش
-- [ ] 16.09 · تاختن افراسیاب به ایران
-- [ ] 16.10 · آراستن سیاوش، سپاه خود را
-- [ ] 16.11 · لشکر کشیدن سیاوس بسوی افراسیاب
-- [ ] 16.12 · نامه سیاوش به کاووس
-- [ ] 16.13 · خواب دیدن افراسیاب
-- [ ] 16.14 · رسیدن گرسیوز به نزد سیاوش
-- [ ] 16.15 · نامه سیاوش به نزد کاووس و رفتن رستم
-- [ ] 16.16 · پاسخ نامه کاووس به نزد سیاوش
-- [ ] 16.17 · رفتن زنگنه شاروان و بردن گروگانان به نزد افراسیاب
-- [ ] 16.18 · نامه افراسیاب به سیاوش
-- [ ] 16.19 · نامه سیاوش به کاووس و رفتن به نزد افراسیاب
-- [ ] 16.20 · هنر نمودن سیاوش پبش افراسیاب
-- [ ] 16.21 · گفتار پیران با سیاوش
-- [ ] 16.22 · پیوند کردن سیاوش با افراسیاب
-- [ ] 16.23 · دادن افراسیاب کشوری را به سیاوش
-- [ ] 16.24 · صفت کنگ دز سیاوش به ترکستان
-- [ ] 16.25 · ساختن سیاوش، سیاوشکرد را
-- [ ] 16.26 · رفتن گرسیوز به نزد سیاوش
-- [ ] 16.27 · رفتن گرسیوز به نزد سیاوش دیگر بار
-- [ ] 16.28 · نامه سیاوش به افراسیاب
-- [ ] 16.29 · خواب دیدن سیاوش
-- [ ] 16.30 · بهم رسیدن افراسیاب و سیاوش
-- [ ] 16.31 · کشته شدن سیاوش
-- [ ] 16.32 · آگاهانیدن پیلسم،پیران ویسه را
-- [ ] 16.33 · اندر زادن کیخسرو از مادر
-- [ ] 16.34 · سپردن پیران، کیخسرو را به شبانان
-- [ ] 16.35 · آگاهی یافتن ایرانیان از کشته شدن سیاوش
-- [ ] 16.36 · رفتن رستم به نزدکیکاووس و کشتن سودابه را
-- [ ] 16.37 · لشکر کشیدن ایرانیان به کین سیاوش
-- [ ] 16.38 · آگاهی یافتن افراسیاب از سپاه ایران
-- [ ] 16.39 · آگاهی یافتن افراسیاب از کشته شدن سرخه
-- [ ] 16.40 · پادشاهی رستم در تورانزمین
-- [ ] 16.41 · بازگشتن رستم به ایران و افراسیاب به توران
-- [ ] 16.42 · خواب دیدن گودرز، سروش را
-- [ ] 16.43 · رفتن گیو به ترکستان به جستن شاه کیخسرو
-- [ ] 16.44 · یافتن گیو، کیخسرو را
-- [ ] 16.45 · گرفتن کیخسرو، شبرنگ بهزاد را
-- [ ] 16.46 · آگاه شدن پیران از گریختن کیخسرو و فرنگیس
-- [ ] 16.47 · رفتن پیران در پی شاه کیخسرو و رزم
-- [ ] 16.48 · آگاه شدن افراسیاب از گریختن کیخسرو و گیو و فرنگیس
-- [ ] 16.49 · گفتگوی گیو با باژبان
-- [ ] 16.50 · رسیدن کیخسرو به ایرانزمین
-- [ ] 16.51 · رسیدن کیخسرو به نزدیک تخت کاووس کی
-- [ ] 16.52 · رفتن توس و فریبرز به دژ بهمن
-- [ ] 16.53 · رفتن کیخسرو و گودرز به دژ بهمن
-- [ ] 16.54 · باز آمدن کیخسرو به پیروزی
-- [ ] 16.55 · بر تخت نشاندن کاووس خسرو را
+- [x] [14.01 · گشتن کاووس بر گرد جهان](src/content/sections/14-01.ts)
+- [x] [14.02 · رزم کاووس با شاه هاماوران](src/content/sections/14-02.ts)
+- [x] [14.03 · بزن خواستن کاووس، سودابه دختر شاه هاماوران را](src/content/sections/14-03.ts)
+- [x] [14.04 · به بند افکندن شاه هاماوران، کاووس را](src/content/sections/14-04.ts)
+- [x] [14.05 · آمدن تورانیان و تازیان به ایران](src/content/sections/14-05.ts)
+- [x] [14.06 · یاری خواستن ایرانیان از رستم](src/content/sections/14-06.ts)
+- [x] [14.07 · رزم رستم با سه شاه و گشادن کاووس را از بند](src/content/sections/14-07.ts)
+- [x] [14.08 · نامه کاووس به افراسیاب](src/content/sections/14-08.ts)
+- [x] [14.09 · آراستن کاووس، جهان را](src/content/sections/14-09.ts)
+- [x] [14.10 · پرواز کاووس بر آسمان](src/content/sections/14-10.ts)
+- [x] [14.11 · آوردن پهلوانان، کاووس را](src/content/sections/14-11.ts)
+- [x] [14.12 · نبرد هفت پهلوان](src/content/sections/14-12.ts)
+- [x] [14.13 · آگاه شدن افراسیاب از آمدن پهلوانان ایران به نخچیرگاه](src/content/sections/14-13.ts)
+- [x] [14.14 · گریختن افراسیاب از رزمگاه](src/content/sections/14-14.ts)
+
+</details>
+
+<details>
+<summary>✓ 15 · سهراب (19/19 sections)</summary>
+
+- [x] [15.01 · داستان رستم و سهراب](src/content/sections/15-01.ts)
+- [x] [15.02 · آغاز داستان](src/content/sections/15-02.ts)
+- [x] [15.03 · رسیدن رستم به شهر سمنگان](src/content/sections/15-03.ts)
+- [x] [15.04 · آمدن تهمینه دخت شاه سمنگان ببالین رستم](src/content/sections/15-04.ts)
+- [x] [15.05 · زادن سهراب از مادر](src/content/sections/15-05.ts)
+- [x] [15.06 · فرستادن افراسیاب، هومان و بارمان را به نزد سهراب](src/content/sections/15-06.ts)
+- [x] [15.07 · آمدن سهراب به ایران و گرفتن دژ سپید را](src/content/sections/15-07.ts)
+- [x] [15.08 · رزم سهراب با گرد آفرید](src/content/sections/15-08.ts)
+- [x] [15.09 · نامه گژدهم به کیکاووس](src/content/sections/15-09.ts)
+- [x] [15.10 · نامه کیکاووس به رستم زال](src/content/sections/15-10.ts)
+- [x] [15.11 · خشم گرفتن کاووس بر رستم](src/content/sections/15-11.ts)
+- [x] [15.12 · رایزنی در انجمن مهیستان ایران](src/content/sections/15-12.ts)
+- [x] [15.13 · لشکر کشیدن کاووس بجنگ سهراب](src/content/sections/15-13.ts)
+- [x] [15.14 · کشته شدن ژنده رزم، بر دست رستم](src/content/sections/15-14.ts)
+- [x] [15.15 · نشان جستن سهراب از هجیر](src/content/sections/15-15.ts)
+- [x] [15.16 · رزم رستم و سهراب](src/content/sections/15-16.ts)
+- [x] [15.17 · بازگشتن رستم و سهراب به لشگرگاه](src/content/sections/15-17.ts)
+- [x] [15.18 · کشتی گرفتن رستم با سهراب](src/content/sections/15-18.ts)
+- [x] [15.19 · کشته شدن سهراب به دست رستم](src/content/sections/15-19.ts)
+
+</details>
+
+<details>
+<summary>✓ 16 · داستان سیاوش (55/55 sections)</summary>
+
+- [x] [16.01 · داستان سیاوش](src/content/sections/16-01.ts)
+- [x] [16.02 · بردن رستم سیاوش را به سیستان و پروریدن وی را](src/content/sections/16-02.ts)
+- [x] [16.03 · باز آمدن سیاوش از زابلستان](src/content/sections/16-03.ts)
+- [x] [16.04 · شیفته شدن سودابه بر سیاوش](src/content/sections/16-04.ts)
+- [x] [16.05 · رفتن سیاوش به شبستان کاووس](src/content/sections/16-05.ts)
+- [x] [16.06 · رفتن سیاوش به شبستان دو دیگر بار](src/content/sections/16-06.ts)
+- [x] [16.07 · رفتن سیاوش به شبستان سدیگر بار](src/content/sections/16-07.ts)
+- [x] [16.08 · گذشتن سیاوش بر آتش](src/content/sections/16-08.ts)
+- [x] [16.09 · تاختن افراسیاب به ایران](src/content/sections/16-09.ts)
+- [x] [16.10 · آراستن سیاوش، سپاه خود را](src/content/sections/16-10.ts)
+- [x] [16.11 · لشکر کشیدن سیاوس بسوی افراسیاب](src/content/sections/16-11.ts)
+- [x] [16.12 · نامه سیاوش به کاووس](src/content/sections/16-12.ts)
+- [x] [16.13 · خواب دیدن افراسیاب](src/content/sections/16-13.ts)
+- [x] [16.14 · رسیدن گرسیوز به نزد سیاوش](src/content/sections/16-14.ts)
+- [x] [16.15 · نامه سیاوش به نزد کاووس و رفتن رستم](src/content/sections/16-15.ts)
+- [x] [16.16 · پاسخ نامه کاووس به نزد سیاوش](src/content/sections/16-16.ts)
+- [x] [16.17 · رفتن زنگنه شاروان و بردن گروگانان به نزد افراسیاب](src/content/sections/16-17.ts)
+- [x] [16.18 · نامه افراسیاب به سیاوش](src/content/sections/16-18.ts)
+- [x] [16.19 · نامه سیاوش به کاووس و رفتن به نزد افراسیاب](src/content/sections/16-19.ts)
+- [x] [16.20 · هنر نمودن سیاوش پبش افراسیاب](src/content/sections/16-20.ts)
+- [x] [16.21 · گفتار پیران با سیاوش](src/content/sections/16-21.ts)
+- [x] [16.22 · پیوند کردن سیاوش با افراسیاب](src/content/sections/16-22.ts)
+- [x] [16.23 · دادن افراسیاب کشوری را به سیاوش](src/content/sections/16-23.ts)
+- [x] [16.24 · صفت کنگ دز سیاوش به ترکستان](src/content/sections/16-24.ts)
+- [x] [16.25 · ساختن سیاوش، سیاوشکرد را](src/content/sections/16-25.ts)
+- [x] [16.26 · رفتن گرسیوز به نزد سیاوش](src/content/sections/16-26.ts)
+- [x] [16.27 · رفتن گرسیوز به نزد سیاوش دیگر بار](src/content/sections/16-27.ts)
+- [x] [16.28 · نامه سیاوش به افراسیاب](src/content/sections/16-28.ts)
+- [x] [16.29 · خواب دیدن سیاوش](src/content/sections/16-29.ts)
+- [x] [16.30 · بهم رسیدن افراسیاب و سیاوش](src/content/sections/16-30.ts)
+- [x] [16.31 · کشته شدن سیاوش](src/content/sections/16-31.ts)
+- [x] [16.32 · آگاهانیدن پیلسم،پیران ویسه را](src/content/sections/16-32.ts)
+- [x] [16.33 · اندر زادن کیخسرو از مادر](src/content/sections/16-33.ts)
+- [x] [16.34 · سپردن پیران، کیخسرو را به شبانان](src/content/sections/16-34.ts)
+- [x] [16.35 · آگاهی یافتن ایرانیان از کشته شدن سیاوش](src/content/sections/16-35.ts)
+- [x] [16.36 · رفتن رستم به نزدکیکاووس و کشتن سودابه را](src/content/sections/16-36.ts)
+- [x] [16.37 · لشکر کشیدن ایرانیان به کین سیاوش](src/content/sections/16-37.ts)
+- [x] [16.38 · آگاهی یافتن افراسیاب از سپاه ایران](src/content/sections/16-38.ts)
+- [x] [16.39 · آگاهی یافتن افراسیاب از کشته شدن سرخه](src/content/sections/16-39.ts)
+- [x] [16.40 · پادشاهی رستم در تورانزمین](src/content/sections/16-40.ts)
+- [x] [16.41 · بازگشتن رستم به ایران و افراسیاب به توران](src/content/sections/16-41.ts)
+- [x] [16.42 · خواب دیدن گودرز، سروش را](src/content/sections/16-42.ts)
+- [x] [16.43 · رفتن گیو به ترکستان به جستن شاه کیخسرو](src/content/sections/16-43.ts)
+- [x] [16.44 · یافتن گیو، کیخسرو را](src/content/sections/16-44.ts)
+- [x] [16.45 · گرفتن کیخسرو، شبرنگ بهزاد را](src/content/sections/16-45.ts)
+- [x] [16.46 · آگاه شدن پیران از گریختن کیخسرو و فرنگیس](src/content/sections/16-46.ts)
+- [x] [16.47 · رفتن پیران در پی شاه کیخسرو و رزم](src/content/sections/16-47.ts)
+- [x] [16.48 · آگاه شدن افراسیاب از گریختن کیخسرو و گیو و فرنگیس](src/content/sections/16-48.ts)
+- [x] [16.49 · گفتگوی گیو با باژبان](src/content/sections/16-49.ts)
+- [x] [16.50 · رسیدن کیخسرو به ایرانزمین](src/content/sections/16-50.ts)
+- [x] [16.51 · رسیدن کیخسرو به نزدیک تخت کاووس کی](src/content/sections/16-51.ts)
+- [x] [16.52 · رفتن توس و فریبرز به دژ بهمن](src/content/sections/16-52.ts)
+- [x] [16.53 · رفتن کیخسرو و گودرز به دژ بهمن](src/content/sections/16-53.ts)
+- [x] [16.54 · باز آمدن کیخسرو به پیروزی](src/content/sections/16-54.ts)
+- [x] [16.55 · بر تخت نشاندن کاووس خسرو را](src/content/sections/16-55.ts)
 
 </details>
 
@@ -1192,4 +1192,4 @@ Illustrations are generated for this project; documentation previews are
 smaller JPEG copies of the shipped AVIF paintings. Original generated PNGs,
 local credentials and generated check output are excluded from Git.
 
-[^chapters]: The book is these 61 chapters. A section id is the chapter number and that section's place in the chapter, so `10.01` belongs to chapter 10. Chapter 07 has no section `07.13`. The verse text is unchanged.
+[^chapters]: The book is these 61 chapters. A section id is the chapter number and that section's place in the chapter, so `10.01` belongs to chapter 10. Empty headings were joined into the section after them, so a few numbers are skipped: `07.13`, and `13.06`, `13.08`, `13.10`, `13.12`, `13.14`, `13.16` and `13.18`. The verse text is unchanged.
